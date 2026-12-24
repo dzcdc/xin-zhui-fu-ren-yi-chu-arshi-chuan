@@ -1,1 +1,3203 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=xin-zhui-fu-ren-yi-chu-arshi-chuan.html"><title>辛追夫人衣橱 · 小地图游艺</title><script>location.replace('xin-zhui-fu-ren-yi-chu-arshi-chuan.html')</script></head><body><a href="xin-zhui-fu-ren-yi-chu-arshi-chuan.html">打开页面</a></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>辛追夫人的家宴 · 衣橱开席</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#160f0c;--panel:#221611;--panel2:#2c1d15;--line:#4a3222;--ink:#f3e7d3;--dim:#c8ab84;--gold:#c9a45c;--red:#c73e2c;--red2:#e0573f;--radius:16px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:radial-gradient(900px 500px at 50% -120px,#3a2115 0%,transparent 60%),var(--bg);color:var(--ink);font-family:"Noto Sans SC",system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.serif{font-family:"Noto Serif SC",serif}
+button{font-family:inherit;cursor:pointer;min-height:42px}
+.wrap{max-width:1080px;margin:0 auto;padding:14px 14px 34px}
+.topbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.topbar .where{font-size:13px;color:var(--dim);letter-spacing:.14em}
+.topbar .where b{color:var(--gold)}
+.collect{margin-left:0;display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;font-size:13px}
+.collect .dots{display:flex;gap:4px}
+.collect .dot{width:11px;height:11px;border-radius:50%;border:1px solid var(--gold)}
+.collect .dot.on{background:var(--gold)}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.num{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center}
+.num b{display:block;font-family:"Noto Serif SC",serif;font-size:clamp(19px,5vw,27px);color:var(--gold);line-height:1.1}
+.num span{font-size:11.5px;color:var(--dim)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:14px}
+@media(max-width:560px){.tabs{grid-template-columns:repeat(3,1fr)}}
+.tab{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:14px;padding:10px 4px 8px;text-align:center;font-size:14px;font-weight:700;line-height:1.25}
+.tab small{display:block;font-size:10.5px;font-weight:400;letter-spacing:.06em;margin-top:2px}
+.tab[aria-selected="true"]{background:linear-gradient(160deg,#8c2b1d,#6d2015);border-color:var(--red2);color:#ffe9d9}
+.panel{display:none}
+.panel.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.panel.active{animation:none}.flip .inner{display:block;position:relative;width:100%;height:100%}.hotspot{animation:none}}
+.stage{position:relative;width:100%;aspect-ratio:3/4;max-height:72vh;margin:0 auto;border-radius:20px;overflow:hidden;background:#0d0906;border:1px solid var(--line);touch-action:none;user-select:none;-webkit-user-select:none}
+@media(min-width:760px){.stage{aspect-ratio:16/10}}
+.fallback{position:absolute;inset:0;display:none}
+.fallback.show{display:block}
+.fallback .room{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 0%,#4a2c1a 0%,transparent 55%),linear-gradient(180deg,#2a1a10 0%,#1c110a 62%,#120b07 100%)}
+.fallback .roomimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34;filter:blur(2px) saturate(.85)}
+.fallback .silhouette{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:88%;opacity:.5}
+.stage .hint{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:rgba(10,6,4,.72);border:1px solid rgba(201,164,92,.45);color:var(--ink);font-size:12.5px;padding:7px 14px;border-radius:999px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis;pointer-events:none;z-index:6}
+.corner{position:absolute;width:26px;height:26px;border:2px solid rgba(201,164,92,.85);z-index:5;pointer-events:none}
+.corner.tl{top:10px;left:10px;border-right:0;border-bottom:0;border-radius:8px 0 0 0}
+.corner.tr{top:10px;right:10px;border-left:0;border-bottom:0;border-radius:0 8px 0 0}
+.corner.bl{bottom:10px;left:10px;border-right:0;border-top:0;border-radius:0 0 0 8px}
+.corner.br{bottom:10px;right:10px;border-left:0;border-top:0;border-radius:0 0 8px 0}
+.garment{position:absolute;left:50%;top:52%;width:min(72%,420px);transform-origin:center;z-index:4;cursor:grab}
+.garment:active{cursor:grabbing}
+.garment img{width:100%;display:block;pointer-events:none;filter:drop-shadow(0 14px 22px rgba(0,0,0,.45))}
+.garment .gtag{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);background:rgba(10,6,4,.8);border:1px solid var(--gold);color:var(--gold);font-size:12px;padding:3px 12px;border-radius:999px;white-space:nowrap;pointer-events:none}
+.controls{margin-top:12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:500;min-height:40px}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#241505;font-weight:700}
+.sliders{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-bottom:12px}
+@media(max-width:560px){.sliders{grid-template-columns:1fr}}
+.sliders label{font-size:12.5px;color:var(--dim);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sliders input[type=range]{flex:1;accent-color:var(--red2);height:36px}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);padding:10px 18px;font-size:14.5px;font-weight:700;min-height:46px}
+.btn.primary{background:linear-gradient(160deg,var(--red2),#9c2d1c);border-color:var(--red2);color:#fff2e6}
+.btn.gold{background:linear-gradient(160deg,#dcbc7d,var(--gold));border-color:var(--gold);color:#241505}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.note{font-size:12.5px;color:var(--dim);line-height:1.65;margin:10px 2px 0}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;padding:2px 9px;border-radius:999px;vertical-align:2px}
+.badge.real{background:#2e4429;color:#b9ddae;border:1px solid #4d7245}
+.badge.infer{background:#4a3a1c;color:#ecd29a;border:1px solid #7d6530}
+.shot{margin-top:12px;display:none;gap:12px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:10px}
+.shot.show{display:flex}
+.shot img{width:86px;height:110px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.shot a{color:var(--gold);font-weight:700;font-size:14px;padding:10px 4px;display:inline-block}
+.detail{margin-top:12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.detail h3{margin:0 0 6px;font-size:20px;color:var(--gold)}
+.detail p{margin:0;font-size:14.5px;line-height:1.75}
+.detail .meta{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.meta span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--dim)}
+.meta span b{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.flip{height:270px;background:none;border:0;padding:0;text-align:left;touch-action:manipulation}
+.flip .inner{display:block;position:relative;width:100%;height:100%}
+.flip.flipped .face.front{display:none}.flip .face.back{display:none}.flip.flipped .face.back{display:flex}
+.face{position:absolute;inset:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.face.front img{width:100%;height:100%;object-fit:cover;display:block}
+.face.front .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(8,4,2,.92));color:#fff}
+.face.front .cap b{font-family:"Noto Serif SC",serif;font-size:18px;display:block}
+.face.front .cap span{font-size:12px;color:#e8d3ae}
+.face.back{background:linear-gradient(165deg,#31200f,#211309);padding:16px;flex-direction:column}
+.face.back h3{margin:0 0 4px;color:var(--gold);font-size:19px}
+.face.back .motif{font-size:12.5px;color:var(--dim);margin-bottom:8px}
+.face.back p{margin:0;font-size:13.5px;line-height:1.7;flex:1}
+.face.back .meaning{font-family:"Noto Serif SC",serif;font-size:16px;border-top:1px dashed var(--line);padding-top:10px}
+.pano{position:absolute;inset:0;overflow:hidden;display:none}
+.pano.show{display:block}
+.pano img{position:absolute;top:0;left:50%;height:100%;width:auto;min-width:220%;max-width:none;filter:saturate(.9) brightness(.82)}
+.crosshair{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;pointer-events:none}
+.crosshair .ringc{width:74px;height:74px;border:2px dashed rgba(243,231,211,.75);border-radius:50%;transition:all .2s}
+.crosshair.locked .ringc{border:2px solid var(--gold);box-shadow:0 0 24px rgba(201,164,92,.8);transform:scale(1.12)}
+.hotspot{position:absolute;z-index:4;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:2px solid rgba(201,164,92,.9);background:rgba(20,12,6,.55);padding:0;overflow:hidden;box-shadow:0 0 18px rgba(201,164,92,.55);animation:pulse 1.6s ease-in-out infinite}
+.hotspot img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.hotspot.got{opacity:.25;animation:none;filter:grayscale(.8)}
+@keyframes pulse{0%,100%{box-shadow:0 0 10px rgba(201,164,92,.4)}50%{box-shadow:0 0 26px rgba(201,164,92,.95)}}
+.compass{position:absolute;left:12px;right:12px;bottom:12px;z-index:6;background:rgba(10,6,4,.72);border:1px solid rgba(201,164,92,.4);border-radius:999px;height:30px;overflow:hidden;pointer-events:none}
+.compass .tick{position:absolute;top:50%;transform:translate(-50%,-50%);font-size:11px;color:var(--dim);white-space:nowrap}
+.compass .needle{position:absolute;left:50%;top:3px;bottom:3px;width:2px;background:var(--red2);transform:translateX(-50%)}
+.hud{position:absolute;top:12px;left:12px;right:12px;z-index:6;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.hud span{background:rgba(10,6,4,.72);border:1px solid rgba(201,164,92,.4);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.toast{position:absolute;left:50%;bottom:56px;transform:translateX(-50%) translateY(8px);z-index:7;background:rgba(24,14,7,.94);border:1px solid var(--gold);border-radius:14px;padding:12px 18px;font-size:14px;text-align:center;max-width:90%;opacity:0;pointer-events:none;transition:all .3s}
+.toast.show{opacity:1;transform:translateX(-50%)}
+.toast b{color:var(--gold)}
+/* painting */
+.paintwrap{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#efe3cb;aspect-ratio:4/5;max-height:74vh;margin:0 auto;width:100%}
+@media(min-width:760px){.paintwrap{aspect-ratio:5/4}}
+.paintwrap img.base{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32;filter:sepia(.35) saturate(.7)}
+.paintwrap canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.paintwrap .plabel{position:absolute;left:12px;top:12px;background:rgba(10,6,4,.75);color:var(--gold);border:1px solid rgba(201,164,92,.5);font-size:12px;padding:5px 12px;border-radius:999px;pointer-events:none}
+.swatches{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.swatch{width:42px;height:42px;min-height:42px;border-radius:50%;border:2px solid rgba(255,255,255,.25);padding:0}
+.swatch[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 3px var(--gold)}
+footer{margin-top:26px;text-align:center;color:var(--dim);font-size:12.5px;line-height:1.9}
+footer .seal{display:inline-block;background:var(--red);color:#ffe9d9;font-family:"Noto Serif SC",serif;font-weight:900;border-radius:6px;padding:2px 8px;letter-spacing:.2em;margin-bottom:6px}
+footer .motto{font-family:"Noto Serif SC",serif;font-size:17px;color:var(--gold);letter-spacing:.3em}
+
+/* ===== 小地图世界 ===== */
+.mapview{margin-bottom:14px}
+.maphead{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:2px 2px 10px}
+.maphead h2{margin:0;font-size:clamp(21px,4.6vw,30px);letter-spacing:.06em;color:var(--ink)}
+.maphead h2 .seal2{display:inline-block;background:var(--red);color:#ffe9d9;border-radius:6px;padding:1px 8px;font-size:.62em;letter-spacing:.18em;vertical-align:4px;margin-left:8px}
+.maphead p{margin:3px 0 0;color:var(--dim);font-size:13px;line-height:1.6}
+.seasonpick{margin-left:auto;display:flex;gap:6px}
+.seasonpick button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--dim);font-family:"Noto Serif SC",serif;font-size:16px;font-weight:900;padding:0}
+.seasonpick button[aria-pressed="true"]{background:linear-gradient(160deg,#dcbc7d,var(--gold));border-color:var(--gold);color:#241505}
+.mapstage{position:relative;border-radius:22px;overflow:hidden;border:1px solid #6b4a2a;box-shadow:0 22px 50px rgba(0,0,0,.5),inset 0 0 0 1px rgba(201,164,92,.25);height:clamp(430px,68vh,620px);background:linear-gradient(180deg,#f7f0dc,#efe2c2);touch-action:none;user-select:none;-webkit-user-select:none}
+.mapstage canvas{display:block;width:100%;height:100%;cursor:pointer}
+.mapstage::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 90px rgba(84,52,20,.35);border-radius:22px}
+.maphud{position:absolute;left:12px;top:12px;z-index:5;background:rgba(24,16,9,.82);border:1px solid rgba(201,164,92,.55);color:#f3e7d3;border-radius:14px;padding:8px 14px;font-size:13px;line-height:1.55;max-width:min(78%,420px);pointer-events:none}
+.maphud b{color:var(--gold)}
+.maphud .obj{display:block;font-size:12px;color:#d9c49a}
+.interactbtn{position:absolute;right:14px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:6;background:linear-gradient(160deg,var(--red2),#9c2d1c);border:1px solid #ffb59d;color:#fff2e6;font-size:16px;font-weight:900;border-radius:999px;padding:14px 22px;box-shadow:0 12px 28px rgba(0,0,0,.45);animation:bob 1.1s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){.interactbtn{animation:none}}
+.joystick{position:absolute;left:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:6;width:118px;height:118px;border-radius:50%;background:rgba(24,16,9,.42);border:1.5px solid rgba(243,231,211,.55);touch-action:none}
+.joystick::before,.joystick::after{content:"";position:absolute;background:rgba(243,231,211,.28)}
+.joystick::before{left:50%;top:10px;bottom:10px;width:1px}
+.joystick::after{top:50%;left:10px;right:10px;height:1px}
+.joyknob{position:absolute;left:50%;top:50%;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0d9a8,#c9a45c 70%);border:2px solid rgba(255,242,230,.85);transform:translate(-50%,-50%);box-shadow:0 8px 18px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-family:"Noto Serif SC",serif;font-weight:900;color:#5a3a10;font-size:15px;pointer-events:none}
+.maptip{position:absolute;left:50%;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%) translateY(10px);z-index:5;background:rgba(24,14,7,.94);border:1px solid var(--gold);border-radius:14px;padding:11px 18px;font-size:14px;text-align:center;max-width:min(92%,560px);opacity:0;pointer-events:none;transition:all .3s;line-height:1.6}
+.maptip.show{opacity:1;transform:translateX(-50%)}
+.maptip b{color:var(--gold)}
+.figure .fighint{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:rgba(10,6,4,.72);border:1px solid rgba(201,164,92,.45);color:var(--ink);font-size:12px;padding:6px 13px;border-radius:999px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis;pointer-events:none;z-index:3}
+.camtools{position:absolute;right:12px;top:78px;z-index:6;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+@media(max-width:560px){.maphud{max-width:74%;font-size:12px}.camtools{top:96px}}
+.camtools button{width:42px;height:42px;min-height:42px;border-radius:50%;border:1px solid rgba(201,164,92,.6);background:rgba(24,16,9,.82);color:#f3e7d3;font-size:16px;font-weight:900;padding:0}
+.camtools button.wide{width:auto;border-radius:999px;padding:0 14px;font-size:12.5px}
+.videochips{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px;align-items:center}
+.videochips .vlabel{font-size:12.5px;color:var(--dim);letter-spacing:.08em}
+.vchip{display:flex;align-items:center;gap:7px;background:linear-gradient(160deg,#3a2415,#241610);border:1px solid var(--gold);color:var(--ink);border-radius:999px;padding:8px 14px 8px 9px;font-size:13.5px;font-weight:700;min-height:42px}
+.vchip .play{width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff2e6;display:flex;align-items:center;justify-content:center;font-size:11px;flex:none}
+.vchip small{color:var(--dim);font-weight:400;font-size:11px}
+.sources{margin-top:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:12.5px;color:var(--dim);line-height:1.9}
+.sources b{color:var(--gold);font-family:"Noto Serif SC",serif;letter-spacing:.1em}
+.sources a{color:#e8c87e;text-decoration:none;border-bottom:1px dotted rgba(201,164,92,.6)}
+.videomodal{position:fixed;inset:0;z-index:80;background:rgba(8,4,2,.82);display:none;align-items:center;justify-content:center;padding:16px}
+.videomodal.show{display:flex}
+.videocard{width:min(880px,100%);max-height:92vh;overflow:auto;background:linear-gradient(165deg,#2c1d15,#1a110a);border:1px solid var(--gold);border-radius:20px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.65)}
+.videocard h3{margin:0 44px 4px 0;font-size:clamp(19px,4vw,25px);color:var(--ink)}
+.videocard .vsrc{font-size:12.5px;color:var(--gold);margin-bottom:12px;line-height:1.6}
+.videoframe{position:relative;aspect-ratio:16/9;background:#0d0906;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.videoframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.videocover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.videocoverbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;background:rgba(16,9,5,.88);border:1.5px solid var(--gold);color:#fff2e6;border-radius:22px;padding:14px 26px;font-size:16px;max-width:88%;line-height:1.45;font-weight:900;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.videocoverbtn small{display:block;font-size:11.5px;font-weight:500;color:#e8c87e;margin-top:3px}
+.videocard .vintro{font-size:14px;line-height:1.8;color:#e6d5b8;margin:13px 2px 4px}
+.videocard .vrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.videocard .vrow a{color:#241505;background:linear-gradient(160deg,#dcbc7d,var(--gold));border-radius:12px;padding:11px 18px;font-weight:700;font-size:14px;text-decoration:none}
+.vclose{position:absolute;top:14px;right:14px;width:42px;height:42px;min-height:42px;border-radius:50%;border:1px solid var(--gold);background:rgba(24,16,9,.9);color:#f3e7d3;font-size:18px;font-weight:900;padding:0}
+.vwrap{position:relative}
+.stationchips{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.stchip{display:flex;align-items:center;gap:7px;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 14px 8px 9px;font-size:13.5px;font-weight:700;min-height:42px}
+.stchip .glyph{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Noto Serif SC",serif;font-size:14px;font-weight:900;color:#fff2e6;background:#5a4630;flex:none}
+.stchip.done{border-color:var(--gold)}
+.stchip.done .glyph{background:var(--red)}
+.stchip .st{font-size:11px;color:var(--dim);font-weight:400}
+.stchip.done .st{color:var(--gold)}
+.backbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--gold);border-radius:16px;padding:10px 14px;margin-bottom:14px}
+.backbar[hidden]{display:none}
+.backinfo{flex:1;min-width:180px}
+.backinfo b{font-family:"Noto Serif SC",serif;font-size:18px;color:var(--gold);display:block}
+.backinfo span{font-size:12.5px;color:var(--dim);line-height:1.55;display:block}
+.stampbadge{font-family:"Noto Serif SC",serif;font-weight:900;border-radius:8px;padding:6px 12px;border:1.5px dashed var(--line);color:var(--dim);font-size:13px;white-space:nowrap}
+.stampbadge.on{background:var(--red);border:1.5px solid var(--red2);color:#ffe9d9;transform:rotate(-3deg)}
+.gametoast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%) translateY(16px);z-index:60;background:rgba(24,14,7,.96);border:1px solid var(--gold);border-radius:16px;padding:13px 20px;font-size:15px;text-align:center;max-width:92vw;opacity:0;pointer-events:none;transition:all .35s;line-height:1.65;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.gametoast.show{opacity:1;transform:translateX(-50%)}
+.gametoast b{color:var(--gold)}
+/* 四季穿搭 */
+.seasonrow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.seasonbtn{border-radius:16px;border:1px solid var(--line);background:var(--panel);color:var(--dim);padding:12px 4px 10px;font-family:"Noto Serif SC",serif;font-size:20px;font-weight:900;line-height:1.2}
+.seasonbtn small{display:block;font-family:"Noto Sans SC",sans-serif;font-size:11px;font-weight:400;margin-top:3px}
+.seasonbtn[aria-pressed="true"]{color:#fff2e6}
+.seasonbtn[data-season="spring"][aria-pressed="true"]{background:linear-gradient(160deg,#6f8f5a,#4d6b3c);border-color:#9dbb86}
+.seasonbtn[data-season="summer"][aria-pressed="true"]{background:linear-gradient(160deg,#c19a4b,#96742c);border-color:#e3c67e}
+.seasonbtn[data-season="autumn"][aria-pressed="true"]{background:linear-gradient(160deg,#b06a35,#84491e);border-color:#dda06a}
+.seasonbtn[data-season="winter"][aria-pressed="true"]{background:linear-gradient(160deg,#2e4f47,#1a332c);border-color:#6f9a8c}
+.outfitgrid{display:grid;grid-template-columns:340px 1fr;gap:14px}
+@media(max-width:760px){.outfitgrid{grid-template-columns:1fr}}
+.figure{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(120% 80% at 50% 0%,#45301c 0%,#1d120a 62%,#120b07 100%);min-height:440px}
+.figure .sil{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:80%;opacity:.38}
+.figure img.layer{position:absolute;left:50%;transform:translate(-50%,-50%);pointer-events:none;border-radius:16px;border:1px solid rgba(201,164,92,.65);box-shadow:0 16px 30px rgba(0,0,0,.55);transition:opacity .35s}
+#figInner{top:40%;width:min(56%,225px)}
+#figMid{top:57%;width:min(78%,310px)}
+#figOuter{top:74%;width:min(64%,255px)}
+.figure .figcap{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:rgba(10,6,4,.8);border:1px solid var(--gold);color:var(--gold);font-size:12.5px;padding:5px 14px;border-radius:999px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
+.slot{margin-bottom:14px}
+.slot h3{margin:0 0 7px;font-size:15px;color:var(--gold);letter-spacing:.08em}
+.slot .opts{display:flex;gap:7px;flex-wrap:wrap}
+.opt{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:13px;padding:9px 13px;font-size:13.5px;text-align:left;line-height:1.45;min-height:44px}
+.opt b{color:var(--ink);display:block;font-size:14px}
+.opt[aria-pressed="true"]{background:linear-gradient(160deg,#8c2b1d,#6d2015);border-color:var(--red2);color:#f3d9c8}
+.opt[aria-pressed="true"] b{color:#ffe9d9}
+.scorebar{height:14px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);overflow:hidden;margin:8px 0 6px}
+.scorebar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red2),var(--gold));border-radius:999px;transition:width .6s ease}
+@media (prefers-reduced-motion:reduce){.scorebar i{transition:none}}
+.scoreline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.scoreline .big{font-family:"Noto Serif SC",serif;font-size:30px;color:var(--gold);font-weight:900}
+/* 20层叠层 */
+.layergrid{display:grid;grid-template-columns:1fr 330px;gap:14px;align-items:start}
+@media(max-width:760px){.layergrid{grid-template-columns:1fr}}
+.stackwrap{background:linear-gradient(180deg,#2a1a10,#180e08);border:1px solid var(--line);border-radius:20px;padding:16px 16px 12px;position:relative}
+.stack{display:flex;flex-direction:column-reverse;gap:3px}
+.band{border:0;border-radius:7px;height:23px;min-height:23px;display:flex;align-items:center;gap:9px;padding:0 12px;font-size:12.5px;font-weight:700;color:rgba(20,10,4,.88);text-align:left;transition:all .45s ease;position:relative}
+.band .no{font-family:"Noto Serif SC",serif;min-width:44px}
+.band .fab{opacity:.75;font-weight:500}
+.band .sea{margin-left:auto;font-size:11px;background:rgba(255,250,238,.55);border-radius:999px;padding:1px 9px}
+.band.peeled{opacity:.14;transform:translateX(26px);filter:grayscale(.7)}
+.band.sel{box-shadow:0 0 0 2px var(--gold),0 6px 16px rgba(0,0,0,.45)}
+.band.inner{color:#ffe9d9}
+@media (prefers-reduced-motion:reduce){.band{transition:none}}
+.stackcap{display:flex;justify-content:space-between;color:var(--dim);font-size:12px;margin-top:10px;flex-wrap:wrap;gap:6px}
+@media(max-width:560px){.tab{font-size:12.5px;padding:9px 2px 7px}.tab small{font-size:9.5px}.maphud{font-size:12px}.joystick{width:104px;height:104px}}
+.dataguan{margin-top:30px;background:linear-gradient(170deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:20px 18px 18px}
+.dghead h2{margin:0;font-size:clamp(22px,4.8vw,31px);letter-spacing:.05em}
+.dghead h2 .seal2{display:inline-block;background:var(--red);color:#ffe9d9;border-radius:6px;padding:1px 8px;font-size:.6em;letter-spacing:.18em;vertical-align:4px;margin-left:8px}
+.dghead p{color:var(--dim);font-size:13.5px;line-height:1.7;margin:8px 0 12px;max-width:760px}
+.legend{display:flex;gap:8px 16px;flex-wrap:wrap;font-size:12px;color:var(--dim);margin-bottom:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.dgtabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:16px}
+@media(max-width:640px){.dgtabs{grid-template-columns:repeat(2,1fr)}}
+.dgtabs button{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:13px;padding:11px 4px;font-size:14px;font-weight:700;min-height:46px}
+.dgtabs button[aria-selected="true"]{background:linear-gradient(160deg,#8c2b1d,#6d2015);border-color:var(--red2);color:#ffe9d9}
+.dgpanel{display:none}
+.dgpanel.active{display:block;animation:fade .35s ease}
+.chartbox{background:rgba(13,9,6,.55);border:1px solid var(--line);border-radius:16px;padding:18px 16px 12px;min-height:230px}
+.barrow{display:grid;grid-template-columns:118px 1fr 74px;gap:10px;align-items:center;margin:13px 0;font-size:13.5px}
+@media(max-width:560px){.barrow{grid-template-columns:86px 1fr 58px;font-size:12.5px}}
+.barrow .blabel{color:var(--ink);font-weight:700;text-align:right}
+.barrow .btrack{display:block;height:26px;background:rgba(243,231,211,.08);border-radius:8px;overflow:hidden}
+.barrow .bfill{display:block;height:100%;border-radius:8px;width:0;transition:width .8s cubic-bezier(.3,.7,.3,1)}
+@media (prefers-reduced-motion:reduce){.barrow .bfill{transition:none}}
+.barrow .bval{color:var(--gold);font-weight:900;font-family:"Noto Serif SC",serif}
+.fabgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:560px){.fabgrid{grid-template-columns:repeat(2,1fr)}}
+.fab{border-radius:14px;padding:16px 12px;text-align:center;border:1px solid rgba(243,231,211,.18)}
+.fab b{font-family:"Noto Serif SC",serif;font-size:30px;display:block;color:#fff2e6}
+.fab span{font-size:12px;color:rgba(255,242,230,.85);line-height:1.55;display:block;margin-top:4px}
+.timeline{position:relative;margin:6px 0 6px 14px;padding-left:26px;border-left:2px solid rgba(201,164,92,.5)}
+.timeline .tev{position:relative;padding:9px 0}
+.timeline .tev::before{content:"";position:absolute;left:-35px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--red);border:2px solid var(--gold)}
+.timeline .tyear{font-family:"Noto Serif SC",serif;font-weight:900;color:var(--gold);font-size:16px}
+.timeline p{margin:2px 0 0;font-size:13.5px;line-height:1.65;color:#e6d5b8}
+.banquetgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:16px}
+@media(max-width:900px){.banquetgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.banquetgrid{grid-template-columns:1fr}}
+.banquetgrid article{background:rgba(13,9,6,.5);border:1px solid var(--line);border-radius:14px;padding:14px}
+.banquetgrid h3{margin:0 0 7px;color:var(--gold);font-size:17px;letter-spacing:.14em}
+.banquetgrid p{margin:0;font-size:13px;line-height:1.75;color:#e6d5b8}
+.tourwrap{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;align-items:start}
+@media(max-width:760px){.tourwrap{grid-template-columns:1fr}}
+#tourSvg{width:100%;height:auto;background:linear-gradient(180deg,#20342c,#16241e);border:1px solid var(--line);border-radius:16px}
+.tourcard{background:rgba(13,9,6,.55);border:1px solid var(--gold);border-radius:16px;padding:16px;min-height:150px}
+.tourcard h3{margin:0 0 6px;color:var(--gold);font-size:19px}
+.tourcard p{margin:0;font-size:13.5px;line-height:1.8;color:#e6d5b8}
+.tourcard .tag{display:inline-block;background:var(--red);color:#ffe9d9;border-radius:999px;padding:2px 11px;font-size:11.5px;font-weight:700;margin-bottom:9px}
+.calgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin-bottom:14px}
+@media(max-width:640px){.calgrid{grid-template-columns:repeat(3,1fr)}}
+.calmonth{border-radius:14px;border:1px solid rgba(243,231,211,.16);padding:13px 6px 11px;text-align:center;color:#fff2e6;min-height:88px}
+.calmonth b{font-family:"Noto Serif SC",serif;font-size:21px;display:block}
+.calmonth span{font-size:11.5px;opacity:.88;display:block;margin-top:3px;line-height:1.5}
+.calmonth[aria-pressed="true"]{box-shadow:0 0 0 2px var(--gold)}
+.showgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+@media(max-width:760px){.showgrid{grid-template-columns:1fr}}
+.showcard{background:rgba(13,9,6,.5);border:1px solid var(--line);border-radius:16px;padding:17px}
+.showcard h3{margin:0 0 10px;color:var(--gold);font-size:18px}
+.showcard p{font-size:13.5px;line-height:1.85;color:#e6d5b8;margin:0 0 9px}
+.showcard p b{color:var(--ink)}
+.evalrow{display:grid;grid-template-columns:92px 1fr 34px;gap:10px;align-items:center;margin:11px 0;font-size:13px;color:var(--dim)}
+.evalrow input[type=range]{width:100%;accent-color:var(--red2);height:34px}
+.evalrow output{color:var(--gold);font-weight:900;text-align:right}
+.stars{display:flex;gap:4px;margin-bottom:12px}
+.stars button{background:none;border:0;font-size:30px;line-height:1;padding:6px 4px;color:#5a4630;min-height:44px}
+.stars button.on{color:var(--gold)}
+.reviewform{display:flex;gap:8px;flex-wrap:wrap}
+.reviewform input{background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:12px 14px;font-size:14px;min-height:48px;font-family:inherit}
+#reviewName{width:150px}
+#reviewText{flex:1;min-width:200px}
+.reviewlist{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.reviewlist li{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:12px 15px;font-size:13.5px;line-height:1.7}
+.reviewlist .rmeta{color:var(--gold);font-weight:700;font-size:12.5px;margin-bottom:3px}
+.reviewlist .empty{color:var(--dim);text-align:center;padding:20px 12px}
+.dgtabs{grid-template-columns:repeat(5,1fr)}
+@media(max-width:760px){.dgtabs{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.dgtabs{grid-template-columns:repeat(2,1fr)}}
+.merchgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.merchgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.merchgrid{grid-template-columns:1fr}}
+.merch{background:rgba(13,9,6,.5);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.merch .mock{height:210px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.merch .mock img{max-width:82%;max-height:88%;object-fit:contain;filter:drop-shadow(0 14px 22px rgba(0,0,0,.5))}
+.merch .info{padding:14px 16px 16px}
+.merch h3{margin:0 0 6px;color:var(--ink);font-size:16.5px}
+.merch p{margin:0;font-size:13px;line-height:1.75;color:#e6d5b8}
+.merch .concept{display:inline-block;background:rgba(201,164,92,.16);border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 10px;font-size:11px;font-weight:700;margin-bottom:8px}
+.mock-postcard{background:linear-gradient(160deg,#f3e7d3,#e2d2a8)}
+.mock-postcard img{transform:rotate(-3deg);border:8px solid #fff8ea}
+.mock-stickers{background:radial-gradient(120% 100% at 50% 0%,#3d2416,#180e08)}
+.mock-stickers img{width:104px;height:104px;object-fit:cover;border-radius:50%;border:4px solid #fff2e6;margin:0 -14px}
+.mock-tote{background:linear-gradient(180deg,#2c1d15,#1a110a)}
+.tote{width:158px;height:168px;background:#efe3cb;border-radius:6px 6px 14px 14px;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 34px rgba(0,0,0,.5)}
+.tote::before{content:"";position:absolute;top:-42px;left:34px;right:34px;height:52px;border:9px solid #d8c9a4;border-bottom:0;border-radius:60px 60px 0 0}
+.tote img{width:104px;height:104px;object-fit:cover;border-radius:50%}
+.mock-scarf{background:linear-gradient(140deg,#8c2b1d,#5c1a10)}
+.mock-scarf img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;opacity:.92}
+.mock-cal{background:linear-gradient(160deg,#20342c,#101c16)}
+.mock-cal .calmock{display:grid;grid-template-columns:repeat(4,44px);gap:7px}
+.mock-cal .calmock i{height:44px;border-radius:9px;display:block}
+.mock-seal{background:radial-gradient(120% 100% at 50% 0%,#3d2416,#180e08)}
+.sealmock{width:118px;height:118px;background:var(--red);border-radius:20px;display:flex;align-items:center;justify-content:center;font-family:"Noto Serif SC",serif;font-weight:900;font-size:58px;color:#fff2e6;transform:rotate(-5deg);box-shadow:0 18px 34px rgba(0,0,0,.55);border:3px solid rgba(255,242,230,.75)}
+
+/* ===== 电影化剧情层：黑边 / 字幕 / 任务 ===== */
+.mapstage .vignette{position:absolute;inset:0;pointer-events:none;z-index:3;background:radial-gradient(120% 95% at 50% 42%,transparent 72%,rgba(84,52,20,.16) 100%)}
+.cinebar{position:absolute;left:0;right:0;height:0;background:#070403;z-index:8;transition:height .9s cubic-bezier(.6,0,.2,1);pointer-events:none}
+.cinebar.top{top:0}.cinebar.bot{bottom:0}
+.mapstage.cine .cinebar{height:9.5%}
+@media (prefers-reduced-motion:reduce){.cinebar{transition:none}}
+.titlecard{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;pointer-events:none;opacity:0;transition:opacity .8s;text-align:center;padding:20px}
+.titlecard.show{opacity:1}
+.titlecard .act{color:#e8c87e;letter-spacing:.55em;font-size:12px;text-indent:.55em}
+.titlecard h3{margin:0;font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(30px,7vw,54px);letter-spacing:.14em;color:#fff2e6;text-shadow:0 4px 30px rgba(0,0,0,.75)}
+.titlecard .sub{color:#f3e7d3;font-size:13.5px;letter-spacing:.3em;text-indent:.3em;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.titlecard .rule{width:120px;height:1px;background:linear-gradient(90deg,transparent,#c9a45c,transparent)}
+.dialogue{display:none;position:absolute;left:50%;bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%) translateY(14px);z-index:10;width:min(680px,calc(100% - 24px));background:linear-gradient(165deg,rgba(26,16,9,.93),rgba(16,9,5,.95));border:1px solid rgba(201,164,92,.75);border-radius:16px;padding:13px 16px 11px;opacity:0;pointer-events:none;transition:all .45s;box-shadow:0 20px 46px rgba(0,0,0,.55)}
+.dialogue.show{display:block;opacity:1;transform:translateX(-50%);pointer-events:auto;animation:dlgIn .45s ease}
+@keyframes dlgIn{from{opacity:0;transform:translateX(-50%) translateY(14px)}to{opacity:1;transform:translateX(-50%)}}
+.dialogue.ambient{pointer-events:none}
+.mapstage.cine .dialogue{bottom:calc(10.5% + 8px)}
+.dialogue .who{display:inline-block;background:var(--red);color:#ffe9d9;font-family:"Noto Serif SC",serif;font-weight:900;font-size:13px;letter-spacing:.12em;border-radius:6px;padding:2px 10px;margin-bottom:7px}
+.dialogue .who.narr{background:#3a2a18;color:#e8c87e}
+.dialogue p{margin:0;font-size:15.5px;line-height:1.75;color:#fff6e6;min-height:27px}
+.dialogue .drow{display:flex;justify-content:flex-end;gap:8px;margin-top:9px}
+.dialogue .drow button{border:1px solid rgba(201,164,92,.65);background:rgba(243,231,211,.08);color:#e8c87e;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;min-height:38px}
+.dialogue .drow button.next{background:linear-gradient(160deg,#dcbc7d,var(--gold));color:#241505;border-color:var(--gold)}
+.quest{position:absolute;right:12px;top:12px;z-index:5;background:rgba(24,16,9,.85);border:1px solid rgba(201,164,92,.55);border-radius:14px;padding:9px 14px;font-size:12.5px;line-height:1.6;color:#d9c49a;max-width:46%;pointer-events:none}
+.quest>b{display:block;color:var(--gold);font-family:"Noto Serif SC",serif;font-size:13.5px;letter-spacing:.08em}
+.quest .qarrow{display:inline-block;color:var(--red2);font-weight:900;margin-right:4px}
+@media(max-width:640px){
+.quest{display:block;top:88px;right:auto;left:12px;max-width:62%;font-size:11.5px;padding:7px 11px}
+.quest>b{font-size:12px}
+.mapstage.cine .cinebar{height:5.5%}
+.mapstage.cine .dialogue{bottom:calc(6% + 6px)}
+.dialogue{padding:10px 13px 9px}
+.dialogue p{font-size:14px;line-height:1.6;min-height:0}
+}
+/* ===== 二维试穿 ===== */
+.tryModes{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.tryModes .chip{flex:1;min-width:118px;text-align:center}
+.modebadge{position:absolute;right:12px;top:48px;z-index:6;background:rgba(10,6,4,.78);border:1px solid rgba(201,164,92,.55);color:var(--gold);font-size:12px;padding:5px 12px;border-radius:999px;pointer-events:none}
+.tryModes .chip small{display:block;font-size:10.5px;font-weight:400;opacity:.75;margin-top:1px}
+
+.stage .fallback .screen{position:absolute;inset:0;background:radial-gradient(62% 52% at 50% 42%,rgba(240,217,168,.30),transparent 70%),linear-gradient(90deg,transparent 0 12%,rgba(201,164,92,.20) 12% 12.6%,transparent 12.6% 30%,rgba(201,164,92,.20) 30% 30.6%,transparent 30.6% 69.4%,rgba(201,164,92,.20) 69.4% 70%,transparent 70% 87.4%,rgba(201,164,92,.20) 87.4% 88%,transparent 88%),linear-gradient(180deg,#3a2415,#1d120a 62%,#120b07)}
+.stage .fallback .clouds{position:absolute;inset:0;opacity:.5;pointer-events:none}
+.figure2d img{height:min(62vh,560px);width:auto;max-width:100%;object-fit:contain;display:block;margin:0 auto;border-radius:14px;border:1px solid rgba(201,164,92,.55)}
+.garment{height:96%;aspect-ratio:400/640;width:auto;top:50%}
+#glbRow[hidden]{display:none}
+@keyframes sway{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}
+@keyframes flatsway{0%,100%{transform:rotate(calc(var(--swayamp,1.4deg)*-1)) scale(var(--flatzoom,1))}50%{transform:rotate(var(--swayamp,1.4deg)) scale(var(--flatzoom,1))}}
+/* 四季 2D */
+#season2d{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(72% 58% at 50% 40%,rgba(240,217,168,.30),transparent 72%)}
+#season2d[hidden]{display:none}
+#season2d .sfig{position:relative;height:96%;aspect-ratio:400/640}
+#season2d .sfig>div{position:absolute;inset:0}
+.figure .figcap{z-index:4}.figure .fighint{z-index:4}
+.seasondim{position:absolute;right:10px;top:44px;z-index:5;display:flex;gap:5px}
+.seasondim button{border:1px solid rgba(201,164,92,.65);background:rgba(10,6,4,.78);color:var(--dim);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:800;min-height:38px}
+.seasondim button[aria-pressed="true"]{background:var(--gold);color:#241505}
+/* 引导式绘画 */
+.guidebox{background:linear-gradient(160deg,#3a2415,#241610);border:1px solid var(--gold);border-radius:16px;padding:14px;margin-bottom:12px}
+.guidebox h3{margin:0 0 4px;font-size:17px;color:var(--gold)}
+.guidebox p{margin:0 0 10px;font-size:13px;color:#e6d5b8;line-height:1.65}
+.guidesteps{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0}
+@media(max-width:560px){.guidesteps{grid-template-columns:repeat(2,1fr)}}
+.gstep{border:1px solid var(--line);border-radius:12px;padding:9px 10px;font-size:12.5px;color:var(--dim);line-height:1.55;background:rgba(13,9,6,.45)}
+.gstep b{display:block;color:var(--ink);font-size:13px}
+.gstep.now{border-color:var(--gold);color:#f3e7d3;box-shadow:0 0 0 1px var(--gold)}
+.gstep.done{border-color:#4d7245;color:#b9ddae}
+.gstep.done b{color:#b9ddae}
+#paintGuide{position:absolute;inset:0;z-index:3;pointer-events:none}
+#paintGuide svg{width:100%;height:100%;filter:drop-shadow(0 1px 0 rgba(248,243,230,.9))}
+.paintwrap .plabel{z-index:4}
+/* 文旅地图离线兜底 */
+#tourSvg{aspect-ratio:640/420;display:block;background:linear-gradient(180deg,#26443a,#16241e)}
+.tourbtns{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.tourbtns button{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;min-height:40px}
+.tourbtns button[aria-pressed="true"]{background:var(--gold);color:#241505;border-color:var(--gold)}
+/* 视频封面直达 */
+a.videocoverlink{position:absolute;inset:0;display:block}
+a.videocoverlink img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.88}
+a.videocoverlink .videocoverbtn{pointer-events:none}
+
+/* ===== 馆藏原衣样式（非随机生成） ===== */
+.officialbar{background:linear-gradient(160deg,#f7f0dc,#efe2c2);color:#3a2415;border:1px solid var(--gold);border-radius:14px;padding:12px 15px;font-size:13.5px;line-height:1.75;margin-bottom:12px}
+.officialbar b{color:#8c2b1d}
+.officialbar a{color:#8c2b1d;font-weight:700}
+.garment{height:auto;aspect-ratio:auto;width:min(90%,560px)}
+.officialPlaque{background:#f8f3e6;border:1px solid rgba(201,164,92,.9);border-radius:14px;padding:8px 8px 0;box-shadow:0 20px 42px rgba(0,0,0,.55)}
+.officialPlaque img{width:100%;height:auto;display:block;border-radius:8px;background:#f8f3e6}
+.officialPlaque figcaption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#4a3222;font-size:12px;line-height:1.5;padding:7px 4px 8px}
+.officialPlaque figcaption b{font-family:"Noto Serif SC",serif;font-size:13.5px;color:#8c2b1d}
+#season2d .sfig{height:auto;width:min(96%,540px);aspect-ratio:auto}
+.seasonOfficial{position:relative}
+.seasonOfficial .layerTag{position:absolute;left:10px;bottom:44px;background:rgba(24,16,9,.86);border:1px solid var(--gold);color:#f3e7d3;border-radius:10px;padding:6px 11px;font-size:12px;line-height:1.6;max-width:88%}
+.seasonOfficial .layerTag b{color:var(--gold)}
+.themebanner{display:flex;gap:14px;align-items:stretch;background:linear-gradient(120deg,#3a1d12,#241610 55%,#2c1a10);border:1px solid var(--gold);border-radius:20px;padding:12px;margin-bottom:14px;overflow:hidden}
+.themebanner img{width:92px;height:128px;object-fit:cover;object-position:top center;border-radius:12px;border:1px solid rgba(201,164,92,.6);flex:none}
+.themebanner .tbtext{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.themebanner h1{margin:0 0 5px;font-size:clamp(20px,5vw,30px);letter-spacing:.06em;color:#fff2e6}
+.themebanner h1 .seal2{display:inline-block;background:var(--red);color:#ffe9d9;border-radius:6px;padding:2px 9px;font-size:12px;letter-spacing:.18em;vertical-align:6px;margin-left:8px}
+.themebanner p{margin:0;font-size:13.5px;line-height:1.75;color:#e6d5b8}
+.themebanner .tbchips{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.themebanner .tbchips span{border:1px solid rgba(201,164,92,.55);color:var(--gold);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700}
+@media(max-width:560px){.themebanner img{width:72px;height:118px}}
+
+.garment{height:94%;width:min(84%,460px);top:50%;background:transparent}
+
+/* 小游戏与小细节 */
+#alignTarget{position:absolute;left:50%;top:50%;width:min(84%,460px);height:94%;transform:translate(-50%,-50%);z-index:2;pointer-events:none;display:none}
+#alignTarget.show{display:block}
+#alignTarget .robe{position:absolute;inset:6% 18% 2%;border:2.5px dashed #e8c87e;border-radius:46% 46% 18px 18px/16% 16% 18px 18px;background:rgba(201,164,92,.07)}
+#alignTarget .robe::before,#alignTarget .robe::after{content:"";position:absolute;top:9%;width:46%;height:34%;border:2.5px dashed rgba(232,200,126,.85);border-radius:14px;background:rgba(201,164,92,.05)}
+#alignTarget .robe::before{left:-44%;transform:rotate(24deg);transform-origin:100% 0}
+#alignTarget .robe::after{right:-44%;transform:rotate(-24deg);transform-origin:0 0}
+#alignTarget .alabel{position:absolute;left:50%;top:-6px;transform:translateX(-50%);background:rgba(10,6,4,.85);border:1px solid var(--gold);color:var(--gold);font-size:12px;font-weight:800;padding:4px 13px;border-radius:999px;white-space:nowrap}
+#flash{position:absolute;inset:0;background:#fff8ea;opacity:0;pointer-events:none;z-index:9}
+#flash.go{animation:flashgo .45s ease}
+@keyframes flashgo{0%{opacity:0}18%{opacity:.92}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#flash.go{animation:none}}
+.spark{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);z-index:9;pointer-events:none;box-shadow:0 0 12px rgba(201,164,92,.95)}
+.gamebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;background:linear-gradient(160deg,#3a2415,#241610);border:1px solid var(--gold);border-radius:14px;padding:11px 14px}
+.gamebar .ginfo{flex:1;min-width:170px;font-size:13.5px;line-height:1.6;color:#e6d5b8}
+.gamebar .ginfo b{color:var(--gold)}
+.livedot{color:#ff6a55}
+
+/* 数据馆 × 游艺融合 */
+.dgprogress{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(13,9,6,.55);border:1px solid var(--gold);border-radius:14px;padding:11px 14px;margin-bottom:14px}
+.dgprogress .dgptext{font-size:13.5px;line-height:1.6;color:#e6d5b8;flex:1;min-width:190px}
+.dgprogress .dgptext b{color:var(--gold)}
+.dgdots{display:flex;gap:6px;flex-wrap:wrap}
+.dgdot{width:40px;height:40px;min-height:40px;border-radius:50%;border:1.5px dashed var(--line);background:var(--panel);color:var(--dim);font-family:"Noto Serif SC",serif;font-weight:900;font-size:15px;padding:0}
+.dgdot.done{background:var(--red);border:1.5px solid var(--red2);color:#ffe9d9;transform:rotate(-4deg)}
+.dgdot:hover{border-color:var(--gold);color:var(--gold)}
+.dgdot.done:hover{color:#ffe9d9}
+button.barrow{width:100%;background:none;border:0;color:inherit;font:inherit;cursor:pointer;border-radius:10px;padding:4px 6px;text-align:left}
+button.barrow:hover,button.barrow.sel{background:rgba(201,164,92,.12);box-shadow:inset 0 0 0 1px rgba(201,164,92,.55)}
+button.fab{cursor:pointer;font:inherit;width:100%}
+button.fab.sel{box-shadow:0 0 0 2px var(--gold)}
+button.tev{display:block;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:10px;padding:9px 10px}
+button.tev:hover,button.tev.sel{background:rgba(201,164,92,.10);box-shadow:inset 0 0 0 1px rgba(201,164,92,.5)}
+.chartdetail{margin-top:12px;background:linear-gradient(160deg,#3a2415,#241610);border:1px solid var(--gold);border-radius:14px;padding:13px 16px;font-size:14px;line-height:1.75;color:#f3e7d3}
+.chartdetail b{color:var(--gold)}
+.chartdetail .btn{margin-top:10px}
+.banquetgrid article{cursor:pointer}
+.banquetgrid article:hover{border-color:var(--gold)}
+.banquetgrid .go{display:inline-block;margin-top:9px;color:var(--gold);font-size:12.5px;font-weight:800}
+/* 平面衣物图叠加二维人物 */
+.garment{height:auto;width:min(88%,520px);top:47%}
+.garment img{width:100%;display:block;pointer-events:none;filter:contrast(1.04) saturate(1.05);mix-blend-mode:multiply}
+#tryStage{background:radial-gradient(90% 70% at 50% 30%,#faf3e0 0%,#f3e7cd 55%,#e6d3ac 100%)}
+#tryStage .fallback .screen{background:linear-gradient(90deg,transparent 0 12%,rgba(140,43,29,.14) 12% 12.6%,transparent 12.6% 30%,rgba(140,43,29,.14) 30% 30.6%,transparent 30.6% 69.4%,rgba(140,43,29,.14) 69.4% 70%,transparent 70% 87.4%,rgba(140,43,29,.14) 87.4% 88%,transparent 88%)}
+#lady2d{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:92%;object-fit:contain;mix-blend-mode:multiply;pointer-events:none;z-index:2}
+.garment{z-index:4}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="where"><b>湖南博物院</b> · 马王堆一号汉墓 · 西汉初期</div>
+    <button class="chip" id="musicBtn" aria-pressed="false" style="margin-left:auto" title="古琴《流水》· Charlie Huang 演奏 · Wikimedia Commons · CC BY-SA 3.0">🎵 古风音乐 · 点我播放</button>
+    <audio id="bgm" src="assets/guqin.mp3" loop preload="auto" playsinline></audio>
+    <div class="collect"><span>游艺印章</span><span class="dots" id="collectDots"></span><b id="collectText">0/6</b></div>
+  </div>
+  <div class="numbers">
+    <div class="num"><b>200+</b><span>种纺织服饰</span></div>
+    <div class="num"><b>20 层</b><span>衣衾包裹</span></div>
+    <div class="num"><b>8 大类</b><span>绢纱罗绮锦绣绦组</span></div>
+    <div class="num"><b>49 克</b><span>最轻素纱襌衣</span></div>
+  </div>
+  <div class="themebanner">
+    <img src="assets/ff2aef6a0015.jpg" alt="辛追夫人二维人物原图：直裾广袖长袍正面">
+    <div class="tbtext">
+      <h1>《辛追夫人的家宴》· 衣橱开席<span class="seal2">君幸食</span></h1>
+      <p>轪侯府今夜设宴，衣橱就是席面：两百多件纺织服饰、三大刺绣、20 层衣衾，六处游艺全围着她的衣服转——试穿、翻卡、描红、寻宝，集齐六枚印入席。</p>
+      <div class="tbchips"><span>素纱襌衣 49 克</span><span>信期 · 长寿 · 乘云绣</span><span>20 层衣衾</span><span>二维人物试穿</span></div>
+    </div>
+  </div>
+  <section class="mapview" id="mapView" aria-label="衣橱小地图">
+    <div class="maphead">
+      <div>
+        <h2>《辛追夫人的家宴》· 轪侯府平面庭院<span class="seal2">家宴</span></h2>
+        <p>整座庭院画成一张<b>平面小地图</b>：用摇杆、WASD / 方向键带小蚕自由走，或点地面、点建筑走过去；走近按 <b>E</b> 或点红色按钮进入。集齐六枚印入席。</p>
+      </div>
+      <div class="seasonpick" id="mapSeasons" role="group" aria-label="庭院季节"></div>
+    </div>
+    <div class="mapstage" id="mapStage">
+      <canvas id="mapCanvas" aria-label="平面地图：用 WASD、方向键、摇杆或点击地面移动小蚕"></canvas>
+      <div class="maphud" id="mapHud"><b id="mapHudTitle">轪侯府 · 平面庭院</b><span class="obj" id="mapObjective">去任意一处建筑逛逛吧</span></div>
+      <div class="camtools" id="camTools">
+        <button id="cineReplay" class="wide">▶ 剧情开场</button>
+      </div>
+      <div class="joystick" id="joystick" aria-hidden="true"><div class="joyknob" id="joyKnob">蚕</div></div>
+      <button class="interactbtn" id="interactBtn" hidden>进入</button>
+      <div class="maptip" id="mapTip" role="status"></div>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="quest" id="questBox" aria-label="当前任务"><b>主线 · 家宴开席</b><span id="questText">跟随指引，逛遍六处游艺盖印</span></div>
+      <div class="cinebar top" aria-hidden="true"></div>
+      <div class="cinebar bot" aria-hidden="true"></div>
+      <div class="titlecard" id="titleCard" aria-hidden="true">
+        <div class="act">第 一 幕</div>
+        <h3>辛追夫人的家宴</h3>
+        <div class="rule"></div>
+        <div class="sub">轻 的 是 纱 · 厚 的 是 礼</div>
+      </div>
+      <div class="dialogue" id="dialogue" role="dialog" aria-label="剧情对白">
+        <span class="who" id="dlgWho">辛追夫人</span>
+        <p id="dlgText"></p>
+        <div class="drow">
+          <button id="dlgSkip" type="button">跳过剧情</button>
+          <button id="dlgNext" class="next" type="button">继续 ▸</button>
+        </div>
+      </div>
+    </div>
+    <div class="stationchips" id="stationChips" aria-label="游艺点快达"></div>
+    <div class="videochips" id="videoChips" aria-label="视频影壁触发点"><span class="vlabel">影壁放映 · 点标记或走近按 E 观看</span></div>
+    <p class="note"><b>平面小地图</b>：WASD / 方向键 / 左下摇杆带小蚕走，点地面走过去，点建筑直接前往；走近建筑、影壁或辛追夫人按 <b>E</b> 或点红色按钮互动，墙和建筑都撞不穿。在游戏页按 <b>Esc</b> 或点「返回小地图」回来。</p>
+  </section>
+
+  <div class="sources" aria-label="资料来源">
+    <b>资料来源</b> ·
+    <a href="https://www.hnmuseum.com/en/node/37" target="_blank" rel="noopener">湖南博物院官网 · 长沙马王堆汉墓陈列（基本陈列）</a> ·
+    <a href="https://www.amo.gov.hk/sc/visitor-centre/exhibitions/heritage-discovery-centre/han-exhibition/ag29/index.html" target="_blank" rel="noopener">绛紫绢地「长寿绣」丝绵袍尺寸（官方展览页）</a> ·
+    <a href="https://www.bilibili.com/video/BV19KmtYbEhp" target="_blank" rel="noopener">纪录片《马王堆》（湖南省博物馆官方账号）</a> ·
+    <a href="https://www.bilibili.com/video/BV1ugCuBSEgW/?spm_id_from=333.788.recommend_more_video.1" target="_blank" rel="noopener">《国宝时刻·T形帛画》（国家文物局）</a> ·
+    <a href="https://www.bilibili.com/video/BV1As411A7zZ/?spm_id_from=333.788.recommend_more_video.7" target="_blank" rel="noopener">《如果国宝会说话》素纱单衣（央视纪录）</a> ·
+    <a href="https://www.bilibili.com/video/BV17s421g7PB/?spm_id_from=333.788.recommend_more_video.10" target="_blank" rel="noopener">“生命艺术”马王堆数字大展宣传片（湖南省博物馆）</a> ·
+    <a href="https://camlab.fas.harvard.edu/exhibition/the-art-of-life-mawangdui-han-culture/" target="_blank" rel="noopener">哈佛 CAMLab「生命艺术」展览页</a> ·
+    <a href="https://www.gjrwls.com/jinghua/20250613/1118271975198818304.html" target="_blank" rel="noopener">《国家人文历史》素纱襌衣考</a> ·
+    <a href="https://www.hunan.gov.cn/topic/ccjhl/dsez/202108/t20210812_20315630.html" target="_blank" rel="noopener">湖南省人民政府 · 辛追夫人</a> ·
+    古风音乐：古琴《流水》（天闻阁琴谱本）Charlie Huang 演奏，<a href="https://commons.wikimedia.org/wiki/File:Liu_Shui.ogg" target="_blank" rel="noopener">Wikimedia Commons</a>，CC BY-SA 3.0
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="玩法">
+    <button class="tab" role="tab" aria-selected="true" data-mode="tryon">试穿坊<small>二维人物 · 馆藏原衣</small></button>
+    <button class="tab" role="tab" aria-selected="false" data-mode="paint">纹样描红<small>跟着模板画</small></button>
+    <button class="tab" role="tab" aria-selected="false" data-mode="cards">纹样翻卡<small>翻开看细节</small></button>
+    <button class="tab" role="tab" aria-selected="false" data-mode="hunt">纹样寻宝<small>拖动画面找</small></button>
+    <button class="tab" role="tab" aria-selected="false" data-mode="seasons">四季穿搭<small>春夏秋冬配衣</small></button>
+    <button class="tab" role="tab" aria-selected="false" data-mode="layers">20层叠层<small>逐层揭开</small></button>
+  </div>
+
+  <div class="backbar" id="backBar" hidden>
+    <button class="btn primary" id="backBtn">← 返回小地图</button>
+    <div class="backinfo"><b id="backTitle"></b><span id="backObj"></span></div>
+    <span class="stampbadge" id="backStamp">印章未盖</span>
+  </div>
+
+  <section class="panel active" id="panel-tryon">
+    <div class="stage" id="tryStage">
+      <div class="fallback show" id="tryFallback">
+        <div class="screen"></div>
+        <svg class="clouds" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#c9a45c" stroke-width="3" opacity=".55"><path d="M60 120 q40-44 84-18 q36-30 66 2 q34 8 22 34 q-12 24-52 14"/><path d="M560 90 q40-44 84-18 q36-30 66 2 q34 8 22 34 q-12 24-52 14"/><path d="M90 470 q36-38 74-15 q32-26 58 2 q30 7 19 30 q-10 21-46 12"/><path d="M600 500 q36-38 74-15 q32-26 58 2 q30 7 19 30 q-10 21-46 12"/></g><circle cx="400" cy="270" r="215" fill="none" stroke="#c9a45c" stroke-width="2" opacity=".35"/><circle cx="400" cy="270" r="196" fill="none" stroke="#c9a45c" stroke-width="1.4" stroke-dasharray="4 9" opacity=".4"/></svg>
+      </div>
+      <img id="lady2d" src="assets/ff2aef6a0015.jpg" alt="辛追夫人二维人物图：广袖长袍正面">
+      <div id="alignTarget" aria-hidden="true"><div class="robe"></div><span class="alabel">把衣物对齐到虚线里</span></div>
+      <div id="flash" aria-hidden="true"></div>
+      <div class="modebadge" id="tryModeBadge">二维人物 · 馆藏原衣叠加</div>
+      <div class="garment" id="garment" aria-label="拖动衣物对齐二维人物，双指缩放旋转">
+        <img id="garmentImg" src="assets/15aecfcf6f15.jpg" alt="直裾素纱襌衣馆藏原衣图">
+        <div class="gtag" id="garmentTag">直裾素纱襌衣 · 49克</div>
+      </div>
+      <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+      <div class="hint" id="tryHint">选一件馆藏原衣，拖到二维人物身上对齐肩线</div>
+    </div>
+    <div class="controls">
+      <div class="tryModes" role="group" aria-label="二维试穿看法">
+        <button class="chip" id="viewFigure" aria-pressed="true">二维人物试穿<small>原衣叠到人物身上</small></button>
+        <button class="chip" id="viewFlat" aria-pressed="false">馆藏原衣平铺<small>只看衣物本身</small></button>
+      </div>
+      <div class="chips" id="garmentChips"></div>
+      <div class="sliders">
+        <label>大小 <input type="range" id="scaleRange" min="40" max="180" value="100"></label>
+        <label>旋转 <input type="range" id="rotRange" min="-40" max="40" value="0"></label>
+        <label>纱的透光 <input type="range" id="opRange" min="25" max="100" value="88"></label>
+        <label>上下位置 <input type="range" id="yRange" min="20" max="80" value="47"></label>
+      </div>
+      <div class="btnrow">
+        <button class="btn" id="mirrorBtn" aria-pressed="false">左右翻转衣物</button>
+        <button class="btn" id="alignGameBtn" aria-pressed="false">玩对齐挑战</button>
+        <button class="btn gold" id="shotBtn">生成二维试穿图保存</button>
+      </div>
+      <div class="shot" id="shotBox">
+        <img id="shotImg" alt="二维试穿图预览">
+        <div><div style="font-weight:700;margin-bottom:2px">二维试穿图已生成</div>
+        <a id="shotLink" href="#" download="辛追夫人衣橱-二维试穿图.jpg">下载保存这张图</a></div>
+      </div>
+      <p class="note" id="alignNote">小游戏「对齐挑战」：虚线衣影会随机出现，把衣物图拖进虚线、大小也对上，85 分过关。双击衣物可复位，方向键也能微调。</p>
+      <p class="note" id="garmentNote"></p>
+      <p class="note"><b>样式依据</b>：五件衣物都是湖南博物院馆藏原衣图，形制、颜色、纹样照原衣，不另画随机纹样、不拼凑不存在的款式；乘云绣、信期绣只作为纹样细看，不冒充整件衣服。</p>
+      <p class="note" id="tryModeNote">二维玩法：点上方衣名换衣，拖动衣物对齐人物肩线，双指或滑杆调大小、旋转和透光；点「生成二维试穿图保存」就能把这一身存下来。</p>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-paint">
+    <div class="guidebox" aria-label="引导式描红任务">
+      <h3>不知道画什么？跟着任务描一幅</h3>
+      <p>选一个纹样模板，虚线会铺在画布上：<b>①描线 → ②填色 → ③点缀 → ④完成盖印</b>。每一步都会告诉你用什么工具、什么颜色，画够了自动进入下一步。</p>
+      <div class="chips" id="guideChips" style="margin-bottom:0"></div>
+      <p class="note" id="guideDetail" style="margin:9px 2px 0"></p>
+      <div class="guidesteps" id="guideSteps"></div>
+      <div class="btnrow">
+        <button class="btn gold" id="guideDoneBtn" disabled>完成任务 · 盖印</button>
+        <button class="btn" id="guideHintBtn">这一步怎么画？</button>
+      </div>
+      <p class="note" id="guideHint" style="margin-top:9px"></p>
+    </div>
+    <div class="paintwrap" id="paintWrap">
+      <img class="base" id="paintBase" src="assets/15aecfcf6f15.jpg" alt="直裾素纱襌衣馆藏原衣图">
+      <canvas id="paintCanvas"></canvas>
+      <div id="paintGuide" aria-hidden="true"></div>
+      <div class="plabel" id="paintLabel">底图：直裾素纱襌衣 · 馆藏原衣图</div>
+    </div>
+    <div class="controls">
+      <div class="chips" id="paintChips"></div>
+      <div class="swatches" id="swatches" aria-label="画笔颜色"></div>
+      <div class="sliders">
+        <label>画笔粗细 <input type="range" id="brushRange" min="2" max="42" value="10"></label>
+        <label>笔触浓淡 <input type="range" id="alphaRange" min="20" max="100" value="90"></label>
+      </div>
+      <div class="chips" id="toolChips">
+        <button class="chip" data-tool="brush" aria-pressed="true">自由画笔</button>
+        <button class="chip" data-tool="cloud" aria-pressed="false">云纹印章</button>
+        <button class="chip" data-tool="diamond" aria-pressed="false">菱纹印章</button>
+        <button class="chip" data-tool="bird" aria-pressed="false">凤鸟印章</button>
+        <button class="chip" data-tool="eraser" aria-pressed="false">橡皮</button>
+      </div>
+      <div class="btnrow">
+        <button class="btn" id="undoBtn">撤销一笔</button>
+        <button class="btn" id="clearBtn">清空重画</button>
+        <button class="btn gold" id="savePaintBtn">保存我的纹样</button>
+      </div>
+      <div class="shot" id="paintShotBox">
+        <img id="paintShotImg" alt="我的纹样作品预览">
+        <div><div style="font-weight:700;margin-bottom:2px">作品已生成</div>
+        <a id="paintShotLink" href="#" download="辛追夫人衣橱-我的纹样.jpg">下载保存这张作品</a></div>
+      </div>
+      <p class="note">汉代衣物以红、棕为主调，颜色数十种。在真文物轮廓上自由涂色、盖云纹菱纹印章——你画的是<span class="badge infer">现代创作</span>，底图是<span class="badge real">真文物</span>。手指和鼠标都能画，画布会记住每一笔，可逐步撤销。</p>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-cards">
+    <div class="cards" id="cards"></div>
+    <p class="note" style="margin-top:12px">点卡片翻开：正面是实物照片，背面是纹样寓意。六张全翻开，集齐衣橱图鉴。<span id="flipProgress" style="color:var(--gold);font-weight:700"></span></p>
+  </section>
+
+  <section class="panel" id="panel-hunt">
+    <div class="stage" id="huntStage">
+      <div class="pano show" id="huntPano"><img id="panoImg" src="assets/3c69739d8fcd.jpg" alt=""></div>
+      <div class="hud"><span id="huntCount">找到 0 / 6</span><span id="huntTimer">00:00</span></div>
+      <div class="crosshair" id="crosshair"><div class="ringc"></div></div>
+      <div id="hotspots"></div>
+      <div class="compass" id="compass"><div class="needle"></div></div>
+      <div class="toast" id="huntToast"></div>
+    </div>
+    <div class="controls">
+      <div class="btnrow">
+        <button class="btn primary" id="huntStartBtn">开始寻宝</button>
+        <button class="btn gold" id="pickBtn" disabled>拾取对准的宝物</button>
+      </div>
+      <p class="note" id="huntNote">六件宝物藏在刺绣全景图里：左右拖动画面寻找发光的热点，把它对准中央圆圈再拾取，集齐六件更厉害。</p>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-seasons">
+    <div class="seasonrow" id="seasonRow" role="group" aria-label="选择季节"></div>
+    <div class="outfitgrid">
+      <div class="figure" id="figureStage">
+        <div id="season2d"><div class="sfig" id="seasonFig"></div></div>
+        <div class="fighint" id="figHint">馆藏原衣实时换层 · 选一层就换一层</div>
+        <div class="seasondim" role="group" aria-label="四季穿搭馆藏原衣或二维人物图">
+          <button id="season2dBtn" aria-pressed="true">馆藏原衣</button>
+          <button id="seasonFigureBtn" aria-pressed="false">二维人物图</button>
+        </div>
+        <div class="figcap" id="figCap">春 · 家宴入席</div>
+      </div>
+      <div>
+        <div class="slot"><h3>贴身一层</h3><div class="opts" id="slotInner"></div></div>
+        <div class="slot"><h3>袍服一层</h3><div class="opts" id="slotMid"></div></div>
+        <div class="slot"><h3>罩衣 / 披帛</h3><div class="opts" id="slotOuter"></div></div>
+        <div class="controls" style="margin-top:4px">
+          <div class="scoreline"><span style="font-weight:700">时令适宜度</span><span class="big" id="seasonScore">—</span></div>
+          <div class="scorebar"><i id="seasonBar"></i></div>
+          <p class="note" id="seasonFeedback" style="margin-top:4px"></p>
+          <div class="btnrow" style="margin-top:12px">
+            <button class="btn gold" id="seasonRecommend">一键推荐搭配</button>
+            <button class="btn" id="seasonNext">换个季节试试</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="note">辛追夫人身裹 20 层衣衾，涵盖春夏秋冬四季穿盖<span class="badge real">真文物</span>；每一季具体怎么搭，是按面料厚薄与纹样寓意做的<span class="badge infer">史实推断</span>示意。适宜度达 80 分，即盖下四季穿搭轩的印章。</p>
+  </section>
+
+  <section class="panel" id="panel-layers">
+    <div class="layergrid">
+      <div class="stackwrap">
+        <div class="stack" id="layerStack"></div>
+        <div class="stackcap"><span>↑ 最外层（先揭开）</span><span id="layerProgress">20 层俱全</span><span>贴身层在最下面 ↓</span></div>
+      </div>
+      <div>
+        <div class="controls" style="margin-top:0">
+          <div class="sliders" style="grid-template-columns:1fr">
+            <label>逐层揭开 <input type="range" id="peelRange" min="1" max="20" value="20" aria-label="剩余层数"></label>
+          </div>
+          <div class="btnrow">
+            <button class="btn primary" id="peelOneBtn">揭开一层</button>
+            <button class="btn" id="coverOneBtn">盖回去</button>
+            <button class="btn gold" id="peelAllBtn">一键揭到贴身层</button>
+          </div>
+          <p class="note">拖动滑杆或点任意一层看它是什么。揭到最里层（第 1 层），盖下叠层阁的印章。</p>
+        </div>
+        <div class="detail" id="layerDetail" style="margin-top:12px"></div>
+      </div>
+    </div>
+    <p class="note">实录：贴身衣 2 件 + 包裹衣衾 18 层，9 道组带捆扎，外覆 2 件丝绵袍<span class="badge real">真文物</span>。每一层具体是哪种面料、对应哪个季节，为<span class="badge infer">史实推断</span>示意——面料取自出土的 8 大类：绢、纱、罗、绮、锦、绣、绦、组。</p>
+  </section>
+
+<section class="dataguan" id="dataGuan" aria-label="辛追夫人的家宴数据馆">
+  <div class="dghead">
+    <h2>家宴数据馆<span class="seal2">可视化</span></h2>
+    <p>博物馆文物数据可视化：把衣衾层数、素纱重量、面料类别与两千年时间线，编码成一眼能读懂的图表、地图与日历。</p>
+  </div>
+  <div class="legend" aria-label="视觉编码图例">
+    <span><i style="background:#c73e2c"></i>朱红 = 漆器 / 印章 / 可交互</span>
+    <span><i style="background:#c9a45c"></i>金 = 礼制 / 引导</span>
+    <span><i style="background:#6f8f5a"></i>绿 = 春 / 植被</span>
+    <span><i style="background:#33526b"></i>黛蓝 = 冬 / 水</span>
+    <span>条长 = 数量 · 位置 = 庭院方位 · 发光 = 触发点</span>
+  </div>
+  <div class="dgprogress" aria-label="游艺印章进度与数据馆联动">
+    <div class="dgdots" id="dgDots"></div>
+    <div class="dgptext" id="dgProgressText">六处游艺与数据馆共用一条收集线：逛一处、盖一印，数据就多懂一层。点印章字直接进对应游艺。</div>
+  </div>
+  <div class="dgtabs" role="tablist" aria-label="数据馆栏目">
+    <button role="tab" aria-selected="true" data-dg="charts">文物数据图表</button>
+    <button role="tab" aria-selected="false" data-dg="tourmap">湖南文旅地图</button>
+    <button role="tab" aria-selected="false" data-dg="calendar">四季衣历</button>
+    <button role="tab" aria-selected="false" data-dg="merch">文创衍生品</button>
+    <button role="tab" aria-selected="false" data-dg="showcase">项目展示 · 点评</button>
+  </div>
+
+  <div class="dgpanel active" id="dg-charts">
+    <div class="chips" id="chartPick" role="group" aria-label="选择数据集">
+      <button class="chip" data-chart="layers" aria-pressed="true">20 层衣衾构成</button>
+      <button class="chip" data-chart="gauze" aria-pressed="false">素纱重量对比</button>
+      <button class="chip" data-chart="fabric" aria-pressed="false">面料八大类</button>
+      <button class="chip" data-chart="timeline" aria-pressed="false">两千年时间线</button>
+    </div>
+    <div class="chartbox" id="chartBox" aria-live="polite"></div>
+    <div class="chartdetail" id="chartDetail">点任意一条数据，这里会讲它背后的文物故事，并带你去对应的游艺亲手玩。</div>
+    <p class="note" id="chartNote"></p>
+    <div class="banquetgrid">
+      <article data-go="map" tabindex="0" role="button" aria-label="宴席：回小地图入席 →"><h3>宴席</h3><p>遣册竹简记下随葬衣食，漆器上书「君幸食」「君幸酒」——生后一如生前，家宴在地下继续开席。</p><span class="go">回小地图入席 →</span></article>
+      <article data-go="hunt" tabindex="0" role="button" aria-label="食器：去 纹样寻宝林找宝 →"><h3>食器</h3><p>耳杯、漆盘、鼎壶成套出土，黑红漆器是汉代贵族餐桌的底色，庭院广场两侧的漆案即按此陈设。</p><span class="go">去 纹样寻宝林找宝 →</span></article>
+      <article data-go="cards" tabindex="0" role="button" aria-label="食材：去纹样翻卡亭 →"><h3>食材</h3><p>辛追夫人食道与胃中存有甜瓜子，遣册所记食物逾百种，从稻黍到瓜果，拼出一张西汉菜单。</p><span class="go">去纹样翻卡亭 →</span></article>
+      <article data-go="paint" tabindex="0" role="button" aria-label="乐舞：去纹样描红坊 →"><h3>乐舞</h3><p>瑟、竽等乐器与歌舞俑随葬，帛画亭旁的编钟架与瑟案，是家宴乐舞一隅的示意复原。</p><span class="go">去纹样描红坊 →</span></article>
+      <article data-go="tryon" tabindex="0" role="button" aria-label="服饰：去试穿坊穿上身 →"><h3>服饰</h3><p>200 余种纺织服饰、20 层衣衾、49 克素纱——六处游艺，正是这席家宴的更衣一区。</p><span class="go">去试穿坊穿上身 →</span></article>
+    </div>
+  </div>
+
+  <div class="dgpanel" id="dg-tourmap">
+    <div class="tourwrap">
+      <svg id="tourSvg" viewBox="0 0 640 420" role="img" aria-label="湖南民俗文旅示意地图（离线绘制，不依赖外网地图瓦片）：湘江、橘子洲、岳麓山、湖南博物院与马王堆位置示意">
+        <rect width="640" height="420" fill="#1d332a"/>
+        <path d="M330,-10 C300,90 350,170 310,260 C285,320 320,380 300,430" fill="none" stroke="#4a7a96" stroke-width="34" stroke-linecap="round" opacity=".8"/>
+        <path d="M330,-10 C300,90 350,170 310,260 C285,320 320,380 300,430" fill="none" stroke="#9fc6da" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+        <ellipse cx="295" cy="205" rx="17" ry="58" fill="#4d7245"/>
+        <path d="M60,330 L150,225 L245,330 Z" fill="#33513a"/>
+        <path d="M105,330 L180,255 L255,330 Z" fill="#2e4a3a" opacity=".9"/>
+        <path d="M430,150 L520,215 M430,150 L295,205 M295,205 L150,270 M430,150 L470,70" stroke="#c9a45c" stroke-width="2" stroke-dasharray="6 7" opacity=".65"/>
+        <text x="322" y="395" fill="#b9d2e8" font-size="15" font-weight="700">湘 江</text>
+        <text x="36" y="52" fill="#e8c87e" font-size="17" font-weight="900" font-family="serif">湖南民俗文旅 · 示意地图</text>
+        <text x="36" y="76" fill="#c8ab84" font-size="12">离线示意 · 节点大小 = 与家宴主题的关联度</text>
+        <g class="tournode" data-id="tongguan" style="cursor:pointer" tabindex="0" role="button" aria-label="铜官窑"><circle cx="470" cy="70" r="23" fill="#b06a35" opacity=".22"/><circle cx="470" cy="70" r="12" fill="#b06a35" stroke="#f3e7d3" stroke-width="2.5"/><text x="470" y="44" fill="#f3e7d3" font-size="15" font-weight="700" text-anchor="middle">铜官窑</text></g>
+        <g class="tournode" data-id="museum" style="cursor:pointer" tabindex="0" role="button" aria-label="湖南博物院"><circle cx="430" cy="150" r="28" fill="#c73e2c" opacity=".25"/><circle cx="430" cy="150" r="17" fill="#c73e2c" stroke="#f3e7d3" stroke-width="2.5"/><text x="430" y="119" fill="#f3e7d3" font-size="15" font-weight="700" text-anchor="middle">湖南博物院</text></g>
+        <g class="tournode" data-id="mawangdui" style="cursor:pointer" tabindex="0" role="button" aria-label="马王堆汉墓遗址"><circle cx="520" cy="215" r="25" fill="#c9a45c" opacity=".22"/><circle cx="520" cy="215" r="14" fill="#c9a45c" stroke="#f3e7d3" stroke-width="2.5"/><text x="520" y="187" fill="#f3e7d3" font-size="15" font-weight="700" text-anchor="middle">马王堆汉墓遗址</text></g>
+        <g class="tournode" data-id="juzizhou" style="cursor:pointer" tabindex="0" role="button" aria-label="橘子洲"><circle cx="295" cy="205" r="23" fill="#6f8f5a" opacity=".25"/><circle cx="295" cy="205" r="12" fill="#6f8f5a" stroke="#f3e7d3" stroke-width="2.5"/><text x="295" y="179" fill="#f3e7d3" font-size="15" font-weight="700" text-anchor="middle">橘子洲</text></g>
+        <g class="tournode" data-id="yuelu" style="cursor:pointer" tabindex="0" role="button" aria-label="岳麓山"><circle cx="150" cy="270" r="23" fill="#2e4a3a" opacity=".3"/><circle cx="150" cy="270" r="12" fill="#2e4a3a" stroke="#f3e7d3" stroke-width="2.5"/><text x="150" y="244" fill="#f3e7d3" font-size="15" font-weight="700" text-anchor="middle">岳麓山</text></g>
+        <g class="tournode" data-id="xiangjiang" style="cursor:pointer" tabindex="0" role="button" aria-label="湘江"><circle cx="300" cy="345" r="23" fill="#33526b" opacity=".3"/><circle cx="300" cy="345" r="12" fill="#33526b" stroke="#f3e7d3" stroke-width="2.5"/><text x="300" y="319" fill="#f3e7d3" font-size="15" font-weight="700" text-anchor="middle">湘江</text></g>
+      </svg>
+      <div class="tourbtns" id="tourBtns" aria-label="文旅节点快选"></div>
+      <div class="tourcard" id="tourCard"><span class="tag">核心展馆</span><h3>湖南博物院</h3><p>长沙马王堆汉墓陈列所在地：辛追夫人、素纱襌衣、T 形帛画三大镇馆之宝同馆展出，是这席家宴的「原址」。西望橘子洲约三公里。点地图节点或下方按钮看其他文旅名片。</p></div>
+    </div>
+    <p class="note">这张图是页面内离线绘制的示意地图（非测绘地图、不加载外网瓦片，断网也能看）：以湘江为轴，岳麓山与橘子洲在西、湖南博物院与马王堆遗址在东。点任意节点看文旅名片；博物院西望橘子洲约三公里。</p>
+  </div>
+
+  <div class="dgpanel" id="dg-calendar">
+    <div class="calgrid" id="calGrid" aria-label="四季衣历"></div>
+    <div class="tourcard" id="calCard"></div>
+    <p class="note">衍生品示意 · 四季衣历：颜色编码季节，纹样编码寓意。点月份看当月推荐穿搭与民俗节点，再去「四季穿搭轩」亲自搭一身。</p>
+  </div>
+
+
+  <div class="dgpanel" id="dg-merch">
+    <div class="merchgrid">
+      <article class="merch">
+        <div class="mock mock-postcard"><img src="assets/7ab33e935506.jpg" alt="T形帛画明信片示意"></div>
+        <div class="info"><span class="concept">概念设计 · 可下载</span>
+          <h3>《辛追夫人的家宴》明信片</h3>
+          <p>T 形帛画为视觉主体，朱红印章收尾——把升仙图寄给朋友。</p>
+          <div class="btnrow" style="margin-top:12px"><button class="btn gold" id="postcardBtn">生成并下载明信片</button></div>
+        </div>
+      </article>
+      <article class="merch">
+        <div class="mock mock-stickers">
+          <img src="assets/de588fab4318.jpg" alt="信期绣贴纸示意"><img src="assets/fbd4f2086ebf.jpg" alt="长寿绣贴纸示意"><img src="assets/60d576604399.jpg" alt="乘云绣贴纸示意">
+        </div>
+        <div class="info"><span class="concept">概念设计</span>
+          <h3>三大刺绣贴纸包</h3>
+          <p>信期守信、长寿吉祥、乘云升仙——圆形贴纸对应纹样翻卡亭的三张主卡。</p></div>
+      </article>
+      <article class="merch">
+        <div class="mock mock-tote"><div class="tote"><img src="assets/60d576604399.jpg" alt="乘云绣帆布包示意"></div></div>
+        <div class="info"><span class="concept">概念设计</span>
+          <h3>乘云绣帆布包</h3>
+          <p>凤鸟乘云居中，米白底衬汉纹——把升仙的愿望背在肩上逛博物院。</p></div>
+      </article>
+      <article class="merch">
+        <div class="mock mock-scarf"><img src="assets/9fcdbe21384e.jpg" alt="长寿绣丝巾示意"></div>
+        <div class="info"><span class="concept">概念设计</span>
+          <h3>长寿绣丝巾</h3>
+          <p>凤鸟卷草满幅延展，朱红底色呼应漆器——素纱的轻，丝巾来续。</p></div>
+      </article>
+      <article class="merch">
+        <div class="mock mock-cal"><div class="calmock">
+          <i style="background:#6f8f5a"></i><i style="background:#c19a4b"></i><i style="background:#b06a35"></i><i style="background:#33526b"></i>
+          <i style="background:#7d9b5e"></i><i style="background:#a87b2f"></i><i style="background:#8c4a2a"></i><i style="background:#2e4f47"></i>
+        </div></div>
+        <div class="info"><span class="concept">概念设计 · 见衣历页</span>
+          <h3>四季衣历台历</h3>
+          <p>十二个月、十二身衣，颜色编码季节——数据馆「四季衣历」就是它的数字版。</p></div>
+      </article>
+      <article class="merch">
+        <div class="mock mock-seal"><div class="sealmock">宴</div></div>
+        <div class="info"><span class="concept">概念设计</span>
+          <h3>家宴印章冰箱贴</h3>
+          <p>集齐六印的仪式感做成实物：一枚朱红「宴」字印，盖在冰箱上。</p></div>
+      </article>
+    </div>
+    <p class="note">文创为课程概念示意：纹样取自出土刺绣与帛画，视觉编码与游戏内图鉴、衣历、印章系统保持一致。</p>
+  </div>
+
+  <div class="dgpanel" id="dg-showcase">
+    <div class="showgrid">
+      <div class="showcard">
+        <h3>项目展示 · 《辛追夫人的家宴》</h3>
+        <p><b>叙事</b>：以一席家宴为线，侍女小蚕带观众逛平面轪侯府——更衣、入席、观乐、看帛画升仙，文物从展柜回到生活现场。</p>
+        <p><b>数据可视化</b>：衣衾层数、素纱克重、面料类别、发掘时间线，分别用条长、位置、颜色与发光标记编码，图例即读图钥匙。</p>
+        <p><b>交互叙事</b>：移动探索触发建筑、影壁放映与人物对话；盖印进度把六个玩法串成一条收集线。</p>
+        <p><b>艺术 × 科技</b>：平面小地图带小蚕逛庭院，二维人物衣物试穿、引导式纹样描红与官方宣传片封面直达同场，传统纹样在数字媒介里再生。</p>
+      </div>
+      <div class="showcard">
+        <h3>自评</h3>
+        <div id="selfEval"></div>
+        <div class="scoreline"><span style="font-weight:700">自评均分</span><span class="big" id="selfScore">—</span></div>
+        <div class="scorebar"><i id="selfBar"></i></div>
+        <p class="note">拖动滑杆为四个维度打分，均分实时更新。</p>
+      </div>
+    </div>
+    <div class="showcard" style="margin-top:14px">
+      <h3>互评 / 点评</h3>
+      <div class="stars" id="starRow" role="group" aria-label="评分星级"></div>
+      <div class="reviewform">
+        <input id="reviewName" type="text" maxlength="16" placeholder="你的名字（选填）" aria-label="你的名字">
+        <input id="reviewText" type="text" maxlength="120" placeholder="写一句点评：亮点、建议，或最喜欢的一席…" aria-label="点评内容">
+        <button class="btn primary" id="reviewBtn">发表点评</button>
+      </div>
+      <div class="chips" style="margin-top:10px">
+        <button class="chip quickreview">平面庭院带小蚕逛很生动</button>
+        <button class="chip quickreview">数据图一眼能读懂</button>
+        <button class="chip quickreview">影壁放映很加分</button>
+        <button class="chip quickreview">希望再加食器图鉴</button>
+      </div>
+      <ul class="reviewlist" id="reviewList"></ul>
+      <p class="note">点评只在本页即时展示，刷新后不保存。</p>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <div class="seal">马王堆</div>
+    <div class="motto">轻的是纱 · 厚的是礼</div>
+    <div>辛追夫人身裹 20 层衣衾：贴身衣 2 件 + 包裹衣衾 18 层，9 道组带捆扎，外覆 2 件丝绵袍。<span class="badge real">真文物</span> 为出土实物；逐层对应四季为<span class="badge infer">史实推断</span>示意，非逐层实录。图片为课程内部参考，公开发布前请确认授权。</div>
+  </footer>
+</div>
+<script>
+/* ===== 2D 精致插画：广袖长裙人物 + 衣物 ===== */
+(function(){
+"use strict";
+var uid=0;
+function robeSil(){
+ return "M200 138 C168 142 146 152 132 168 C96 196 58 252 40 322 C32 356 38 398 58 428 C76 454 112 448 138 420 C146 470 138 545 118 612 L282 612 C262 545 254 470 262 420 C288 448 324 454 342 428 C362 398 368 356 360 322 C342 252 304 196 268 168 C254 152 232 142 200 138 Z";
+}
+function defs(id,c){
+ var pat=c.pattern?'<pattern id="p'+id+'" width="170" height="170" patternUnits="userSpaceOnUse" patternTransform="rotate(-4)"><rect width="170" height="170" fill="'+c.base+'"/><image href="'+c.pattern+'" width="170" height="170" preserveAspectRatio="xMidYMid slice" opacity="'+(c.patOp==null?.88:c.patOp)+'"/></pattern>':"";
+ return '<defs>'+pat+
+ '<linearGradient id="g'+id+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+(c.base2||c.base)+'"/><stop offset=".45" stop-color="'+c.base+'"/><stop offset="1" stop-color="'+(c.base3||c.base)+'"/></linearGradient>'+
+ '<linearGradient id="s'+id+'" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".38" stop-color="#fff" stop-opacity=".34"/><stop offset=".55" stop-color="#fff" stop-opacity=".05"/><stop offset=".78" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'+
+ '<clipPath id="c'+id+'"><path d="'+robeSil()+'"/></clipPath></defs>';
+}
+function folds(){
+ var f="",xs=[150,172,228,250];
+ xs.forEach(function(x,i){
+  f+='<path d="M'+x+' 330 C '+(x-14)+' 430 '+(x-20)+' 530 '+(x-26)+' 606" fill="none" stroke="rgba(70,35,12,.20)" stroke-width="3.2" stroke-linecap="round"/>';
+  f+='<path d="M'+(x+9)+' 336 C '+(x-2)+' 435 '+(x-8)+' 532 '+(x-14)+' 604" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2.4" stroke-linecap="round"/>';
+ });
+ f+='<path d="M132 180 C104 238 78 310 66 402 M268 180 C296 238 322 310 334 402" fill="none" stroke="rgba(70,35,12,.22)" stroke-width="3.4" stroke-linecap="round"/>';
+ f+='<path d="M150 196 C128 258 112 330 108 404 M250 196 C272 258 288 330 292 404" fill="none" stroke="rgba(255,255,255,.24)" stroke-width="2.6" stroke-linecap="round"/>';
+ f+='<path d="M168 250 C176 292 178 330 174 372 M232 250 C224 292 222 330 226 372" fill="none" stroke="rgba(70,35,12,.16)" stroke-width="2.6" stroke-linecap="round"/>';
+ return f;
+}
+function robeSVG(c,opts){
+ opts=opts||{};var id=++uid;
+ var fill=c.pattern?('url(#p'+id+')'):('url(#g'+id+')');
+ var trim=c.trim||"#8c2b1d",sash=c.sash||"#c9a45c";
+ var inner="";
+ if(c.shawlOnly){
+  inner='<path d="M146 150 C120 250 108 380 122 520 L166 520 C158 390 166 262 188 176 Z" fill="'+fill+'" stroke="'+trim+'" stroke-width="3"/>'+
+  '<path d="M254 150 C280 250 292 380 278 520 L234 520 C242 390 234 262 212 176 Z" fill="'+fill+'" stroke="'+trim+'" stroke-width="3"/>'+
+  '<path d="M146 150 C172 128 228 128 254 150 L238 184 C218 166 182 166 162 184 Z" fill="'+fill+'" stroke="'+trim+'" stroke-width="3"/>'+
+  '<path d="M122 520 L166 520 L162 552 L128 552 Z M234 520 L278 520 L272 552 L238 552 Z" fill="'+trim+'" opacity=".85"/>';
+  return '<svg viewBox="0 0 400 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+(opts.label||"2D 衣物插画")+'" style="width:100%;height:100%;display:block;opacity:'+(c.opacity==null?1:c.opacity)+'">'+defs(id,c)+inner+'</svg>';
+ }
+ var wrapLine=c.style==="quju"
+  ?'<path d="M200 238 C232 272 250 300 262 340 L262 612 L138 612 C146 470 150 360 200 238 Z" fill="rgba(255,255,255,.10)"/><path d="M200 238 C232 272 250 300 262 340" fill="none" stroke="'+trim+'" stroke-width="5" stroke-linecap="round"/>'
+  :'<path d="M200 240 L200 612" stroke="rgba(70,35,12,.28)" stroke-width="3"/><path d="M188 252 L188 600" stroke="rgba(255,255,255,.30)" stroke-width="2"/>';
+ var layers="";
+ if(c.style==="layers"){
+  var cols=["#7d5c33","#96703e","#a8743f","#b98d5a","#cbb27e","#dcc493"];
+  cols.forEach(function(col,i){
+   var y=520+i*15;
+   layers+='<path d="M'+(126-i*2)+' '+y+' L'+(274+i*2)+' '+y+' L'+(278+i*2)+' '+(y+13)+' L'+(122-i*2)+' '+(y+13)+' Z" fill="'+col+'" opacity=".92"/>';
+  });
+ }
+ var shawl=c.shawl?('<path d="M148 152 C126 252 116 372 128 500 L164 500 C156 378 164 262 186 182 Z" fill="url(#p'+id+')" opacity=".96" stroke="'+trim+'" stroke-width="2.5"/>'+
+  '<path d="M252 152 C274 252 284 372 272 500 L236 500 C244 378 236 262 214 182 Z" fill="url(#p'+id+')" opacity=".96" stroke="'+trim+'" stroke-width="2.5"/>'):"";
+ inner=
+ '<ellipse cx="200" cy="620" rx="118" ry="14" fill="rgba(0,0,0,.28)"/>'+
+ '<path d="'+robeSil()+'" fill="'+fill+'" stroke="rgba(74,40,16,.55)" stroke-width="2.5"/>'+
+ '<g clip-path="url(#c'+id+')">'+
+   '<rect x="20" y="120" width="360" height="510" fill="url(#g'+id+')" opacity="'+(c.pattern?.28:.55)+'"/>'+
+   wrapLine+folds()+layers+
+   '<rect x="20" y="120" width="360" height="510" fill="url(#s'+id+')"/>'+
+   '<path d="M40 322 C58 398 92 438 138 420 L132 452 C82 466 40 414 34 344 Z" fill="rgba(70,35,12,.16)"/>'+
+   '<path d="M360 322 C342 398 308 438 262 420 L268 452 C318 466 360 414 366 344 Z" fill="rgba(70,35,12,.16)"/>'+
+ '</g>'+shawl+
+ /* 交领 */
+ '<path d="M164 146 L200 238 L176 252 L140 168 Z" fill="'+trim+'"/><path d="M236 146 L200 238 L224 252 L260 168 Z" fill="'+trim+'" opacity=".92"/>'+
+ '<path d="M164 146 L200 238 L188 246 L152 162 Z" fill="rgba(255,242,220,.88)"/><path d="M236 146 L200 238 L212 246 L248 162 Z" fill="rgba(255,242,220,.72)"/>'+
+ '<path d="M172 150 L200 216 L228 150 C214 140 186 140 172 150 Z" fill="#f7e8d2"/>'+
+ /* 袖口缘边 + 手 */
+ '<path d="M44 398 C66 438 104 446 138 420 L146 448 C104 482 52 458 38 410 Z" fill="'+trim+'"/>'+
+ '<path d="M356 398 C334 438 296 446 262 420 L254 448 C296 482 348 458 362 410 Z" fill="'+trim+'"/>'+
+ '<g fill="#f2cfa9" stroke="rgba(140,90,50,.45)" stroke-width="1.4"><ellipse cx="104" cy="452" rx="15" ry="21" transform="rotate(-18 104 452)"/><ellipse cx="296" cy="452" rx="15" ry="21" transform="rotate(18 296 452)"/></g>'+
+ '<path d="M94 466 q4 12 10 16 M104 470 q2 12 8 17 M306 466 q-4 12 -10 16 M296 470 q-2 12 -8 17" fill="none" stroke="rgba(140,90,50,.55)" stroke-width="2" stroke-linecap="round"/>'+
+ /* 腰带与垂绦 */
+ '<path d="M146 300 L254 300 L258 330 L142 330 Z" fill="'+sash+'" stroke="rgba(90,55,10,.5)" stroke-width="1.6"/>'+
+ '<path d="M146 306 L254 306 M144 322 L256 322" stroke="rgba(255,255,255,.45)" stroke-width="2"/>'+
+ '<circle cx="200" cy="315" r="11" fill="'+trim+'" stroke="#f0d9a8" stroke-width="2.4"/><circle cx="200" cy="315" r="4" fill="#f0d9a8"/>'+
+ '<path d="M192 326 C186 372 184 414 190 458 L204 458 C200 412 200 370 204 326 Z" fill="'+sash+'" opacity=".94"/>'+
+ '<path d="M190 458 L204 458 L200 482 L194 482 Z" fill="'+trim+'"/>'+
+ /* 下摆缘边 */
+ '<path d="M118 592 L282 592 L282 612 L118 612 Z" fill="'+trim+'" opacity=".9"/>'+
+ '<path d="M122 598 L278 598" stroke="rgba(240,217,168,.8)" stroke-width="2" stroke-dasharray="7 6"/>';
+ return '<svg viewBox="0 0 400 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+(opts.label||"2D 广袖长裙插画")+'" style="width:100%;height:100%;display:block;opacity:'+(c.opacity==null?1:c.opacity)+'">'+defs(id,c)+hanger+inner+'</svg>';
+}
+function ladyBaseSVG(label){
+ var id=++uid;
+ return '<svg viewBox="0 0 400 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+(label||"2D 辛追夫人插画：高髻、广袖长裙")+'" style="width:100%;height:100%;display:block">'+
+ '<defs><radialGradient id="bl'+id+'" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e88a7a" stop-opacity=".55"/><stop offset="1" stop-color="#e88a7a" stop-opacity="0"/></radialGradient>'+
+ '<linearGradient id="sk'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8e3c8"/><stop offset="1" stop-color="#eec39c"/></linearGradient>'+
+ '<linearGradient id="hr'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2417"/><stop offset="1" stop-color="#170d07"/></linearGradient></defs>'+
+ /* 后发与内裙 */
+ '<path d="M138 92 C118 180 124 300 146 400 L254 400 C276 300 282 180 262 92 C238 52 162 52 138 92 Z" fill="url(#hr'+id+')"/>'+
+ '<path d="M150 330 L250 330 L292 618 L108 618 Z" fill="#f1e4c9"/>'+
+ '<path d="M168 340 L150 612 M192 342 L188 614 M216 342 L226 614 M238 340 L262 610" stroke="rgba(150,110,60,.35)" stroke-width="3" fill="none"/>'+
+ '<path d="M108 600 L292 600 L292 618 L108 618 Z" fill="#c9a45c" opacity=".75"/>'+
+ '<ellipse cx="168" cy="626" rx="24" ry="9" fill="#8c2b1d"/><ellipse cx="232" cy="626" rx="24" ry="9" fill="#8c2b1d"/>'+
+ '<path d="M150 620 q18-12 36 0 M214 620 q18-12 36 0" fill="none" stroke="#f0d9a8" stroke-width="3"/>'+
+ /* 脖颈与内领 */
+ '<path d="M184 128 L184 168 C184 184 216 184 216 168 L216 128 Z" fill="url(#sk'+id+')"/>'+
+ '<path d="M184 150 C194 162 206 162 216 150 L216 168 C206 180 194 180 184 168 Z" fill="rgba(190,130,80,.28)"/>'+
+ '<path d="M158 162 L200 232 L242 162 L262 182 L200 268 L138 182 Z" fill="#f7ecd4" stroke="#c9a45c" stroke-width="2.5"/>'+
+ /* 耳与耳坠 */
+ '<ellipse cx="151" cy="108" rx="10" ry="16" fill="url(#sk'+id+')"/><ellipse cx="249" cy="108" rx="10" ry="16" fill="url(#sk'+id+')"/>'+
+ '<circle cx="150" cy="132" r="5" fill="#c9a45c"/><path d="M150 137 q0 14 0 22" stroke="#c9a45c" stroke-width="2.4"/><circle cx="150" cy="164" r="4.5" fill="#7fae9a"/>'+
+ '<circle cx="250" cy="132" r="5" fill="#c9a45c"/><path d="M250 137 q0 14 0 22" stroke="#c9a45c" stroke-width="2.4"/><circle cx="250" cy="164" r="4.5" fill="#7fae9a"/>'+
+ /* 脸 */
+ '<path d="M200 42 C238 42 254 74 251 108 C248 140 228 166 200 168 C172 166 152 140 149 108 C146 74 162 42 200 42 Z" fill="url(#sk'+id+')"/>'+
+ '<ellipse cx="168" cy="128" rx="17" ry="11" fill="url(#bl'+id+')"/><ellipse cx="232" cy="128" rx="17" ry="11" fill="url(#bl'+id+')"/>'+
+ /* 眉眼 */
+ '<path d="M158 92 C168 84 184 83 193 89" fill="none" stroke="#3a2417" stroke-width="4.4" stroke-linecap="round"/>'+
+ '<path d="M242 92 C232 84 216 83 207 89" fill="none" stroke="#3a2417" stroke-width="4.4" stroke-linecap="round"/>'+
+ '<path d="M161 106 C169 99 185 99 192 106 C185 112 169 112 161 106 Z" fill="#fff8ee"/>'+
+ '<path d="M239 106 C231 99 215 99 208 106 C215 112 231 112 239 106 Z" fill="#fff8ee"/>'+
+ '<circle cx="177" cy="106" r="5.6" fill="#2a170c"/><circle cx="223" cy="106" r="5.6" fill="#2a170c"/>'+
+ '<circle cx="179" cy="104" r="1.8" fill="#fff"/><circle cx="225" cy="104" r="1.8" fill="#fff"/>'+
+ '<path d="M160 106 C169 98 186 98 193 105 M240 106 C231 98 214 98 207 105" fill="none" stroke="#2a170c" stroke-width="3.2" stroke-linecap="round"/>'+
+ '<path d="M161 105 l-6-4 M239 105 l6-4" stroke="#2a170c" stroke-width="2.6" stroke-linecap="round"/>'+
+ /* 鼻唇花钿 */
+ '<path d="M200 112 C197 122 196 128 200 132 C203 134 207 133 209 131" fill="none" stroke="rgba(160,100,60,.65)" stroke-width="2.4" stroke-linecap="round"/>'+
+ '<path d="M185 146 C192 140 198 143 200 146 C202 143 208 140 215 146 C209 155 191 155 185 146 Z" fill="#b83a2c"/>'+
+ '<path d="M188 146 C195 149 205 149 212 146" fill="none" stroke="#7d1f14" stroke-width="1.8"/>'+
+ '<g fill="#c73e2c"><circle cx="200" cy="72" r="3.4"/><circle cx="191" cy="77" r="2.7"/><circle cx="209" cy="77" r="2.7"/><circle cx="200" cy="81" r="2.4"/></g>'+
+ /* 头发：中分、高髻、垂鬓 */
+ '<path d="M146 104 C140 48 168 26 200 26 C232 26 260 48 254 104 C248 66 228 48 200 48 C172 48 152 66 146 104 Z" fill="url(#hr'+id+')"/>'+
+ '<path d="M200 30 C196 40 196 44 200 50 C204 44 204 40 200 30" fill="rgba(255,235,200,.20)"/>'+
+ '<path d="M158 52 C172 38 190 33 200 33 M242 52 C228 38 210 33 200 33" fill="none" stroke="rgba(255,220,170,.28)" stroke-width="2.4" stroke-linecap="round"/>'+
+ '<ellipse cx="200" cy="24" rx="34" ry="24" fill="url(#hr'+id+')"/>'+
+ '<path d="M170 22 C186 10 214 10 230 22 M174 34 C188 24 212 24 226 34" fill="none" stroke="rgba(255,220,170,.30)" stroke-width="2.6" stroke-linecap="round"/>'+
+ '<path d="M152 84 C146 140 148 196 158 238 L172 232 C164 184 162 132 166 92 Z" fill="url(#hr'+id+')"/>'+
+ '<path d="M248 84 C254 140 252 196 242 238 L228 232 C236 184 238 132 234 92 Z" fill="url(#hr'+id+')"/>'+
+ /* 金簪步摇 */
+ '<path d="M158 14 L246 34" stroke="#d9b36a" stroke-width="5" stroke-linecap="round"/>'+
+ '<circle cx="156" cy="13" r="7" fill="#c73e2c" stroke="#f0d9a8" stroke-width="2.2"/>'+
+ '<circle cx="248" cy="35" r="5.5" fill="#f0d9a8"/>'+
+ '<path d="M248 40 q2 18-3 30 M240 38 q-1 16-6 26" fill="none" stroke="#d9b36a" stroke-width="2.2"/>'+
+ '<circle cx="245" cy="74" r="4" fill="#7fae9a"/><circle cx="234" cy="68" r="3.4" fill="#e8a7b8"/>'+
+ '</svg>';
+}
+var GARMENT2D=[
+ {base:"#f3e7cf",base2:"#fff8e8",base3:"#e2d0ab",pattern:"assets/bd7d87f0d8db.jpg",patOp:.42,trim:"#9c2d1c",sash:"#c9a45c",style:"zhiju"},
+ {base:"#e8d8b8",base2:"#f7ecd4",base3:"#cdb287",pattern:"assets/57464e4bff97.jpg",patOp:.45,trim:"#6d2015",sash:"#c9a45c",style:"quju"},
+ {base:"#8c3a26",base2:"#b85a3a",base3:"#5c1f12",pattern:"assets/fbd4f2086ebf.jpg",patOp:.92,trim:"#5c1a10",sash:"#8c2b1d",style:"quju"},
+ {base:"#6d2a1c",base2:"#93402a",base3:"#471708",pattern:"assets/60d576604399.jpg",patOp:.9,trim:"#c9a45c",sash:"#c9a45c",style:"quju",shawl:true},
+ {base:"#a8743f",base2:"#c99a5e",base3:"#6d4520",pattern:"assets/9fcdbe21384e.jpg",patOp:.72,trim:"#4d150c",sash:"#6d2015",style:"layers"}
+];
+var OUTFIT2D={
+ susha:GARMENT2D[0],juan:{base:"#e6d3ac",base2:"#f5e8ca",base3:"#c8ab78",trim:"#8c6a3a",sash:"#a87b2f",style:"zhiju"},
+ mian:{base:"#c8a184",base2:"#e2c2a4",base3:"#9a7250",pattern:"assets/fbd4f2086ebf.jpg",patOp:.55,trim:"#6d2015",sash:"#8c2b1d",style:"quju"},
+ quju:{base:"#d9b49a",base2:"#efcfb4",base3:"#b08364",pattern:"assets/de588fab4318.jpg",patOp:.72,trim:"#6d2015",sash:"#c9a45c",style:"quju"},
+ yinhua:{base:"#e8dcc2",base2:"#fff4dc",base3:"#c9b184",pattern:"assets/3c69739d8fcd.jpg",patOp:.78,trim:"#8c2b1d",sash:"#c9a45c",style:"quju"},
+ changshou:GARMENT2D[2],
+ chengyun:{base:"#7a2e1e",base2:"#9c4630",base3:"#521a0e",pattern:"assets/60d576604399.jpg",patOp:.95,trim:"#c9a45c",sash:"#c9a45c",shawlOnly:true},
+ sushaOuter:{base:"#f3e7cf",base2:"#fff8e8",base3:"#e2d0ab",pattern:"assets/bd7d87f0d8db.jpg",patOp:.35,trim:"#9c2d1c",sash:"#c9a45c",style:"zhiju",opacity:.55},
+ dapao:{base:"#9a7a58",base2:"#bfa07a",base3:"#6d4f30",pattern:"assets/9fcdbe21384e.jpg",patOp:.7,trim:"#4d150c",sash:"#6d2015",style:"quju"}
+};
+window.Art2D={robeSVG:robeSVG,ladyBaseSVG:ladyBaseSVG,GARMENT2D:GARMENT2D,OUTFIT2D:OUTFIT2D};
+})();
+
+</script>
+<script>
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+
+/* ---------- data (from data.json, 湖南博物院马王堆) ---------- */
+var GARMENTS=[
+ {id:"susha-zhi",name:"直裾素纱襌衣",img:"assets/15aecfcf6f15.jpg",tag:"直裾素纱襌衣 · 49克 · 一级品6277",real:true,cap:"衣长128cm · 通袖190cm · 49克",
+  note:"<span class='badge real'>馆藏原衣</span> 湖南博物院藏，文物号一级品6277：重 49 克，衣长 128 厘米、通袖 190 厘米、袖口宽 30 厘米、腰宽 49 厘米、下摆宽 50 厘米、领缘宽 5.5 厘米。试穿时叠加馆藏原衣图，形制照原衣。"},
+ {id:"susha-qu",name:"曲裾素纱襌衣",img:"assets/ef987710c3e2.jpg",tag:"曲裾素纱襌衣 · 48克 · 一级品6276",real:true,cap:"衣长160cm · 通袖195cm · 48克",
+  note:"<span class='badge real'>馆藏原衣</span> 湖南博物院藏，文物号一级品6276：重 48 克，衣长 160 厘米、通袖 195 厘米、袖宽 27 厘米、腰宽 48 厘米、下摆宽 49 厘米、领缘宽 7 厘米。曲裾绕身下摆，斜垂绕身一周。"},
+ {id:"zhuhong",name:"朱红菱纹罗曲裾式丝绵袍",img:"assets/5e9bce179e4c.jpg",tag:"朱红菱纹罗曲裾式丝绵袍 · 衣长140cm",real:true,cap:"衣长140cm · 通袖245cm",
+  note:"<span class='badge real'>馆藏原衣</span> 马王堆一号墓出土，现藏湖南博物院：衣长 140 厘米、两袖通长 245 厘米。朱红菱纹罗面、素绢缘边，曲裾斜绕——照馆藏原衣，不改色、不加纹。"},
+ {id:"yinhua",name:"印花敷彩黄纱丝绵袍",img:"assets/9733b83b8c10.jpg",tag:"印花敷彩黄纱丝绵袍 · 衣长132cm",real:true,cap:"衣长132cm · 通袖228cm · 编号6291",
+  note:"<span class='badge real'>馆藏原衣</span> 马王堆一号墓出土，现藏湖南博物院，文物编号 6291：衣长 132 厘米、两袖通长 228 厘米。直裾、有腰线，印花与彩绘结合的藤蔓纹样照原衣呈现。"},
+ {id:"changshou",name:"绛紫绢地「长寿绣」丝绵袍",img:"assets/9fcdbe21384e.jpg",tag:"绛紫绢地长寿绣丝绵袍 · 衣长130cm",real:true,cap:"衣长130cm · 通袖232cm",
+  note:"<span class='badge real'>馆藏原衣</span> 1972 年马王堆一号墓出土，湖南博物院藏：衣长 130 厘米、通袖 232 厘米、袖口宽 24 厘米、腰宽 58 厘米、下摆宽 66 厘米。绛紫绢地绣长寿纹，展柜中长期陈列。"}
+];
+var CARDS=[
+ {id:"xinqi",name:"信期绣",img:"assets/de588fab4318.jpg",motif:"纹样：燕 / 候鸟",meaning:"守信 · 归期",
+  desc:"候鸟按期而归，古人借它寄托守信与归期。马王堆三大刺绣之一，针法细密，鸟形灵动。"},
+ {id:"changshou",name:"长寿绣",img:"assets/fbd4f2086ebf.jpg",motif:"纹样：凤鸟卷草",meaning:"长寿 · 吉祥",
+  desc:"凤鸟与卷草纹交缠生长，绣在丝绵袍上。辛追夫人衣物颜色数十种，以红、棕为主调。"},
+ {id:"chengyun",name:"乘云绣",img:"assets/60d576604399.jpg",motif:"纹样：凤鸟乘云",meaning:"乘云 · 升仙",
+  desc:"凤鸟乘着云气飞升，是汉代人对羽化升仙的想象，与 T 形帛画的主题遥相呼应。"},
+ {id:"susha-zhi",name:"直裾素纱襌衣",img:"assets/15aecfcf6f15.jpg",motif:"49 克 · 透光 75%",meaning:"薄如蝉翼",
+  desc:"每平方米纱仅 15.4 克。两千多年前的织造技术，至今仍让人惊叹——轻的是纱，厚的是礼。"},
+ {id:"banner",name:"T 形帛画",img:"assets/7ab33e935506.jpg",motif:"覆盖棺椁 · 引魂升天",meaning:"天上 · 人间 · 地下",
+  desc:"帛画分天上、人间、地下三部分，辛追夫人位于人间层。它不是衣服，却是她衣橱的「封面」。"},
+ {id:"embroidery",name:"刺绣纹样局部",img:"assets/3c69739d8fcd.jpg",motif:"绢面刺绣 · 针脚细密",meaning:"一针一线皆礼制",
+  desc:"放大看针脚：纹样先画稿再刺绣，色彩以红棕为主。200 多种纺织品，8 大类面料——绢、纱、罗、绮、锦、绣、绦、组。"}
+];
+/* ---------- collection ---------- */
+var collected={};
+function renderCollect(){
+  var n=window.__stampCount||0, dots="";
+  for(var i=0;i<6;i++) dots+="<span class='dot"+(i<n?" on":"")+"'></span>";
+  $("collectDots").innerHTML=dots;
+  $("collectText").textContent=n+"/6";
+}
+function collect(id){ if(!collected[id]){collected[id]=1;renderCollect();} }
+renderCollect();
+
+/* ---------- tabs ---------- */
+var mode="tryon";
+document.querySelectorAll(".tab").forEach(function(t){
+  t.addEventListener("click",function(){
+    document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected","false")});
+    t.setAttribute("aria-selected","true");
+    mode=t.dataset.mode;
+    document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("active")});
+    $("panel-"+mode).classList.add("active");
+    if(mode==="paint") initPaint();
+  });
+});
+function switchMode(m){
+  document.querySelectorAll(".tab").forEach(function(t){ if(t.dataset.mode===m) t.click(); });
+}
+
+/* ---------- 二维试穿 ---------- */
+var gState={x:0,y:0,scale:1,rot:0,op:.88,idx:0,flip:1};
+var garmentEl=$("garment");
+function applyGarment(){
+  garmentEl.style.transform="translate(-50%,-50%) translate("+gState.x+"px,"+gState.y+"px) scale("+(gState.scale*gState.flip)+","+gState.scale+") rotate("+gState.rot+"deg)";
+  garmentEl.style.opacity=gState.op;
+  $("scaleRange").value=Math.round(gState.scale*100);
+  $("rotRange").value=Math.round(clamp(gState.rot,-40,40));
+  $("opRange").value=Math.round(gState.op*100);
+}
+function setGarment(i){
+  gState.idx=i;var g=GARMENTS[i];
+  $("garmentTag").textContent=g.tag;$("garmentNote").innerHTML=g.note;
+  document.querySelectorAll("#garmentChips .chip").forEach(function(c,j){c.setAttribute("aria-pressed",j===i?"true":"false")});
+  var gi=$("garmentImg");gi.src=g.img;gi.alt=g.name+"馆藏原衣图";
+}
+GARMENTS.forEach(function(g,i){
+  var b=document.createElement("button");b.className="chip";b.textContent=g.name;
+  b.setAttribute("aria-pressed",i===0?"true":"false");
+  b.addEventListener("click",function(){setGarment(i)});
+  $("garmentChips").appendChild(b);
+});
+/* 试穿坊：二维人物 + 平面馆藏衣物图 */
+setGarment(0);applyGarment();
+$("scaleRange").addEventListener("input",function(e){gState.scale=e.target.value/100;applyGarment()});
+$("rotRange").addEventListener("input",function(e){gState.rot=+e.target.value;applyGarment()});
+$("opRange").addEventListener("input",function(e){gState.op=e.target.value/100;applyGarment()});
+$("yRange").addEventListener("input",function(e){garmentEl.style.top=e.target.value+"%"});
+(function(){
+  var pts={},last=null,pinch=null;
+  garmentEl.addEventListener("pointerdown",function(e){
+    garmentEl.setPointerCapture(e.pointerId);
+    pts[e.pointerId]={x:e.clientX,y:e.clientY};
+    last={x:e.clientX,y:e.clientY};
+    if(Object.keys(pts).length===2){
+      var p=Object.values(pts);
+      pinch={d:Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y),a:Math.atan2(p[1].y-p[0].y,p[1].x-p[0].x),s:gState.scale,r:gState.rot};
+    }
+    e.preventDefault();
+  });
+  garmentEl.addEventListener("pointermove",function(e){
+    if(!pts[e.pointerId])return;
+    pts[e.pointerId]={x:e.clientX,y:e.clientY};
+    var keys=Object.keys(pts);
+    if(keys.length===2&&pinch){
+      var p=Object.values(pts);
+      var d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);
+      var a=Math.atan2(p[1].y-p[0].y,p[1].x-p[0].x);
+      gState.scale=clamp(pinch.s*d/Math.max(pinch.d,1),.35,2.2);
+      gState.rot=pinch.r+(a-pinch.a)*180/Math.PI;
+      applyGarment();
+    }else if(keys.length===1&&last){
+      var mdx=e.clientX-last.x,mdy=e.clientY-last.y;
+      gState.x+=mdx;gState.y+=mdy;applyGarment();
+      last={x:e.clientX,y:e.clientY};
+    }
+  });
+  function up(e){delete pts[e.pointerId];if(Object.keys(pts).length<2)pinch=null;last=null;}
+  garmentEl.addEventListener("pointerup",up);
+  garmentEl.addEventListener("pointercancel",up);
+  garmentEl.addEventListener("wheel",function(e){
+    e.preventDefault();
+    gState.scale=clamp(gState.scale*(e.deltaY<0?1.07:.93),.35,2.2);applyGarment();
+  },{passive:false});
+})();
+$("mirrorBtn").addEventListener("click",function(){
+  gState.flip*=-1;
+  this.setAttribute("aria-pressed",gState.flip<0?"true":"false");
+  applyGarment();
+});
+/* 二维人物为底，平面衣物图叠加 */
+function drawCover(ctx,img,W,H,mirror){
+  var iw=img.naturalWidth,ih=img.naturalHeight;
+  if(!iw)return;
+  var s=Math.max(W/iw,H/ih),w=iw*s,h=ih*s;
+  ctx.save();
+  if(mirror){ctx.translate(W,0);ctx.scale(-1,1);}
+  ctx.drawImage(img,(W-w)/2,(H-h)/2,w,h);
+  ctx.restore();
+}
+$("shotBtn").addEventListener("click",function(){
+  var stage=$("tryStage"),W=900,H=Math.round(900*stage.clientHeight/stage.clientWidth);
+  var cv=document.createElement("canvas");cv.width=W;cv.height=H;
+  var ctx=cv.getContext("2d");
+  var grad=ctx.createRadialGradient(W/2,H*.3,60,W/2,H*.5,W*.85);
+  grad.addColorStop(0,"#faf3e0");grad.addColorStop(.55,"#f3e7cd");grad.addColorStop(1,"#e6d3ac");
+  ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
+  var lady=$("lady2d");
+  if(lady.style.display!=="none"&&lady.naturalWidth){
+    var lh=H,lw=lh*lady.naturalWidth/lady.naturalHeight;
+    ctx.save();ctx.globalCompositeOperation="multiply";
+    ctx.drawImage(lady,(W-lw)/2,0,lw,lh);
+    ctx.restore();
+  }
+  var gimg=$("garmentImg");
+  if(gimg.naturalWidth){
+    var gr=garmentEl.getBoundingClientRect(),sr=stage.getBoundingClientRect();
+    var kx=W/sr.width,ky=H/sr.height;
+    ctx.save();
+    ctx.globalAlpha=gState.op;
+    ctx.globalCompositeOperation="multiply";
+    ctx.drawImage(gimg,(gr.left-sr.left)*kx,(gr.top-sr.top)*ky,gr.width*kx,gr.height*ky);
+    ctx.restore();
+  }
+  ctx.fillStyle="rgba(10,6,4,.78)";ctx.fillRect(0,H-64,W,64);
+  ctx.fillStyle="#c9a45c";ctx.font="700 30px 'Noto Serif SC',serif";ctx.textAlign="center";
+  ctx.fillText(GARMENTS[gState.idx].tag+" · 辛追夫人衣橱",W/2,H-24);
+  var url=cv.toDataURL("image/jpeg",.92);
+  $("shotImg").src=url;$("shotLink").href=url;
+  $("shotBox").classList.add("show");
+  collect(GARMENTS[gState.idx].id);
+  if(window.markDone)markDone("tryon");
+  $("tryHint").textContent="二维试穿图已生成 · 点下方链接保存这一身";
+});
+</script>
+<script>
+"use strict";
+/* ---------- free painting ---------- */
+var paintInit=false,paintCtx=null,paintColor="#a52a1c",paintTool="brush",undoStack=[];
+var PAINT_BASES=[
+ {name:"直裾素纱襌衣",img:"assets/15aecfcf6f15.jpg",label:"底图：直裾素纱襌衣 · 馆藏原衣图"},
+ {name:"曲裾素纱襌衣",img:"assets/ef987710c3e2.jpg",label:"底图：曲裾素纱襌衣 · 馆藏原衣图"},
+ {name:"朱红菱纹罗袍",img:"assets/5e9bce179e4c.jpg",label:"底图：朱红菱纹罗曲裾式丝绵袍 · 馆藏原衣图"},
+ {name:"印花敷彩黄纱袍",img:"assets/9733b83b8c10.jpg",label:"底图：印花敷彩黄纱丝绵袍 · 馆藏原衣图"},
+ {name:"长寿绣丝绵袍",img:"assets/9fcdbe21384e.jpg",label:"底图：绛紫绢地长寿绣丝绵袍 · 馆藏原衣图"}
+];
+PAINT_BASES.forEach(function(p,i){
+  var b=document.createElement("button");b.className="chip";b.textContent=p.name;
+  b.setAttribute("aria-pressed",i===0?"true":"false");
+  b.addEventListener("click",function(){
+    $("paintBase").src=p.img;$("paintLabel").textContent=p.label;
+    document.querySelectorAll("#paintChips .chip").forEach(function(c,j){c.setAttribute("aria-pressed",j===i?"true":"false")});
+  });
+  $("paintChips").appendChild(b);
+});
+["#a52a1c","#c73e2c","#7a3b1e","#c9a45c","#2e4a3a","#33526b","#3a2a4a","#1c1410","#f3e7d3"].forEach(function(c,i){
+  var b=document.createElement("button");b.className="swatch";b.style.background=c;
+  b.setAttribute("aria-label","颜色 "+c);b.setAttribute("aria-pressed",i===0?"true":"false");
+  b.addEventListener("click",function(){
+    paintColor=c;
+    document.querySelectorAll(".swatch").forEach(function(s){s.setAttribute("aria-pressed","false")});
+    b.setAttribute("aria-pressed","true");
+    if(paintTool==="eraser")setTool("brush");
+  });
+  $("swatches").appendChild(b);
+});
+function setTool(t){
+  paintTool=t;
+  document.querySelectorAll("#toolChips .chip").forEach(function(c){
+    c.setAttribute("aria-pressed",c.dataset.tool===t?"true":"false");
+  });
+}
+document.querySelectorAll("#toolChips .chip").forEach(function(c){
+  c.addEventListener("click",function(){setTool(c.dataset.tool)});
+});
+function initPaint(){
+  var cv=$("paintCanvas"),wrap=$("paintWrap");
+  var w=wrap.clientWidth,h=wrap.clientHeight;
+  if(paintInit&&cv.width===w*2)return;
+  var prev=paintInit?cv.toDataURL():null;
+  cv.width=w*2;cv.height=h*2;
+  paintCtx=cv.getContext("2d");paintCtx.scale(2,2);
+  paintCtx.lineCap="round";paintCtx.lineJoin="round";
+  if(prev){var im=new Image();im.onload=function(){paintCtx.drawImage(im,0,0,w,h)};im.src=prev;}
+  paintInit=true;
+}
+(function(){
+  var cv=$("paintCanvas"),drawing=false,last=null;
+  function pos(e){var r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top};}
+  function pushUndo(){
+    undoStack.push(cv.toDataURL());
+    if(undoStack.length>30)undoStack.shift();
+  }
+  function stamp(p){
+    var s=+$("brushRange").value*3.2;
+    paintCtx.save();
+    paintCtx.globalAlpha=$("alphaRange").value/100;
+    paintCtx.strokeStyle=paintColor;paintCtx.fillStyle=paintColor;
+    paintCtx.lineWidth=Math.max(2,s*.09);
+    if(paintTool==="cloud"){
+      for(var i=0;i<3;i++){
+        paintCtx.beginPath();
+        paintCtx.arc(p.x,p.y,s*(.42-i*.12),Math.PI*.15+i,Math.PI*1.75+i);
+        paintCtx.stroke();
+      }
+      paintCtx.beginPath();paintCtx.arc(p.x+s*.55,p.y+s*.3,s*.16,0,7);paintCtx.stroke();
+    }else if(paintTool==="diamond"){
+      paintCtx.beginPath();
+      paintCtx.moveTo(p.x,p.y-s*.6);paintCtx.lineTo(p.x+s*.45,p.y);paintCtx.lineTo(p.x,p.y+s*.6);paintCtx.lineTo(p.x-s*.45,p.y);
+      paintCtx.closePath();paintCtx.stroke();
+      paintCtx.beginPath();
+      paintCtx.moveTo(p.x,p.y-s*.3);paintCtx.lineTo(p.x+s*.22,p.y);paintCtx.lineTo(p.x,p.y+s*.3);paintCtx.lineTo(p.x-s*.22,p.y);
+      paintCtx.closePath();paintCtx.fill();
+    }else if(paintTool==="bird"){
+      paintCtx.beginPath();
+      paintCtx.moveTo(p.x-s*.6,p.y+s*.25);
+      paintCtx.quadraticCurveTo(p.x-s*.1,p.y-s*.55,p.x+s*.35,p.y-s*.2);
+      paintCtx.quadraticCurveTo(p.x+s*.62,p.y-s*.02,p.x+s*.78,p.y-s*.28);
+      paintCtx.stroke();
+      paintCtx.beginPath();
+      paintCtx.moveTo(p.x-s*.05,p.y+s*.05);
+      paintCtx.quadraticCurveTo(p.x-s*.45,p.y-s*.35,p.x-s*.8,p.y-s*.3);
+      paintCtx.stroke();
+      paintCtx.beginPath();paintCtx.arc(p.x+s*.42,p.y-s*.24,s*.07,0,7);paintCtx.fill();
+      paintCtx.beginPath();
+      paintCtx.moveTo(p.x-s*.55,p.y+s*.25);paintCtx.lineTo(p.x-s*.85,p.y+s*.55);
+      paintCtx.moveTo(p.x-s*.45,p.y+s*.3);paintCtx.lineTo(p.x-s*.6,p.y+s*.62);
+      paintCtx.stroke();
+    }
+    paintCtx.restore();
+  }
+  cv.addEventListener("pointerdown",function(e){
+    initPaint();pushUndo();
+    if(window.__paintAction)window.__paintAction(paintTool,paintColor);
+    var p=pos(e);
+    if(paintTool==="cloud"||paintTool==="diamond"||paintTool==="bird"){stamp(p);return;}
+    drawing=true;last=p;cv.setPointerCapture(e.pointerId);
+    paintCtx.save();
+    paintCtx.globalCompositeOperation=paintTool==="eraser"?"destination-out":"source-over";
+    paintCtx.globalAlpha=$("alphaRange").value/100;
+    paintCtx.fillStyle=paintColor;
+    paintCtx.beginPath();paintCtx.arc(p.x,p.y,+$("brushRange").value/2,0,7);paintCtx.fill();
+    paintCtx.restore();
+    e.preventDefault();
+  });
+  cv.addEventListener("pointermove",function(e){
+    if(!drawing)return;
+    var p=pos(e);
+    paintCtx.save();
+    paintCtx.globalCompositeOperation=paintTool==="eraser"?"destination-out":"source-over";
+    paintCtx.globalAlpha=$("alphaRange").value/100;
+    paintCtx.strokeStyle=paintColor;
+    paintCtx.lineWidth=+$("brushRange").value;
+    paintCtx.beginPath();paintCtx.moveTo(last.x,last.y);paintCtx.lineTo(p.x,p.y);paintCtx.stroke();
+    paintCtx.restore();
+    last=p;
+  });
+  function up(){drawing=false;}
+  cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+  $("undoBtn").addEventListener("click",function(){
+    var prev=undoStack.pop();if(!prev||!paintCtx)return;
+    var w=$("paintWrap").clientWidth,h=$("paintWrap").clientHeight;
+    var im=new Image();
+    im.onload=function(){paintCtx.clearRect(0,0,w,h);paintCtx.drawImage(im,0,0,w,h);};
+    im.src=prev;
+  });
+  $("clearBtn").addEventListener("click",function(){
+    if(!paintCtx)return;pushUndo();
+    paintCtx.clearRect(0,0,$("paintWrap").clientWidth,$("paintWrap").clientHeight);
+  });
+  $("savePaintBtn").addEventListener("click",function(){
+    initPaint();
+    var wrap=$("paintWrap"),W=1000,H=Math.round(1000*wrap.clientHeight/wrap.clientWidth);
+    var out=document.createElement("canvas");out.width=W;out.height=H;
+    var ctx=out.getContext("2d");
+    ctx.fillStyle="#efe3cb";ctx.fillRect(0,0,W,H);
+    var base=new Image();
+    base.onload=function(){
+      ctx.globalAlpha=.5;drawCover(ctx,base,W,H,false);ctx.globalAlpha=1;
+      ctx.drawImage(cv,0,0,W,H);
+      ctx.fillStyle="rgba(10,6,4,.78)";ctx.fillRect(0,H-58,W,58);
+      ctx.fillStyle="#c9a45c";ctx.font="700 27px 'Noto Serif SC',serif";ctx.textAlign="center";
+      ctx.fillText("我的纹样 · 辛追夫人衣橱（底图为真文物）",W/2,H-20);
+      var url=out.toDataURL("image/jpeg",.92);
+      $("paintShotImg").src=url;$("paintShotLink").href=url;
+      $("paintShotBox").classList.add("show");if(window.markDone)markDone("paint");
+    };
+    base.src=$("paintBase").src;
+  });
+})();
+
+/* ---------- flip cards ---------- */
+var flipped={};
+CARDS.forEach(function(c){
+  var b=document.createElement("button");b.className="flip";
+  b.setAttribute("aria-label","翻开 "+c.name);b.setAttribute("aria-pressed","false");
+  b.innerHTML="<span class='inner'>"+
+    "<span class='face front'><img src='"+c.img+"' alt='"+c.name+"实物照片'><span class='cap'><b>"+c.name+"</b><span>点一下翻开看纹样</span></span></span>"+
+    "<span class='face back'><h3>"+c.name+" <span class='badge real'>真文物</span></h3><span class='motif'>"+c.motif+"</span><p>"+c.desc+"</p><span class='meaning'>"+c.meaning+"</span></span>"+
+    "</span>";
+  b.addEventListener("click",function(){
+    b.classList.toggle("flipped");
+    b.setAttribute("aria-pressed",b.classList.contains("flipped")?"true":"false");
+    if(b.classList.contains("flipped")){flipped[c.id]=1;collect(c.id);}
+    var n=Object.keys(flipped).length;if(n>=3&&window.markDone)markDone("cards");
+    $("flipProgress").textContent=n>=6?" 六张全翻开，图鉴集齐！":" 已翻开 "+n+" / 6。";
+  });
+  $("cards").appendChild(b);
+});
+$("flipProgress").textContent=" 已翻开 0 / 6。";
+</script>
+<script>
+"use strict";
+/* ---------- 纹样寻宝 ---------- */
+var huntViewX=0,huntOn=false,huntFound=0,huntStart=0,huntTimerId=null,lockedSpot=null;
+var SPOTS=[
+ {id:"susha-zhi",name:"直裾素纱襌衣",img:"assets/15aecfcf6f15.jpg",x:-58,y:38,fact:"49 克，薄如蝉翼"},
+ {id:"xinqi",name:"信期绣",img:"assets/de588fab4318.jpg",x:-34,y:62,fact:"候鸟纹，守信归期"},
+ {id:"changshou",name:"长寿绣丝绵袍",img:"assets/9fcdbe21384e.jpg",x:-12,y:34,fact:"凤鸟卷草，长寿吉祥"},
+ {id:"chengyun",name:"乘云绣",img:"assets/60d576604399.jpg",x:14,y:60,fact:"凤鸟乘云，升仙之愿"},
+ {id:"banner",name:"T 形帛画",img:"assets/7ab33e935506.jpg",x:38,y:36,fact:"天上人间地下三界"},
+ {id:"embroidery",name:"刺绣局部",img:"assets/3c69739d8fcd.jpg",x:62,y:58,fact:"一针一线皆礼制"}
+];
+var spotEls=[];
+SPOTS.forEach(function(s){
+  var b=document.createElement("button");b.className="hotspot";b.style.display="none";
+  b.setAttribute("aria-label","宝物 "+s.name);
+  b.innerHTML="<img src='"+s.img+"' alt=''>";
+  b.addEventListener("click",function(){ if(huntOn&&!s.got) pickSpot(s); });
+  $("hotspots").appendChild(b);spotEls.push(b);
+});
+["西","西北","北","东北","东"].forEach(function(t,i){
+  var s=document.createElement("span");s.className="tick";s.textContent=t;s.dataset.deg=(i-2)*40;
+  $("compass").appendChild(s);
+});
+function huntToast(html){
+  var t=$("huntToast");t.innerHTML=html;t.classList.add("show");
+  clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("show")},2600);
+}
+function pickSpot(s){
+  s.got=true;huntFound++;collect(s.id);if(huntFound>=3&&window.markDone)markDone("hunt");
+  $("huntCount").textContent="找到 "+huntFound+" / 6";
+  huntToast("找到 <b>"+s.name+"</b> · "+s.fact+" <span class='badge real'>真文物</span>");
+  if(huntFound>=6){
+    huntOn=false;clearInterval(huntTimerId);
+    var sec=Math.round((Date.now()-huntStart)/1000);
+    huntToast("六件宝物集齐！用时 <b>"+sec+" 秒</b>——辛追夫人的衣橱被你逛遍了。");
+    $("huntStartBtn").textContent="再玩一次";
+  }
+  renderHunt();
+}
+function renderHunt(){
+  var stage=$("huntStage"),W=stage.clientWidth,H=stage.clientHeight;
+  var pxPerDeg=W/55;
+  lockedSpot=null;
+  SPOTS.forEach(function(s,i){
+    var el=spotEls[i];
+    if(!huntOn&&huntFound===0){el.style.display="none";return;}
+    var dx=(s.x-huntViewX)*pxPerDeg;
+    var x=W/2+dx,y=H*s.y/100;
+    if(x<-70||x>W+70){el.style.display="none";return;}
+    el.style.display="block";
+    el.style.left=x+"px";el.style.top=y+"px";
+    el.classList.toggle("got",!!s.got);
+    var dist=Math.hypot(dx,y-H/2);
+    var sc=clamp(1.25-dist/(W*.9),.62,1.25);
+    el.style.transform="translate(-50%,-50%) scale("+sc+")";
+    if(!s.got&&dist<64)lockedSpot=s;
+  });
+  $("crosshair").classList.toggle("locked",!!lockedSpot);
+  $("pickBtn").disabled=!lockedSpot;
+  $("pickBtn").textContent=lockedSpot?("拾取："+lockedSpot.name):"拾取对准的宝物";
+  $("panoImg").style.transform="translateX(calc(-50% + "+(-huntViewX*pxPerDeg*.9)+"px))";
+  document.querySelectorAll(".compass .tick").forEach(function(t){
+    t.style.left="calc(50% + "+((+t.dataset.deg-huntViewX)*3.2)+"px)";
+  });
+}
+(function(){
+  var stage=$("huntStage"),dragging=false,lastX=0;
+  stage.addEventListener("pointerdown",function(e){
+    if(e.target.closest(".hotspot"))return;
+    dragging=true;lastX=e.clientX;stage.setPointerCapture(e.pointerId);
+  });
+  stage.addEventListener("pointermove",function(e){
+    if(!dragging)return;
+    huntViewX=clamp(huntViewX-(e.clientX-lastX)*.22,-80,80);
+    lastX=e.clientX;renderHunt();
+  });
+  function up(){dragging=false;}
+  stage.addEventListener("pointerup",up);stage.addEventListener("pointercancel",up);
+  (function loop(){ if(mode==="hunt")renderHunt(); requestAnimationFrame(loop); })();
+})();
+$("pickBtn").addEventListener("click",function(){ if(lockedSpot)pickSpot(lockedSpot); });
+$("huntStartBtn").addEventListener("click",function(){
+  SPOTS.forEach(function(s){
+    s.got=false;
+    s.x=clamp(s.x+(Math.random()*16-8),-72,72);
+    s.y=30+Math.random()*38;
+  });
+  huntFound=0;huntOn=true;huntViewX=0;huntStart=Date.now();
+  $("huntCount").textContent="找到 0 / 6";
+  this.textContent="重新开始";
+  clearInterval(huntTimerId);
+  huntTimerId=setInterval(function(){
+    var sec=Math.floor((Date.now()-huntStart)/1000);
+    $("huntTimer").textContent=String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0");
+  },500);
+  huntToast("左右拖动画面寻找发光的宝物，对准中央圆圈拾取");
+  renderHunt();
+});
+renderHunt();
+
+</script>
+<div class="gametoast" id="gameToast" role="status"></div>
+<div class="videomodal" id="videoModal" role="dialog" aria-modal="true" aria-label="视频放映">
+  <div class="videocard vwrap">
+    <button class="vclose" id="videoClose" aria-label="关闭视频，返回地图">✕</button>
+    <h3 id="videoTitle"></h3>
+    <div class="vsrc" id="videoSrc"></div>
+    <div class="videoframe" id="videoFrame"></div>
+    <p class="vintro" id="videoIntro"></p>
+    <div class="vrow">
+      <a id="videoLink" href="#" target="_blank" rel="noopener">去原站观看 ↗</a>
+      <button class="btn primary" id="videoBack">看完啦 · 返回庭院</button>
+    </div>
+    <p class="note">封面点开即直达官方视频页（不在页内嵌入播放器，避免被浏览器拦截显示「已阻止此内容」）。</p>
+  </div>
+</div>
+<script>
+"use strict";
+/* ================= 小地图世界：小蚕逛庭院 ================= */
+var STATIONS=[
+ {id:"tryon",   name:"试穿坊",   glyph:"试", x:185, y:175, color:"#c73e2c", roof:"#8c2b1d",
+  obj:"目标：选一件馆藏原衣叠到二维人物身上，点「生成二维试穿图保存」盖印；还能玩对齐挑战。", arrive:"试穿坊到了——选一件馆藏原衣，给二维人物穿上身。"},
+ {id:"paint",   name:"纹样描红坊",  glyph:"绘", x:560, y:150, color:"#a87b2f", roof:"#3a2415",
+  obj:"目标：选一个纹样模板，跟着步骤描线、填色、点缀，完成盖印。", arrive:"描红坊备好了模板与朱砂——不知道画什么，就跟着虚线描。"},
+ {id:"cards",   name:"纹样翻卡亭",  glyph:"纹", x:165, y:565, color:"#8c2b1d", roof:"#3a2415",
+  obj:"目标：翻开 3 张纹样卡，读懂纹样寓意盖印。", arrive:"翻卡亭里藏着三大刺绣，翻开看看鸟与云在说什么。"},
+ {id:"hunt",    name:"纹样寻宝林",   glyph:"寻", x:455, y:630, color:"#5c4a26", roof:"#3a2415",
+  obj:"目标：开始寻宝，找到 3 件宝物盖印（集齐 6 件更厉害）。", arrive:"寻宝林里六件宝物发着光，拖动画面把它们找出来。"},
+ {id:"seasons", name:"四季穿搭轩",  glyph:"季", x:795, y:620, color:"#8c2b1d", roof:"#3a2415",
+  obj:"目标：为一个季节搭出一身适宜度 80 分以上的穿搭盖印。", arrive:"穿搭轩四季常开——春夏秋冬，该穿哪一身？"},
+ {id:"layers",  name:"20层叠层阁",  glyph:"层", x:1065,y:520, color:"#241610", roof:"#241610",
+  obj:"目标：把 20 层衣衾逐层揭开，揭到贴身层盖印。", arrive:"叠层阁里衣衾二十层，一层层揭开看四季。"}
+];
+var WORLD={w:1240,h:800};
+var NPC={x:625,y:365,name:"辛追夫人"};
+/* 视频触发点：借鉴博物馆影壁/导览屏逻辑——发光标记 + 走近触发 + 标注来源 */
+var VIDEOS=[
+ {id:"silk",cover:"assets/7ab33e935506.jpg",place:"帛画影壁",x:765,y:448,bvid:"BV1ugCuBSEgW",
+  title:"《国宝时刻·T形帛画》",source:"来源：国家文物局 · 哔哩哔哩官方账号",
+  link:"https://www.bilibili.com/video/BV1ugCuBSEgW/?spm_id_from=333.788.recommend_more_video.1",
+  intro:"丝帛之上铺展天上、人间、地下三界，T 字形里藏着汉代人的宇宙观。这幅辛追夫人的「灵魂地图」为何有多处改绘痕迹？马王堆汉墓研究五十余年，又有哪些最新发现？"},
+ {id:"gauze",cover:"assets/d6d72a045ad8.jpg",place:"素纱台",x:335,y:548,bvid:"BV1As411A7zZ",
+  title:"《如果国宝会说话》第二季 · 素纱单衣：云想衣裳",source:"来源：央视纪录 · 哔哩哔哩官方账号",
+  link:"https://www.bilibili.com/video/BV1As411A7zZ/?spm_id_from=333.788.recommend_more_video.7",
+  intro:"衣长 1.28 米、两袖通长 1.9 米，却只有 49 克。辛追夫人把它罩在华服之外，纹饰在薄纱下若隐若现——两千年前的中国人，已经在创造朦胧之美。"},
+ {id:"life",cover:"assets/3c69739d8fcd.jpg",place:"生命艺术屏风",x:905,y:702,bvid:"BV17s421g7PB",
+  title:"“生命艺术——马王堆汉代文化沉浸式数字大展”宣传片",source:"来源：湖南省博物馆 · 哔哩哔哩唯一官方账号",
+  link:"https://www.bilibili.com/video/BV17s421g7PB/?spm_id_from=333.788.recommend_more_video.10",
+  intro:"马王堆汉墓考古发掘五十周年之际，湖南博物院联合哈佛大学 CAMLab 推出沉浸式数字大展：超高清文物扫描与 LED 球幕，让 T 形帛画的升仙之旅在光影中重演。"},
+ {id:"doc",cover:"assets/bd7d87f0d8db.jpg",place:"竹简书房屏",x:345,y:142,bvid:"BV19KmtYbEhp",
+  title:"纪录片《马王堆》第二集《利豨的书房》",source:"来源：湖南省博物馆 · 哔哩哔哩唯一官方账号（央视综合频道播出）",
+  link:"https://www.bilibili.com/video/BV19KmtYbEhp",
+  intro:"中央新闻纪录电影制片厂与湖南博物院联合摄制的三集纪录片，每集 50 分钟。这一集依托马王堆出土的帛书文物，展现汉初高度发达的科技与文化——竹简帛书里，藏着一个家族的书房。"}
+];
+var nearVideo=null;
+function openVideoPanel(v){
+  $("videoTitle").textContent=v.place+" · "+v.title;
+  $("videoSrc").textContent=v.source;
+  $("videoIntro").textContent=v.intro;
+  $("videoLink").href=v.link;
+  /* 封面 + 直达链接：不嵌入第三方播放器，避免「已阻止此内容」 */
+  $("videoFrame").innerHTML='<a class="videocoverlink" href="'+v.link+'" target="_blank" rel="noopener" aria-label="在哔哩哔哩观看'+v.title+'">'+
+    '<img src="'+v.cover+'" alt="'+v.title+'封面">'+
+    '<span class="videocoverbtn">▶ 点开看官方视频'+
+    '<small>'+v.source+' · 直达原站播放</small></span></a>';
+  $("videoModal").classList.add("show");
+}
+function closeVideoPanel(){
+  $("videoModal").classList.remove("show");
+  $("videoFrame").innerHTML="";
+}
+window.openVideoPanel=openVideoPanel;
+var POND={x:330,y:405,rx:128,ry:66};
+var TREES=[{x:70,y:330,r:34},{x:1150,y:95,r:38},{x:660,y:105,r:30},{x:95,y:705,r:36},{x:1145,y:705,r:34},{x:405,y:718,r:28},{x:330,y:255,r:26},{x:950,y:400,r:30},{x:250,y:480,r:24}];
+var BAMBOO=[{x:60,y:90},{x:1180,y:330},{x:60,y:470},{x:905,y:90}];
+var stamps={},visited={},currentStation=null;
+window.__stampCount=0;
+var player={x:625,y:655,vx:0,vy:0,face:1,phase:0,moving:false,target:null,pending:null};
+var keys={},joyVec={x:0,y:0},nearStation=null,nearNPC=false,mapSeason=null,celebrated=false;
+var SEASON_PAL={
+ spring:{name:"春",g1:"#e9ead0",g2:"#d6dcb4",tree:"#6d8a58",blossom:"#d8a3a8",path:"rgba(94,110,70,.20)",particle:"petal",pond:"#7fa8a0"},
+ summer:{name:"夏",g1:"#e6e8c6",g2:"#c9d29e",tree:"#4f7050",blossom:"#f3e7d3",path:"rgba(80,100,55,.22)",particle:"pollen",pond:"#5f968c"},
+ autumn:{name:"秋",g1:"#eee0c0",g2:"#dec493",tree:"#9c6234",blossom:"#c73e2c",path:"rgba(130,90,45,.22)",particle:"leaf",pond:"#7d9a94"},
+ winter:{name:"冬",g1:"#eceade",g2:"#d9dedb",tree:"#5c7268",blossom:"#ffffff",path:"rgba(90,105,105,.20)",particle:"snow",pond:"#93b3b8"}
+};
+var month=new Date().getMonth();
+mapSeason=month>=2&&month<=4?"spring":month>=5&&month<=7?"summer":month>=8&&month<=10?"autumn":"winter";
+
+var mapStage=$("mapStage"),mapCanvas=$("mapCanvas"),mctx=mapCanvas.getContext("2d");
+var view={w:800,h:520,scale:1,camX:0,camY:0};
+function resizeMap(){
+  var r=mapStage.getBoundingClientRect();
+  var dpr=Math.min(window.devicePixelRatio||1,2);
+  view.w=r.width;view.h=r.height;
+  mapCanvas.width=Math.round(r.width*dpr);mapCanvas.height=Math.round(r.height*dpr);
+  view.dpr=dpr;
+  view.scale=clamp(r.width/700,.62,1.25);
+}
+if(window.ResizeObserver)new ResizeObserver(resizeMap).observe(mapStage);
+window.addEventListener("resize",resizeMap);
+resizeMap();
+
+/* season picker */
+Object.keys(SEASON_PAL).forEach(function(k){
+  var b=document.createElement("button");b.textContent=SEASON_PAL[k].name;
+  b.setAttribute("aria-label","庭院季节 "+SEASON_PAL[k].name);
+  b.setAttribute("aria-pressed",k===mapSeason?"true":"false");
+  b.addEventListener("click",function(){
+    mapSeason=k;initParticles();
+    document.querySelectorAll("#mapSeasons button").forEach(function(x){x.setAttribute("aria-pressed","false")});
+    b.setAttribute("aria-pressed","true");
+    mapTip("庭院入"+SEASON_PAL[k].name+"了。"+({spring:"桃花落在衣纹上。",summer:"素纱透光，风过无痕。",autumn:"长寿绣的凤鸟正应时令。",winter:"丝绵袍该上身了——去叠层阁看看。"}[k]));
+  });
+  $("mapSeasons").appendChild(b);
+});
+
+/* station chips (快达) */
+STATIONS.forEach(function(s){
+  var b=document.createElement("button");b.className="stchip";b.id="chip-"+s.id;
+  b.innerHTML="<span class='glyph'>"+s.glyph+"</span>"+s.name+"<span class='st'>未盖印</span>";
+  b.addEventListener("click",function(){
+    player.x=s.x;player.y=s.y+118;player.target=null;player.pending=null;
+    enterStation(s.id);
+  });
+  $("stationChips").appendChild(b);
+});
+VIDEOS.forEach(function(v){
+  var b=document.createElement("button");b.className="vchip";
+  b.innerHTML="<span class='play'>▶</span>"+v.place+"<small>"+v.title.replace(/^《|》.*$/g,"")+"</small>";
+  b.addEventListener("click",function(){
+    player.x=v.x;player.y=v.y+64;player.target=null;player.pending=null;
+    openVideoPanel(v);
+  });
+  $("videoChips").appendChild(b);
+});
+$("videoClose").addEventListener("click",closeVideoPanel);
+$("videoBack").addEventListener("click",closeVideoPanel);
+$("videoModal").addEventListener("click",function(e){if(e.target===this)closeVideoPanel();});
+window.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&$("videoModal").classList.contains("show"))closeVideoPanel();
+});
+function refreshStamps(){
+  window.__stampCount=Object.keys(stamps).length;
+  renderCollect();
+  STATIONS.forEach(function(s){
+    var c=$("chip-"+s.id);if(!c)return;
+    c.classList.toggle("done",!!stamps[s.id]);
+    c.querySelector(".st").textContent=stamps[s.id]?"已盖印 ✦":(visited[s.id]?"去过 · 未盖印":"未盖印");
+  });
+  if(currentStation){
+    var bs=$("backStamp");
+    bs.textContent=stamps[currentStation.id]?"印章已盖 ✦":"印章未盖";
+    bs.classList.toggle("on",!!stamps[currentStation.id]);
+  }
+  updateObjective();
+  if(window.__dgRefresh)window.__dgRefresh();
+}
+var toastTimer=null;
+function gameToast(html){
+  var t=$("gameToast");if(!t)return;
+  t.innerHTML=html;t.classList.add("show");
+  clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show")},3400);
+}
+var tipTimer=null;
+function mapTip(html,ms){
+  var t=$("mapTip");t.innerHTML=html;t.classList.add("show");
+  clearTimeout(tipTimer);tipTimer=setTimeout(function(){t.classList.remove("show")},ms||3400);
+}
+window.markDone=function(id){
+  if(stamps[id]){refreshStamps();return;}
+  var s=STATIONS.filter(function(x){return x.id===id})[0];
+  stamps[id]=1;refreshStamps();
+  var n=Object.keys(stamps).length;
+  gameToast("盖印成功 ✦ <b>"+(s?s.name:id)+"</b> · 已集 "+n+" / 6 枚印章"+(n>=6?"<br><b>六印集齐！</b>辛追夫人的衣橱被你逛遍了——轻的是纱，厚的是礼。":"<br>回小地图看看，建筑已经点亮。"));
+  if(n>=6&&!celebrated){celebrated=true;burstConfetti();}
+};
+function dirName(dx,dy){
+  var a=Math.atan2(dy,dx)*180/Math.PI;
+  var names=["东","东南","南","西南","西","西北","北","东北"];
+  return names[Math.round(((a%360)+360)%360/45)%8];
+}
+function updateObjective(){
+  var left=STATIONS.filter(function(s){return !stamps[s.id]});
+  var el=$("mapObjective");if(!el)return;
+  if(!left.length){el.innerHTML="六印集齐 ✦ 衣橱逛遍了，随意再逛逛吧";return;}
+  left.sort(function(a,b){
+    return Math.hypot(a.x-player.x,a.y-player.y)-Math.hypot(b.x-player.x,b.y-player.y);
+  });
+  var s=left[0];
+  el.innerHTML="下一枚印：<b>"+s.name+"</b> · 已集 "+Object.keys(stamps).length+"/6";
+}
+
+/* enter / exit stations */
+function stationById(id){return STATIONS.filter(function(s){return s.id===id})[0];}
+window.enterStation=function(id){
+  var s=stationById(id);if(!s)return;
+  currentStation=s;visited[id]=1;
+  $("mapView").style.display="none";
+  $("backBar").hidden=false;
+  $("backTitle").textContent=s.glyph+" · "+s.name;
+  $("backObj").textContent=s.obj;
+  refreshStamps();
+  switchMode(id);
+  window.scrollTo({top:0,behavior:"smooth"});
+};
+window.exitToMap=function(){
+  currentStation=null;
+  document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("active")});
+  document.querySelectorAll(".tab").forEach(function(t){t.setAttribute("aria-selected","false")});
+  mode="map";
+  $("backBar").hidden=true;
+  $("mapView").style.display="";
+  resizeMap();refreshStamps();
+  window.scrollTo({top:0,behavior:"smooth"});
+  var n=Object.keys(stamps).length;
+  if(n>=6)mapTip("<b>六印集齐 ✦</b> 轻的是纱，厚的是礼。辛追夫人在帛画亭等你道别。",4600);
+};
+$("backBtn").addEventListener("click",exitToMap);
+document.querySelectorAll(".tab").forEach(function(t){
+  t.addEventListener("click",function(){
+    var s=stationById(t.dataset.mode);if(!s)return;
+    currentStation=s;visited[s.id]=1;
+    player.x=s.x;player.y=s.y+118;
+    $("mapView").style.display="none";
+    $("backBar").hidden=false;
+    $("backTitle").textContent=s.glyph+" · "+s.name;
+    $("backObj").textContent=s.obj;
+    refreshStamps();
+  });
+});
+
+/* movement input */
+function mapVisible(){var el=$("mapView");if(el.style.display==="none")return false;var r=el.getBoundingClientRect();return r.bottom>0&&r.top<window.innerHeight;}
+window.addEventListener("keydown",function(e){
+  var tag=(e.target&&e.target.tagName)||"";
+  if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT")return;
+  var k=e.key.toLowerCase();
+  if(k==="escape"&&currentStation){exitToMap();return;}
+  if(!mapVisible())return;
+  if(["arrowup","arrowdown","arrowleft","arrowright"," "].indexOf(k)>=0)e.preventDefault();
+  keys[k]=true;
+  var stepDir={w:[0,-1],arrowup:[0,-1],s:[0,1],arrowdown:[0,1],a:[-1,0],arrowleft:[-1,0],d:[1,0],arrowright:[1,0]}[k];
+  if(stepDir){
+    player.target={x:clamp(player.x+stepDir[0]*78,40,WORLD.w-40),y:clamp(player.y+stepDir[1]*78,50,WORLD.h-40)};
+    player.pending=null;
+  }
+  if((k==="e"||k==="enter")&&nearStation)enterStation(nearStation.id);
+  else if((k==="e"||k==="enter")&&nearVideo)openVideoPanel(nearVideo);
+  else if((k==="e"||k==="enter")&&nearNPC)npcTalk();
+});
+window.addEventListener("keyup",function(e){keys[e.key.toLowerCase()]=false;});
+$("interactBtn").addEventListener("click",function(){
+  if(nearStation)enterStation(nearStation.id);
+  else if(nearVideo)openVideoPanel(nearVideo);
+  else if(nearNPC)npcTalk();
+});
+/* joystick */
+(function(){
+  var joy=$("joystick"),knob=$("joyKnob"),active=null;
+  function setKnob(dx,dy){knob.style.transform="translate(calc(-50% + "+dx+"px),calc(-50% + "+dy+"px))";}
+  joy.addEventListener("pointerdown",function(e){active=e.pointerId;joy.setPointerCapture(e.pointerId);move(e);e.preventDefault();});
+  function move(e){
+    if(active!==e.pointerId)return;
+    var r=joy.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+    var dx=e.clientX-cx,dy=e.clientY-cy,d=Math.hypot(dx,dy),max=r.width/2-14;
+    if(d>max){dx*=max/d;dy*=max/d;}
+    setKnob(dx,dy);
+    joyVec.x=dx/max;joyVec.y=dy/max;
+    if(Math.hypot(joyVec.x,joyVec.y)>.18)player.target=null;
+  }
+  joy.addEventListener("pointermove",move);
+  function up(e){if(active===e.pointerId){active=null;joyVec.x=0;joyVec.y=0;setKnob(0,0);}}
+  joy.addEventListener("pointerup",up);joy.addEventListener("pointercancel",up);
+})();
+/* click / drag on map to walk */
+var mapPointer=null;
+function toWorld(e){
+  var r=mapCanvas.getBoundingClientRect();
+  return {x:(e.clientX-r.left)/view.scale+view.camX, y:(e.clientY-r.top)/view.scale+view.camY};
+}
+mapCanvas.addEventListener("pointerdown",function(e){
+  mapPointer=e.pointerId;mapCanvas.setPointerCapture(e.pointerId);
+  var p=toWorld(e);
+  var hit=null;
+  STATIONS.forEach(function(s){ if(Math.abs(p.x-s.x)<95&&p.y>s.y-95&&p.y<s.y+70)hit=s; });
+  if(hit){
+    if(nearStation===hit){enterStation(hit.id);return;}
+    player.target={x:hit.x,y:hit.y+118};player.pending=hit;
+    mapTip("小蚕往 <b>"+hit.name+"</b> 去啦……");
+    return;
+  }
+  var vhit=null;
+  VIDEOS.forEach(function(v){ if(Math.hypot(p.x-v.x,p.y-v.y)<62)vhit=v; });
+  if(vhit){
+    if(nearVideo===vhit){openVideoPanel(vhit);return;}
+    player.target={x:vhit.x,y:vhit.y+64};player.pending={video:vhit};
+    mapTip("小蚕往 <b>"+vhit.place+"</b> 去看放映啦……");
+    return;
+  }
+  if(Math.hypot(p.x-NPC.x,p.y-NPC.y)<70){
+    if(nearNPC){npcTalk();return;}
+    player.target={x:NPC.x,y:NPC.y+92};player.pending="npc";return;
+  }
+  player.target={x:clamp(p.x,40,WORLD.w-40),y:clamp(p.y,50,WORLD.h-40)};
+  player.pending=null;
+});
+mapCanvas.addEventListener("pointermove",function(e){
+  if(mapPointer!==e.pointerId||player.pending)return;
+  var p=toWorld(e);
+  player.target={x:clamp(p.x,40,WORLD.w-40),y:clamp(p.y,50,WORLD.h-40)};
+});
+function mapUp(e){if(mapPointer===e.pointerId)mapPointer=null;}
+mapCanvas.addEventListener("pointerup",mapUp);
+mapCanvas.addEventListener("pointercancel",mapUp);
+
+var npcLines=[
+ "辛追夫人：<b>素纱襌衣只有 49 克</b>，轻得能装进火柴盒——去试穿坊摸摸它的透光。",
+ "辛追夫人：我身裹 <b>20 层衣衾</b>，春夏秋冬都在里面。叠层阁里一层层揭给你看。",
+ "辛追夫人：衣纹里的鸟与云都是祝愿——<b>信期守信、长寿吉祥、乘云升仙</b>。",
+ "辛追夫人：家宴开席前先更衣。礼制在衣上，也在席间。",
+ "辛追夫人：集齐六枚印，我便把衣橱的故事都讲给你听。"
+];
+var npcIdx=0;
+function npcTalk(){
+  mapTip(npcLines[npcIdx%npcLines.length],4600);npcIdx++;
+}
+
+/* particles */
+var particles=[],confetti=[];
+function initParticles(){
+  particles=[];
+  for(var i=0;i<42;i++)particles.push({x:Math.random()*WORLD.w,y:Math.random()*WORLD.h,s:2+Math.random()*4,v:.25+Math.random()*.7,ph:Math.random()*7});
+}
+initParticles();
+function burstConfetti(){
+  for(var i=0;i<130;i++)confetti.push({x:player.x,y:player.y-40,vx:(Math.random()-.5)*7,vy:-3-Math.random()*5,s:3+Math.random()*5,c:["#c73e2c","#c9a45c","#2e4a3a","#e8a7b8"][i%4],life:1});
+}
+
+/* physics */
+/* 碰撞盒按建筑占地放大一圈（含人物半径），人物不穿墙/建筑/树 */
+function collide(p){
+  p.x=clamp(p.x,52,WORLD.w-52);p.y=clamp(p.y,58,WORLD.h-46);
+  var dx=(p.x-POND.x)/(POND.rx+18),dy=(p.y-POND.y)/(POND.ry+18),d=dx*dx+dy*dy;
+  if(d<1&&d>0.0001){var f=Math.sqrt(1/d);p.x=POND.x+dx*(POND.rx+18)*f;p.y=POND.y+dy*(POND.ry+18)*f;}
+  /* 建筑占地碰撞盒 */
+  STATIONS.forEach(function(s){
+    var hw=106,top=s.y-86,bottom=s.y+96;
+    if(p.x>s.x-hw&&p.x<s.x+hw&&p.y>top&&p.y<bottom){
+      var dl=p.x-(s.x-hw),dr=(s.x+hw)-p.x,dt=p.y-top,db=bottom-p.y;
+      var m=Math.min(dl,dr,dt,db);
+      if(m===db){p.y=bottom;if(p.vy<0)p.vy=0;}
+      else if(m===dt){p.y=top;if(p.vy>0)p.vy=0;}
+      else if(m===dl){p.x=s.x-hw;if(p.vx>0)p.vx=0;}
+      else{p.x=s.x+hw;if(p.vx<0)p.vx=0;}
+    }
+  });
+  /* 帛画亭：圆形台基半径约106px，整圆碰撞 */
+  var nx=p.x-NPC.x,ny=p.y-NPC.y,nd=Math.hypot(nx,ny);
+  if(nd<122&&nd>0){p.x=NPC.x+nx/nd*122;p.y=NPC.y+ny/nd*122;}
+  TREES.forEach(function(t){
+    var rr=Math.max(30,t.r*.85),ddx=p.x-t.x,ddy=p.y-(t.y+14),dd=Math.hypot(ddx,ddy);
+    if(dd<rr&&dd>0){p.x=t.x+ddx/dd*rr;p.y=t.y+14+ddy/dd*rr;}
+  });
+  BAMBOO.forEach(function(b){
+    var ddx=p.x-b.x,ddy=p.y-b.y,dd=Math.hypot(ddx,ddy);
+    if(dd<46&&dd>0){p.x=b.x+ddx/dd*46;p.y=b.y+ddy/dd*46;}
+  });
+  /* 青铜鼎 (plaza centrepiece) */
+  var gx=p.x-625,gy=p.y-512,gd=Math.hypot(gx,gy);
+  if(gd<46&&gd>0){p.x=625+gx/gd*46;p.y=512+gy/gd*46;}
+}
+function stepPlayer(dt){
+  var ax=0,ay=0;
+  if(keys["w"]||keys["arrowup"])ay-=1;
+  if(keys["s"]||keys["arrowdown"])ay+=1;
+  if(keys["a"]||keys["arrowleft"])ax-=1;
+  if(keys["d"]||keys["arrowright"])ax+=1;
+  ax+=joyVec.x;ay+=joyVec.y;
+  if(player.target){
+    var dx=player.target.x-player.x,dy=player.target.y-player.y,d=Math.hypot(dx,dy);
+    if(d<10){
+      var pend=player.pending;player.target=null;player.pending=null;
+      if(pend==="npc")npcTalk();
+      else if(pend&&pend.video)openVideoPanel(pend.video);
+      else if(pend)enterStation(pend.id);
+    }else{ax+=dx/d;ay+=dy/d;}
+  }
+  var m=Math.hypot(ax,ay);
+  var speed=keys["shift"]?385:245;
+  if(m>.12){
+    ax/=Math.max(m,1);ay/=Math.max(m,1);
+    player.vx+=(ax*speed-player.vx)*Math.min(1,dt*10);
+    player.vy+=(ay*speed-player.vy)*Math.min(1,dt*10);
+    if(Math.abs(ax)>.2)player.face=ax>0?1:-1;
+    player.moving=true;
+  }else{
+    player.vx*=Math.max(0,1-dt*10);player.vy*=Math.max(0,1-dt*10);
+    player.moving=Math.hypot(player.vx,player.vy)>14;
+  }
+  /* 分步移动：低帧率也不隧穿 */
+  var steps=Math.max(1,Math.ceil(dt/(1/90))),sdt=dt/steps;
+  for(var si=0;si<steps;si++){
+    player.x+=player.vx*sdt;player.y+=player.vy*sdt;
+    collide(player);
+  }
+  if(player.moving)player.phase+=dt*Math.hypot(player.vx,player.vy)*.055;
+  /* proximity */
+  nearStation=null;
+  STATIONS.forEach(function(s){
+    if(Math.hypot(player.x-s.x,player.y-(s.y+88))<112)nearStation=s;
+  });
+  nearVideo=null;
+  VIDEOS.forEach(function(v){
+    if(Math.hypot(player.x-v.x,player.y-(v.y+52))<92)nearVideo=v;
+  });
+  nearNPC=!nearStation&&!nearVideo&&Math.hypot(player.x-NPC.x,player.y-(NPC.y+80))<104;
+  var btn=$("interactBtn");
+  if(nearStation){
+    btn.hidden=false;
+    btn.textContent=(stamps[nearStation.id]?"再逛 ":"进入 ")+nearStation.name+" · E";
+  }else if(nearVideo){
+    btn.hidden=false;
+    btn.textContent="▶ 观看"+nearVideo.place+"放映 · E";
+  }else if(nearNPC){
+    btn.hidden=false;btn.textContent="和辛追夫人说话 · E";
+  }else btn.hidden=true;
+}
+
+/* drawing helpers */
+function rr(x,y,w,h,r){
+  mctx.beginPath();
+  mctx.moveTo(x+r,y);mctx.arcTo(x+w,y,x+w,y+h,r);mctx.arcTo(x+w,y+h,x,y+h,r);
+  mctx.arcTo(x,y+h,x,y,r);mctx.arcTo(x,y,x+w,y,r);mctx.closePath();
+}
+function drawRoof(x,y,w,color){
+  mctx.fillStyle=color;
+  mctx.beginPath();
+  mctx.moveTo(x-w/2,y);
+  mctx.quadraticCurveTo(x-w/2+14,y-16,x-w/2+34,y-20);
+  mctx.lineTo(x-30,y-46);mctx.lineTo(x+30,y-46);mctx.lineTo(x+w/2-34,y-20);
+  mctx.quadraticCurveTo(x+w/2-14,y-16,x+w/2,y);
+  mctx.quadraticCurveTo(x,y+13,x-w/2,y);
+  mctx.closePath();mctx.fill();
+  mctx.fillStyle="#c9a45c";
+  rr(x-34,y-52,68,8,4);mctx.fill();
+  mctx.beginPath();mctx.arc(x-w/2+4,y-3,5,0,7);mctx.arc(x+w/2-4,y-3,5,0,7);mctx.fill();
+}
+function drawBuilding(s,t){
+  var done=!!stamps[s.id],near=nearStation===s;
+  /* shadow + platform */
+  mctx.fillStyle="rgba(70,45,18,.22)";
+  mctx.beginPath();mctx.ellipse(s.x,s.y+58,98,17,0,0,7);mctx.fill();
+  mctx.fillStyle="#d8c9a4";rr(s.x-88,s.y+38,176,20,6);mctx.fill();
+  mctx.fillStyle="#c4b088";rr(s.x-88,s.y+52,176,7,3);mctx.fill();
+  /* walls */
+  var grad=mctx.createLinearGradient(0,s.y-30,0,s.y+44);
+  grad.addColorStop(0,done?"#fdf3da":"#f4ecda");grad.addColorStop(1,"#e3d3ae");
+  mctx.fillStyle=grad;rr(s.x-74,s.y-28,148,70,5);mctx.fill();
+  mctx.strokeStyle="rgba(120,90,50,.45)";mctx.lineWidth=1.5;rr(s.x-74,s.y-28,148,70,5);mctx.stroke();
+  /* lattice windows */
+  mctx.fillStyle=done?"rgba(255,196,92,.9)":"rgba(70,50,30,.55)";
+  [-52,34].forEach(function(off){
+    rr(s.x+off,s.y-14,20,34,3);mctx.fill();
+    mctx.strokeStyle="rgba(90,60,30,.7)";mctx.lineWidth=1.4;
+    mctx.beginPath();
+    mctx.moveTo(s.x+off+10,s.y-14);mctx.lineTo(s.x+off+10,s.y+20);
+    mctx.moveTo(s.x+off,s.y+3);mctx.lineTo(s.x+off+20,s.y+3);mctx.stroke();
+  });
+  /* door */
+  mctx.fillStyle="#3a2415";rr(s.x-19,s.y-12,38,54,16);mctx.fill();
+  mctx.fillStyle=done?"rgba(255,205,110,.95)":"rgba(201,164,92,.5)";
+  rr(s.x-14,s.y-7,28,49,12);mctx.fill();
+  mctx.fillStyle="rgba(58,36,21,.85)";rr(s.x-2,s.y-7,4,49,2);mctx.fill();
+  /* pillars */
+  mctx.fillStyle="#a83226";
+  [-70,62].forEach(function(off){rr(s.x+off,s.y-26,8,66,3);mctx.fill();});
+  drawRoof(s.x,s.y-24,196,s.roof);
+  /* plaque */
+  mctx.fillStyle="#241610";rr(s.x-56,s.y-22,112,25,6);mctx.fill();
+  mctx.strokeStyle="#c9a45c";mctx.lineWidth=1.6;rr(s.x-56,s.y-22,112,25,6);mctx.stroke();
+  mctx.fillStyle="#f3e7d3";mctx.font="900 16px 'Noto Serif SC',serif";
+  mctx.textAlign="center";mctx.textBaseline="middle";
+  mctx.fillText(s.name,s.x,s.y-9);
+  /* glyph medallion */
+  mctx.beginPath();mctx.arc(s.x-84,s.y-34,17,0,7);
+  mctx.fillStyle=done?"#c73e2c":s.color;mctx.fill();
+  mctx.strokeStyle="#f3e7d3";mctx.lineWidth=2;mctx.stroke();
+  mctx.fillStyle="#fff2e6";mctx.font="900 17px 'Noto Serif SC',serif";
+  mctx.fillText(s.glyph,s.x-84,s.y-33);
+  /* lanterns */
+  [-92,92].forEach(function(off,i){
+    var lx=s.x+off,ly=s.y+6+Math.sin(t*1.6+i*2+s.x)*2;
+    var glow=mctx.createRadialGradient(lx,ly,2,lx,ly,30);
+    glow.addColorStop(0,done?"rgba(255,190,90,.75)":"rgba(255,190,90,.32)");
+    glow.addColorStop(1,"rgba(255,190,90,0)");
+    mctx.fillStyle=glow;mctx.beginPath();mctx.arc(lx,ly,30,0,7);mctx.fill();
+    mctx.fillStyle=done?"#e0573f":"#c98a5a";
+    mctx.beginPath();mctx.ellipse(lx,ly,8,11,0,0,7);mctx.fill();
+    mctx.strokeStyle="rgba(90,40,20,.6)";mctx.lineWidth=1;
+    mctx.beginPath();mctx.ellipse(lx,ly,4.5,11,0,0,7);mctx.stroke();
+  });
+  /* entrance ring */
+  if(near||done){
+    mctx.strokeStyle=done?"rgba(199,62,44,.85)":"rgba(201,164,92,.95)";
+    mctx.lineWidth=3;mctx.setLineDash([8,7]);mctx.lineDashOffset=-t*26;
+    mctx.beginPath();mctx.ellipse(s.x,s.y+88,52,16,0,0,7);mctx.stroke();
+    mctx.setLineDash([]);
+  }
+  if(near){
+    var bobY=s.y-86+Math.sin(t*4)*5;
+    mctx.fillStyle="#c73e2c";
+    mctx.beginPath();mctx.arc(s.x,bobY,15,0,7);mctx.fill();
+    mctx.strokeStyle="#fff2e6";mctx.lineWidth=2;mctx.stroke();
+    mctx.fillStyle="#fff2e6";mctx.font="900 16px 'Noto Sans SC',sans-serif";
+    mctx.fillText("E",s.x,bobY+1);
+  }
+  if(done){
+    mctx.save();mctx.translate(s.x+80,s.y+30);mctx.rotate(-.18);
+    mctx.fillStyle="rgba(199,62,44,.94)";rr(-17,-17,34,34,7);mctx.fill();
+    mctx.strokeStyle="rgba(255,242,230,.9)";mctx.lineWidth=1.6;rr(-13,-13,26,26,5);mctx.stroke();
+    mctx.fillStyle="#fff2e6";mctx.font="900 19px 'Noto Serif SC',serif";
+    mctx.fillText("印",0,1);mctx.restore();
+  }
+}
+function drawPavilion(t){
+  var s=NPC;
+  mctx.fillStyle="rgba(70,45,18,.22)";
+  mctx.beginPath();mctx.ellipse(s.x,s.y+58,104,18,0,0,7);mctx.fill();
+  mctx.fillStyle="#d8c9a4";rr(s.x-92,s.y+38,184,20,6);mctx.fill();
+  mctx.fillStyle="#a83226";
+  [-78,-30,22,70].forEach(function(off){rr(s.x+off,s.y-22,9,62,3);mctx.fill();});
+  /* silk banner backdrop */
+  var g=mctx.createLinearGradient(0,s.y-24,0,s.y+40);
+  g.addColorStop(0,"#efe0bc");g.addColorStop(1,"#ddc491");
+  mctx.fillStyle=g;rr(s.x-66,s.y-24,132,64,6);mctx.fill();
+  mctx.strokeStyle="rgba(168,50,38,.55)";mctx.lineWidth=2;rr(s.x-66,s.y-24,132,64,6);mctx.stroke();
+  drawRoof(s.x,s.y-26,214,"#7a2418");
+  drawFigure(s.x,s.y+46,1.02,"#8c2b1d","#c9a45c",0,1,false);
+  mctx.fillStyle="#241610";rr(s.x-48,s.y-24,96,24,6);mctx.fill();
+  mctx.strokeStyle="#c9a45c";mctx.lineWidth=1.6;rr(s.x-48,s.y-24,96,24,6);mctx.stroke();
+  mctx.fillStyle="#f3e7d3";mctx.font="900 15px 'Noto Serif SC',serif";
+  mctx.textAlign="center";mctx.textBaseline="middle";
+  mctx.fillText("帛 画 亭",s.x,s.y-11);
+  if(nearNPC){
+    mctx.strokeStyle="rgba(201,164,92,.95)";mctx.lineWidth=3;
+    mctx.setLineDash([8,7]);mctx.lineDashOffset=-t*26;
+    mctx.beginPath();mctx.ellipse(s.x,s.y+84,50,15,0,0,7);mctx.stroke();mctx.setLineDash([]);
+  }
+}
+function drawFigure(x,y,scale,robe,trim,phase,face,moving){
+  var bob=moving?Math.abs(Math.sin(phase))*4:Math.sin(phase*.4)*1.2;
+  mctx.save();mctx.translate(x,y);mctx.scale(face*scale,scale);
+  mctx.fillStyle="rgba(60,38,14,.3)";
+  mctx.beginPath();mctx.ellipse(0,2,20,6,0,0,7);mctx.fill();
+  mctx.translate(0,-bob);
+  var swing=moving?Math.sin(phase)*9:0;
+  /* sleeves */
+  mctx.fillStyle=robe;
+  mctx.save();mctx.translate(-13,-38);mctx.rotate(.5+swing*.012);
+  mctx.beginPath();mctx.moveTo(0,0);mctx.lineTo(-13,26);mctx.lineTo(3,30);mctx.lineTo(8,4);mctx.closePath();mctx.fill();mctx.restore();
+  mctx.save();mctx.translate(13,-38);mctx.rotate(-.5-swing*.012);
+  mctx.beginPath();mctx.moveTo(0,0);mctx.lineTo(13,26);mctx.lineTo(-3,30);mctx.lineTo(-8,4);mctx.closePath();mctx.fill();mctx.restore();
+  /* robe body */
+  var g=mctx.createLinearGradient(0,-48,0,0);
+  g.addColorStop(0,robe);g.addColorStop(1,"#4a1c12");
+  mctx.fillStyle=g;
+  mctx.beginPath();
+  mctx.moveTo(-11,-46);mctx.quadraticCurveTo(0,-51,11,-46);
+  mctx.lineTo(19,-2);mctx.quadraticCurveTo(0,3,-19,-2);mctx.closePath();mctx.fill();
+  /* crossed collar + sash */
+  mctx.strokeStyle=trim;mctx.lineWidth=3.4;mctx.lineCap="round";
+  mctx.beginPath();mctx.moveTo(-8,-46);mctx.lineTo(5,-30);mctx.stroke();
+  mctx.beginPath();mctx.moveTo(8,-46);mctx.lineTo(-5,-30);mctx.stroke();
+  mctx.fillStyle=trim;rr(-13,-26,26,6,3);mctx.fill();
+  mctx.strokeStyle="rgba(243,231,211,.75)";mctx.lineWidth=2;
+  mctx.beginPath();mctx.moveTo(-18,-4);mctx.quadraticCurveTo(0,1,18,-4);mctx.stroke();
+  /* head + bun */
+  mctx.fillStyle="#f2d3b3";mctx.beginPath();mctx.arc(0,-58,11,0,7);mctx.fill();
+  mctx.fillStyle="#241610";
+  mctx.beginPath();mctx.arc(0,-63,11,Math.PI,0);mctx.fill();
+  mctx.beginPath();mctx.arc(0,-74,6,0,7);mctx.fill();
+  mctx.strokeStyle="#c9a45c";mctx.lineWidth=2;
+  mctx.beginPath();mctx.moveTo(-8,-76);mctx.lineTo(9,-71);mctx.stroke();
+  mctx.fillStyle="#c73e2c";mctx.beginPath();mctx.arc(9,-71,2.6,0,7);mctx.fill();
+  /* face */
+  mctx.fillStyle="#3a2415";
+  mctx.beginPath();mctx.arc(-4,-57,1.4,0,7);mctx.arc(4.5,-57,1.4,0,7);mctx.fill();
+  mctx.strokeStyle="#a8523f";mctx.lineWidth=1.4;
+  mctx.beginPath();mctx.arc(.5,-52,3,.15*Math.PI,.85*Math.PI);mctx.stroke();
+  mctx.restore();
+}
+function drawTree(t,pal){
+  mctx.fillStyle="rgba(70,45,18,.2)";
+  mctx.beginPath();mctx.ellipse(t.x,t.y+18,t.r*.9,9,0,0,7);mctx.fill();
+  mctx.strokeStyle="#5a3a22";mctx.lineWidth=6;mctx.lineCap="round";
+  mctx.beginPath();mctx.moveTo(t.x,t.y+18);mctx.quadraticCurveTo(t.x+4,t.y-6,t.x-3,t.y-22);mctx.stroke();
+  [[0,-34,1],[-20,-20,.72],[20,-22,.78]].forEach(function(c){
+    mctx.fillStyle=pal.tree;
+    mctx.beginPath();mctx.arc(t.x+c[0],t.y+c[1],t.r*c[2]*.72,0,7);mctx.fill();
+    mctx.fillStyle=pal.blossom;
+    for(var i=0;i<7;i++){
+      var a=i*2.4+t.x,rad=t.r*c[2]*.5;
+      mctx.beginPath();
+      mctx.arc(t.x+c[0]+Math.cos(a)*rad,t.y+c[1]+Math.sin(a)*rad*.8,3.4,0,7);mctx.fill();
+    }
+  });
+}
+function drawMap(t,dt){
+  var pal=SEASON_PAL[mapSeason];
+  var vw=view.w/view.scale,vh=view.h/view.scale;
+  view.camX=clamp(player.x-vw/2,0,Math.max(0,WORLD.w-vw));
+  view.camY=clamp(player.y-vh/2,0,Math.max(0,WORLD.h-vh));
+  if(vw>=WORLD.w)view.camX=(WORLD.w-vw)/2;
+  if(vh>=WORLD.h)view.camY=(WORLD.h-vh)/2;
+  mctx.setTransform(view.dpr,0,0,view.dpr,0,0);
+  mctx.fillStyle="#e7dcbc";mctx.fillRect(0,0,view.w,view.h);
+  mctx.scale(view.scale,view.scale);
+  mctx.translate(-view.camX,-view.camY);
+  /* ground */
+  var g=mctx.createLinearGradient(0,0,0,WORLD.h);
+  g.addColorStop(0,pal.g1);g.addColorStop(1,pal.g2);
+  mctx.fillStyle=g;mctx.fillRect(0,0,WORLD.w,WORLD.h);
+  mctx.fillStyle="rgba(120,95,55,.10)";
+  for(var gx=30;gx<WORLD.w;gx+=56)for(var gy=30;gy<WORLD.h;gy+=56){
+    mctx.beginPath();mctx.arc(gx+((gy/56)%2)*24,gy,2,0,7);mctx.fill();
+  }
+  /* paths from plaza to stations */
+  var plaza={x:625,y:520};
+  mctx.lineCap="round";
+  STATIONS.forEach(function(s){
+    mctx.strokeStyle=pal.path;mctx.lineWidth=34;
+    mctx.beginPath();mctx.moveTo(plaza.x,plaza.y);
+    mctx.quadraticCurveTo((plaza.x+s.x)/2+(s.y<400?-40:40),(plaza.y+s.y)/2,s.x,s.y+92);
+    mctx.stroke();
+    mctx.strokeStyle="rgba(255,250,235,.5)";mctx.lineWidth=3;mctx.setLineDash([2,16]);
+    mctx.beginPath();mctx.moveTo(plaza.x,plaza.y);
+    mctx.quadraticCurveTo((plaza.x+s.x)/2+(s.y<400?-40:40),(plaza.y+s.y)/2,s.x,s.y+92);
+    mctx.stroke();mctx.setLineDash([]);
+  });
+  /* plaza */
+  mctx.fillStyle="rgba(216,201,164,.95)";
+  mctx.beginPath();mctx.ellipse(plaza.x,plaza.y,86,40,0,0,7);mctx.fill();
+  mctx.strokeStyle="rgba(140,110,65,.6)";mctx.lineWidth=2.5;
+  mctx.beginPath();mctx.ellipse(plaza.x,plaza.y,86,40,0,0,7);mctx.stroke();
+  mctx.beginPath();mctx.ellipse(plaza.x,plaza.y,54,24,0,0,7);mctx.stroke();
+  mctx.fillStyle="rgba(140,45,30,.75)";mctx.font="900 17px 'Noto Serif SC',serif";
+  mctx.textAlign="center";mctx.textBaseline="middle";
+  mctx.fillText("衣",plaza.x,plaza.y);
+  /* pond */
+  var pg=mctx.createRadialGradient(POND.x-30,POND.y-18,10,POND.x,POND.y,POND.rx);
+  pg.addColorStop(0,"#b9d2c9");pg.addColorStop(1,pal.pond);
+  mctx.fillStyle=pg;
+  mctx.beginPath();mctx.ellipse(POND.x,POND.y,POND.rx,POND.ry,0,0,7);mctx.fill();
+  mctx.strokeStyle="rgba(90,110,95,.65)";mctx.lineWidth=3;
+  mctx.beginPath();mctx.ellipse(POND.x,POND.y,POND.rx,POND.ry,0,0,7);mctx.stroke();
+  mctx.strokeStyle="rgba(255,255,255,.55)";mctx.lineWidth=2;
+  for(var i=0;i<3;i++){
+    var rp=((t*.35+i/3)%1);
+    mctx.globalAlpha=.7*(1-rp);
+    mctx.beginPath();mctx.ellipse(POND.x-34,POND.y+6,14+rp*52,(14+rp*52)*.45,0,0,7);mctx.stroke();
+  }
+  mctx.globalAlpha=1;
+  mctx.fillStyle="#5d8262";
+  [[-58,-16],[36,18],[70,-22]].forEach(function(o){
+    mctx.beginPath();mctx.ellipse(POND.x+o[0],POND.y+o[1],17,8,.4,0,7);mctx.fill();
+  });
+  mctx.fillStyle="#e8a7b8";mctx.beginPath();mctx.arc(POND.x+36,POND.y+12,6,0,7);mctx.fill();
+  /* bamboo */
+  BAMBOO.forEach(function(b){
+    for(var i=-2;i<=2;i++){
+      var bx=b.x+i*13,sway=Math.sin(t*1.2+i+b.x)*3;
+      mctx.strokeStyle="#4d7245";mctx.lineWidth=5;mctx.lineCap="round";
+      mctx.beginPath();mctx.moveTo(bx,b.y+42);
+      mctx.quadraticCurveTo(bx+sway*.4,b.y,bx+sway,b.y-52-Math.abs(i)*-6);mctx.stroke();
+      mctx.fillStyle="#6f9a5a";
+      for(var j=0;j<4;j++){
+        mctx.beginPath();
+        mctx.ellipse(bx+sway+(j%2?11:-11),b.y-18-j*13,12,4,(j%2?-.6:.6),0,7);mctx.fill();
+      }
+    }
+  });
+  /* fence border */
+  mctx.strokeStyle="rgba(110,78,42,.75)";mctx.lineWidth=5;
+  rr(18,18,WORLD.w-36,WORLD.h-36,26);mctx.stroke();
+  mctx.strokeStyle="rgba(110,78,42,.35)";mctx.lineWidth=2;
+  rr(28,28,WORLD.w-56,WORLD.h-56,20);mctx.stroke();
+  mctx.fillStyle="#8a5f30";
+  for(var fx=70;fx<WORLD.w-40;fx+=92){
+    mctx.beginPath();mctx.arc(fx,18,6,0,7);mctx.arc(fx,WORLD.h-18,6,0,7);mctx.fill();
+  }
+  /* depth-sorted entities */
+  var ents=[];
+  STATIONS.forEach(function(s){ents.push({y:s.y+58,draw:function(){drawBuilding(s,t);}});});
+  ents.push({y:NPC.y+58,draw:function(){drawPavilion(t);}});
+  VIDEOS.forEach(function(v){
+    ents.push({y:v.y+30,draw:function(){
+      var pulse=.6+.4*Math.sin(t*3.2+v.x);
+      var glow=mctx.createRadialGradient(v.x,v.y-34,4,v.x,v.y-34,64);
+      glow.addColorStop(0,"rgba(255,196,92,"+(.55*pulse)+")");
+      glow.addColorStop(1,"rgba(255,196,92,0)");
+      mctx.fillStyle=glow;mctx.beginPath();mctx.arc(v.x,v.y-34,64,0,7);mctx.fill();
+      mctx.fillStyle="#241610";rr(v.x-42,v.y-72,84,58,8);mctx.fill();
+      mctx.strokeStyle="#c9a45c";mctx.lineWidth=2.4;rr(v.x-42,v.y-72,84,58,8);mctx.stroke();
+      mctx.fillStyle="#3a2415";rr(v.x-36,v.y-66,72,46,5);mctx.fill();
+      mctx.fillStyle="#c73e2c";mctx.beginPath();mctx.arc(v.x,v.y-43,16,0,7);mctx.fill();
+      mctx.fillStyle="#fff2e6";mctx.beginPath();
+      mctx.moveTo(v.x-5,v.y-52);mctx.lineTo(v.x+9,v.y-43);mctx.lineTo(v.x-5,v.y-34);
+      mctx.closePath();mctx.fill();
+      mctx.fillStyle="#5a3a22";rr(v.x-4,v.y-14,8,20,3);mctx.fill();
+      mctx.fillStyle="#d8c9a4";rr(v.x-30,v.y+4,60,9,4);mctx.fill();
+      mctx.font="700 14px 'Noto Sans SC',sans-serif";
+      var w=mctx.measureText(v.place).width+20;
+      mctx.fillStyle="rgba(24,16,9,.88)";rr(v.x-w/2,v.y-104,w,23,11);mctx.fill();
+      mctx.strokeStyle="rgba(201,164,92,.8)";mctx.lineWidth=1.4;rr(v.x-w/2,v.y-104,w,23,11);mctx.stroke();
+      mctx.fillStyle="#f3e7d3";mctx.textAlign="center";mctx.textBaseline="middle";
+      mctx.fillText(v.place,v.x,v.y-92);
+      if(nearVideo===v){
+        mctx.strokeStyle="rgba(255,196,92,.95)";mctx.lineWidth=3;
+        mctx.setLineDash([8,7]);mctx.lineDashOffset=-t*26;
+        mctx.beginPath();mctx.ellipse(v.x,v.y+52,46,14,0,0,7);mctx.stroke();mctx.setLineDash([]);
+      }
+    }});
+  });
+  TREES.forEach(function(tr){ents.push({y:tr.y+20,draw:function(){drawTree(tr,pal);}});});
+  ents.push({y:player.y,draw:function(){
+    drawFigure(player.x,player.y,1,"#a83226","#e8c87e",player.phase,player.face,player.moving);
+    /* name tag */
+    mctx.font="700 13px 'Noto Sans SC',sans-serif";
+    var w=mctx.measureText("小蚕").width+18;
+    mctx.fillStyle="rgba(24,16,9,.82)";rr(player.x-w/2,player.y-104,w,21,10);mctx.fill();
+    mctx.fillStyle="#f3e7d3";mctx.textAlign="center";mctx.textBaseline="middle";
+    mctx.fillText("小蚕",player.x,player.y-93);
+    /* guide arrow to nearest unfinished */
+    var left=STATIONS.filter(function(s){return !stamps[s.id]});
+    if(left.length&&!nearStation){
+      left.sort(function(a,b){return Math.hypot(a.x-player.x,a.y-player.y)-Math.hypot(b.x-player.x,b.y-player.y);});
+      var s=left[0],d=Math.hypot(s.x-player.x,s.y-player.y);
+      if(d>230){
+        var a=Math.atan2(s.y-player.y,s.x-player.x);
+        mctx.save();mctx.translate(player.x+Math.cos(a)*44,player.y-46+Math.sin(a)*30);mctx.rotate(a);
+        mctx.fillStyle="rgba(199,62,44,.9)";
+        mctx.beginPath();mctx.moveTo(11,0);mctx.lineTo(-7,-7);mctx.lineTo(-3,0);mctx.lineTo(-7,7);mctx.closePath();mctx.fill();
+        mctx.restore();
+      }
+    }
+  }});
+  ents.sort(function(a,b){return a.y-b.y;});
+  ents.forEach(function(e){e.draw();});
+  /* click target marker */
+  if(player.target){
+    mctx.strokeStyle="rgba(199,62,44,.9)";mctx.lineWidth=2.5;
+    var pr=9+Math.sin(t*6)*3;
+    mctx.beginPath();mctx.ellipse(player.target.x,player.target.y,pr,pr*.45,0,0,7);mctx.stroke();
+    mctx.fillStyle="#c73e2c";mctx.beginPath();mctx.arc(player.target.x,player.target.y,3,0,7);mctx.fill();
+  }
+  /* seasonal particles */
+  particles.forEach(function(p){
+    p.y+=p.v*(pal.particle==="snow"?1.4:.8);p.x+=Math.sin(t*1.4+p.ph)*.7+(pal.particle==="leaf"?.5:.15);
+    if(p.y>WORLD.h+10){p.y=-10;p.x=Math.random()*WORLD.w;}
+    if(p.x>WORLD.w+10)p.x=-10;
+    if(pal.particle==="petal"){mctx.fillStyle="rgba(232,167,184,.85)";}
+    else if(pal.particle==="leaf"){mctx.fillStyle="rgba(192,110,53,.85)";}
+    else if(pal.particle==="snow"){mctx.fillStyle="rgba(255,255,255,.92)";}
+    else{mctx.fillStyle="rgba(255,214,120,.75)";}
+    mctx.save();mctx.translate(p.x,p.y);mctx.rotate(t+p.ph);
+    mctx.beginPath();mctx.ellipse(0,0,p.s,p.s*.55,0,0,7);mctx.fill();mctx.restore();
+  });
+  /* confetti */
+  confetti=confetti.filter(function(c){return c.life>0;});
+  confetti.forEach(function(c){
+    c.x+=c.vx;c.y+=c.vy;c.vy+=.16;c.life-=.008;
+    mctx.globalAlpha=Math.max(0,c.life);mctx.fillStyle=c.c;
+    mctx.fillRect(c.x,c.y,c.s,c.s*.6);
+  });
+  mctx.globalAlpha=1;
+}
+var lastT=performance.now(),objTimer=0;
+(function mapLoop(now){
+  requestAnimationFrame(mapLoop);
+  if(!mapVisible()){lastT=now;return;}
+  var dt=Math.min(.05,(now-lastT)/1000);lastT=now;
+  if($("videoModal").classList.contains("show"))return;
+  stepPlayer(dt);
+  drawMap(now/1000,dt);
+  objTimer+=dt;
+  if(objTimer>.6){objTimer=0;updateObjective();}
+})(performance.now());
+
+/* initial state: start on the map */
+document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("active")});
+document.querySelectorAll(".tab").forEach(function(t){t.setAttribute("aria-selected","false")});
+mode="map";
+refreshStamps();
+setTimeout(function(){
+  mapTip("整座轪侯府画成了一张<b>平面小地图</b>——摇杆或点地面带小蚕走，点建筑直接进去，集齐<b>六枚印</b>入席。",5600);
+},500);
+</script>
+<script>
+"use strict";
+/* ================= 四季穿搭 ================= */
+var SEASONS={
+ spring:{name:"春",occ:"春 · 家宴入席",target:5.2,breath:3.4,
+  tip:"春寒未退又要迎客：曲裾素纱打底，朱红菱纹罗袍压阵，颜色正应春日。",
+  rec:{inner:"sushaQu",mid:"zhuhong",outer:"none"}},
+ summer:{name:"夏",occ:"夏 · 避暑纳凉",target:2.0,breath:5,
+  tip:"夏日只穿素纱：49 克、透光约 75%，薄如蝉翼，风过无痕。",
+  rec:{inner:"sushaZhi",mid:"yinhua",outer:"none"}},
+ autumn:{name:"秋",occ:"秋 · 登高赏菊",target:6.4,breath:2.6,
+  tip:"秋凉渐起：长寿绣丝绵袍应秋日祝颂，外罩直裾素纱挡风又不压纹样。",
+  rec:{inner:"sushaQu",mid:"changshou",outer:"sushaOuter"}},
+ winter:{name:"冬",occ:"冬 · 围炉守岁",target:9.2,breath:1.2,
+  tip:"冬日靠层叠：印花敷彩纱袍打底、长寿绣丝绵袍、再覆朱红菱纹罗袍——20 层衣衾的道理就在这里。",
+  rec:{inner:"yinhuaIn",mid:"changshou",outer:"zhuhongOuter"}}
+};
+var OUTFIT={
+ inner:[
+  {id:"sushaZhi",name:"直裾素纱襌衣",desc:"49 克 · 衣长128",warm:1,breath:5,img:"assets/15aecfcf6f15.jpg",op:.85},
+  {id:"sushaQu",name:"曲裾素纱襌衣",desc:"48 克 · 衣长160",warm:1,breath:5,img:"assets/ef987710c3e2.jpg",op:.85},
+  {id:"yinhuaIn",name:"印花敷彩黄纱丝绵袍",desc:"丝绵打底 · 衣长132",warm:4,breath:2,img:"assets/9733b83b8c10.jpg",op:1}
+ ],
+ mid:[
+  {id:"yinhua",name:"印花敷彩黄纱丝绵袍",desc:"印绘结合 · 通袖228",warm:3,breath:3,img:"assets/9733b83b8c10.jpg",op:.97},
+  {id:"zhuhong",name:"朱红菱纹罗曲裾式丝绵袍",desc:"朱红菱纹罗 · 通袖245",warm:4,breath:2,img:"assets/5e9bce179e4c.jpg",op:.99},
+  {id:"changshou",name:"绛紫绢地「长寿绣」丝绵袍",desc:"长寿绣 · 通袖232",warm:5,breath:1,img:"assets/9fcdbe21384e.jpg",op:1}
+ ],
+ outer:[
+  {id:"none",name:"不加罩衣",desc:"清爽到底",warm:0,breath:5,img:"",op:0},
+  {id:"sushaOuter",name:"直裾素纱襌衣（罩穿）",desc:"49 克 · 透出内层",warm:1,breath:5,img:"assets/15aecfcf6f15.jpg",op:.55},
+  {id:"zhuhongOuter",name:"朱红菱纹罗曲裾式丝绵袍（外覆）",desc:"厚袍御寒 · 通袖245",warm:5,breath:1,img:"assets/5e9bce179e4c.jpg",op:1}
+ ]
+};
+var seasonKey="spring",outfitSel={inner:"sushaQu",mid:"zhuhong",outer:"none"},outfitTouched=false;
+Object.keys(SEASONS).forEach(function(k){
+  var b=document.createElement("button");b.className="seasonbtn";b.dataset.season=k;
+  b.innerHTML=SEASONS[k].name+"<small>"+SEASONS[k].occ.split(" · ")[1]+"</small>";
+  b.setAttribute("aria-pressed",k===seasonKey?"true":"false");
+  b.addEventListener("click",function(){setSeason(k);});
+  $("seasonRow").appendChild(b);
+});
+function findOpt(slot,id){return OUTFIT[slot].filter(function(o){return o.id===id})[0];}
+["inner","mid","outer"].forEach(function(slot){
+  var box=$("slot"+slot.charAt(0).toUpperCase()+slot.slice(1));
+  OUTFIT[slot].forEach(function(o){
+    var b=document.createElement("button");b.className="opt";b.dataset.slot=slot;b.dataset.id=o.id;
+    b.innerHTML="<b>"+o.name+"</b>"+o.desc+" · 保暖 "+"●".repeat(o.warm)+"○".repeat(5-o.warm);
+    b.setAttribute("aria-pressed",outfitSel[slot]===o.id?"true":"false");
+    b.addEventListener("click",function(){outfitTouched=true;outfitSel[slot]=o.id;renderOutfit();});
+    box.appendChild(b);
+  });
+});
+function setSeason(k){
+  seasonKey=k;
+  document.querySelectorAll(".seasonbtn").forEach(function(b){
+    b.setAttribute("aria-pressed",b.dataset.season===k?"true":"false");
+  });
+  renderOutfit();
+}
+function renderOutfit(){
+  var s=SEASONS[seasonKey];
+  var parts=["inner","mid","outer"].map(function(slot){return findOpt(slot,outfitSel[slot]);});
+  var warm=parts.reduce(function(a,o){return a+o.warm;},0);
+  var breath=parts.reduce(function(a,o){return a+o.breath;},0)/3;
+  var warmScore=Math.max(0,100-Math.abs(warm-s.target)*22);
+  var breathScore=Math.max(0,100-Math.abs(breath-s.breath)*26);
+  var score=Math.round(warmScore*.68+breathScore*.32);
+  document.querySelectorAll(".opt").forEach(function(b){
+    b.setAttribute("aria-pressed",outfitSel[b.dataset.slot]===b.dataset.id?"true":"false");
+  });
+  if(window.__seasonDim==="figure"&&window.__renderSeasonFigure)window.__renderSeasonFigure();
+  else if(window.__renderSeason2D)window.__renderSeason2D();
+  $("figCap").textContent=s.occ+" · "+parts.map(function(o){return o.name;}).join(" + ");
+  $("seasonScore").textContent=score+" 分";
+  $("seasonBar").style.width=score+"%";
+  var fb;
+  if(score>=80)fb="✦ 这一身正合时令！"+s.tip+" 四季穿搭轩的印章盖下了。";
+  else if(warm<s.target-1.4)fb="有点单薄了——"+s.name+"天这样穿会冷。再加一层厚些的，或换丝绵。";
+  else if(warm>s.target+1.4)fb="裹得太厚啦——"+s.name+"天捂出汗。减一层，或换素纱、纱袍。";
+  else if(breath<s.breath-1.2)fb="保暖够了，但不透气。罩衣换素纱，让内层纹样透出来。";
+  else fb="接近了，微调一层试试。"+s.tip;
+  $("seasonFeedback").textContent=fb;
+  if(score>=80&&outfitTouched&&window.markDone)markDone("seasons");
+}
+$("seasonRecommend").addEventListener("click",function(){
+  outfitTouched=true;outfitSel=Object.assign({},SEASONS[seasonKey].rec);renderOutfit();
+});
+$("seasonNext").addEventListener("click",function(){
+  var order=["spring","summer","autumn","winter"];
+  setSeason(order[(order.indexOf(seasonKey)+1)%4]);
+});
+renderOutfit();
+window.setSeason=setSeason;
+
+/* ---------- 四季穿搭 · 馆藏原衣 / 二维人物图 ---------- */
+window.__seasonDim="2d";
+window.__renderSeason2D=function(){
+  var inner=findOpt("inner",outfitSel.inner),mid=findOpt("mid",outfitSel.mid),outer=findOpt("outer",outfitSel.outer);
+  $("seasonFig").innerHTML="<div class='seasonOfficial'><figure class='officialPlaque' style='margin:0'><img src='"+mid.img+"' alt='"+mid.name+" · 湖南博物院馆藏原衣'><figcaption><b>"+mid.name+"</b><span>"+mid.desc+" · 馆藏原衣</span></figcaption></figure>"+
+   "<div class='layerTag'>贴身 <b>"+inner.name+"</b>"+(outer.id!=="none"?"<br>罩衣 <b>"+outer.name+"</b>":"")+"</div></div>";
+};
+window.__renderSeasonFigure=function(){
+  var inner=findOpt("inner",outfitSel.inner),mid=findOpt("mid",outfitSel.mid),outer=findOpt("outer",outfitSel.outer);
+  $("seasonFig").innerHTML="<div class='seasonOfficial figure2d'><img src='assets/ff2aef6a0015.jpg' alt='二维人物原图：直裾广袖长袍正面'>"+
+   "<div class='layerTag'>本季袍服 <b>"+mid.name+"</b><br>贴身 <b>"+inner.name+"</b>"+(outer.id!=="none"?"<br>罩衣 <b>"+outer.name+"</b>":"")+"</div></div>";
+};
+function setSeasonDim(d){ /* 馆藏原衣 / 二维人物原图 */
+  window.__seasonDim=d;
+  $("season2dBtn").setAttribute("aria-pressed",d==="2d"?"true":"false");
+  $("seasonFigureBtn").setAttribute("aria-pressed",d==="figure"?"true":"false");
+  $("season2d").hidden=false;
+  var cv=$("figureStage").querySelector("canvas");
+  if(cv)cv.style.display="none";
+  if(d==="figure"){
+    $("figHint").textContent="二维人物原图 · 直裾广袖长袍";
+    window.__renderSeasonFigure();
+  }else{
+    $("figHint").textContent="馆藏原衣实时换层 · 选一层就换一层";
+    window.__renderSeason2D();
+  }
+}
+$("season2dBtn").addEventListener("click",function(){setSeasonDim("2d");});
+$("seasonFigureBtn").addEventListener("click",function(){setSeasonDim("figure");});
+window.__renderSeason2D();
+/* ================= 20层叠层 ================= */
+var FABRICS=[
+ {f:"绢",c:"#e8d9b8",note:"平纹丝织，衣衾的主料，柔软服帖。"},
+ {f:"纱",c:"#f2e8ce",note:"稀疏透光，素纱襌衣即以纱制成，49 克。"},
+ {f:"罗",c:"#dcc493",note:"绞经织物，孔眼疏朗，透气而不透体。"},
+ {f:"绮",c:"#cbb27e",note:"素色提花，纹样在光影间若隐若现。"},
+ {f:"锦",c:"#b98d5a",note:"多彩提花，汉代最贵重的丝织品之一。"},
+ {f:"绣",c:"#a8743f",note:"绢面刺绣，信期、长寿、乘云三大绣皆出于此。"},
+ {f:"绦",c:"#96703e",note:"编织的丝带，9 道组带捆扎衣衾。"},
+ {f:"组",c:"#7d5c33",note:"丝线编组，束衣束发，礼制所系。"}
+];
+var LAYER_SEASONS=["夏","夏","春","春","秋","秋","冬","冬"];
+var layers=[];
+for(var li=1;li<=20;li++){
+  var fab=li===1?FABRICS[0]:li===2?FABRICS[1]:FABRICS[(li*3)%8];
+  var kind=li<=2?"贴身衣":"包裹衣衾";
+  var season=LAYER_SEASONS[Math.min(7,Math.floor((li-1)/2.6))];
+  layers.push({no:li,kind:kind,fabric:fab,season:season,
+    name:"第 "+li+" 层 · "+kind,
+    note:li===1?"最贴身的一层，陪夫人走完最后一程。揭到这里，叠层阁的印章盖下。":
+         li===2?"贴身衣共 2 件，这是外一件。":
+         li===20?"最外层先揭开。实录另有外覆丝绵袍 2 件、9 道组带捆扎。":
+         li===19?"接近最外层，厚重御寒，正对应冬日穿盖。":
+         fab.note});
+}
+var layerSel=20;
+layers.forEach(function(L){
+  var b=document.createElement("button");b.className="band"+(L.no<=2?" inner":"");
+  b.id="band-"+L.no;
+  b.style.background=L.no<=2?"linear-gradient(90deg,#8c2b1d,#a83226)":
+    "linear-gradient(90deg,"+L.fabric.c+","+L.fabric.c+"dd)";
+  b.style.marginLeft=((20-L.no)*4)+"px";
+  b.style.marginRight=((20-L.no)*4)+"px";
+  b.innerHTML="<span class='no'>第"+L.no+"层</span><span>"+L.kind+"</span><span class='fab'>"+L.fabric.f+"</span><span class='sea'>"+L.season+"</span>";
+  b.addEventListener("click",function(){selectLayer(L.no);});
+  $("layerStack").appendChild(b);
+});
+function selectLayer(no){
+  layerSel=no;
+  var L=layers[no-1];
+  document.querySelectorAll(".band").forEach(function(b){b.classList.toggle("sel",b.id==="band-"+no);});
+  $("layerDetail").innerHTML="<h3>"+L.name+" <span class='badge "+(no<=2?"real'>贴身衣 · 实录":"infer'>面料季节为示意")+"</span></h3>"+
+    "<p>"+L.note+"</p><div class='meta'><span>面料 <b>"+L.fabric.f+"</b></span><span>对应时令 <b>"+L.season+"</b></span><span>衣衾共 <b>20</b> 层</span><span>组带 <b>9</b> 道</span></div>";
+}
+function renderPeel(){
+  var remain=+$("peelRange").value;
+  layers.forEach(function(L){
+    $("band-"+L.no).classList.toggle("peeled",L.no>remain);
+  });
+  $("layerProgress").textContent=remain>=20?"20 层俱全":
+    remain<=1?"已揭到贴身层 ✦":"还剩 "+remain+" 层 · 已揭开 "+(20-remain)+" 层";
+  selectLayer(remain);
+  if(remain<=1&&window.markDone)markDone("layers");
+}
+$("peelRange").addEventListener("input",renderPeel);
+$("peelOneBtn").addEventListener("click",function(){
+  $("peelRange").value=Math.max(1,+$("peelRange").value-1);renderPeel();
+});
+$("coverOneBtn").addEventListener("click",function(){
+  $("peelRange").value=Math.min(20,+$("peelRange").value+1);renderPeel();
+});
+$("peelAllBtn").addEventListener("click",function(){
+  var v=+$("peelRange").value;
+  var iv=setInterval(function(){
+    v--;if(v<=1){v=1;clearInterval(iv);}
+    $("peelRange").value=v;renderPeel();
+  },110);
+});
+selectLayer(20);
+</script>
+<script>
+"use strict";
+/* ================= 家宴数据馆：图表 / 文旅地图 / 衣历 / 文创 / 点评 ================= */
+(function(){
+/* tabs */
+document.querySelectorAll(".dgtabs button").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll(".dgtabs button").forEach(function(x){x.setAttribute("aria-selected","false");});
+    b.setAttribute("aria-selected","true");
+    document.querySelectorAll(".dgpanel").forEach(function(p){p.classList.remove("active");});
+    $("dg-"+b.dataset.dg).classList.add("active");
+    if(b.dataset.dg==="charts")drawChart(currentChart);
+  });
+});
+/* ---- charts ---- */
+var currentChart="layers";
+var CHARTS={
+ layers:{note:"数据：贴身衣 2 件 + 包裹衣衾 18 层，9 道组带捆扎，外覆 2 件丝绵袍（出土实录）。条长编码层数——去「20层叠层阁」亲手逐层揭开。",
+  bars:[
+   {label:"包裹衣衾",val:18,unit:"18 层",color:"linear-gradient(90deg,#8c2b1d,#c73e2c)",desc:"18 层包裹衣衾层层叠压，把辛追夫人裹成一座时间的茧。",go:"layers",goLabel:"去叠层阁逐层揭开 →"},
+   {label:"组带捆扎",val:9,unit:"9 道",color:"linear-gradient(90deg,#96742c,#c9a45c)",desc:"9 道组带把 20 层衣衾束紧——汉代人打包的手艺，两千年不散。",go:"layers",goLabel:"去叠层阁看组带 →"},
+   {label:"贴身衣",val:2,unit:"2 件",color:"linear-gradient(90deg,#33526b,#5b84a8)",desc:"最贴身的 2 件衣，是她走完最后一程时穿在身上的。",go:"layers",goLabel:"去叠层阁看贴身衣 →"},
+   {label:"外覆丝绵袍",val:2,unit:"2 件",color:"linear-gradient(90deg,#2e4a3a,#6f8f5a)",desc:"最外层覆 2 件丝绵袍御寒，长寿绣就绣在这样的厚袍上。",go:"seasons",goLabel:"去四季穿搭轩看厚袍 →"},
+   {label:"衣衾总层数",val:20,unit:"20 层",color:"linear-gradient(90deg,#5c2e1a,#e0573f)",desc:"20 层涵盖春夏秋冬四季穿盖，一座衣橱的全部家当都在身上。",go:"layers",goLabel:"亲手揭到贴身层 →"}]},
+ gauze:{note:"数据：直裾素纱襌衣 49 克、曲裾 48 克（湖南博物院藏）；现代复原历时多年做到 49.5 克。条长编码克重，差距小到要用放大镜看——这正是它的传奇。",
+  bars:[
+   {label:"直裾素纱襌衣",val:49,unit:"49 克",color:"linear-gradient(90deg,#c9a45c,#f0d9a8)",desc:"49 克、衣长 128 厘米、通袖 190 厘米——薄如蝉翼，透光约 75%。",go:"tryon",goLabel:"去试穿坊二维穿上身 →"},
+   {label:"曲裾素纱襌衣",val:48,unit:"48 克",color:"linear-gradient(90deg,#8c2b1d,#e0573f)",desc:"48 克，比直裾长 32 厘米却轻 1 克，2024 年首次公开展陈。",go:"tryon",goLabel:"去试穿坊穿曲裾 →"},
+   {label:"现代复原件",val:49.5,unit:"49.5 克",color:"linear-gradient(90deg,#33526b,#5b84a8)",desc:"现代织造团队历时多年复原，做到 49.5 克——古人的手艺至今仍是标杆。",go:"tryon",goLabel:"穿上素纱试试 →"},
+   {label:"衣长（直裾）",val:128,unit:"128 cm",color:"linear-gradient(90deg,#2e4a3a,#6f8f5a)",desc:"衣长 128 厘米，约当今一件长风衣；49 克却只有一颗鸡蛋的重量。",go:"tryon",goLabel:"去试穿坊看比例 →"},
+   {label:"通袖（直裾）",val:190,unit:"190 cm",color:"linear-gradient(90deg,#5c2e1a,#b06a35)",desc:"两袖通长 190 厘米，展开比人还高，广袖垂坠正是汉服的礼制。",go:"tryon",goLabel:"去试穿坊看广袖 →"}]},
+ fabric:{note:"定性编码：200 余种纺织服饰归为八大类，颜色区分织造方式——纱最轻、锦最华、绣最工。点「纹样翻卡亭」看三大刺绣的寓意。",
+  tiles:[
+   ["绢","平纹丝织 · 衣料大宗","#8c6a3a"],["纱","方孔透光 · 素纱襌衣","#c9a45c"],
+   ["罗","绞经织造 · 轻盈透孔","#6f8f5a"],["绮","斜纹提花 · 素地起纹","#33526b"],
+   ["锦","多彩提花 · 织中之冠","#8c2b1d"],["绣","针线刺绣 · 信期长寿乘云","#c73e2c"],
+   ["绦","编织丝带 · 缘边装饰","#7a3b1e"],["组","组带捆扎 · 9 道束衣衾","#2e4a3a"]]},
+ timeline:{note:"时间编码：从西汉家宴到今天的数字大展，两千年被压缩成一条可读的线。每个节点都能在庭院影壁里找到对应的宣传片。",
+  events:[
+   ["西汉初期","轪侯利苍与夫人辛追生活于长沙国，家宴、衣橱与乐舞构成贵族日常。"],
+   ["1972—1974","马王堆汉墓发掘：3000 余件文物、保存完好的辛追夫人、素纱襌衣与 T 形帛画震惊世界。"],
+   ["1983","直裾素纱襌衣一度被盗，同年追回；曲裾素纱襌衣从未被盗，一直在库房精心保存。"],
+   ["2018","《如果国宝会说话》第二季播出「素纱单衣：云想衣裳」，49 克的传奇走进千家万户。"],
+   ["2024","发掘五十周年：纪录片《马王堆》播出，「生命艺术」沉浸式数字大展在湖南博物院开幕。"],
+   ["2025","《国宝时刻·T形帛画》以 8K 影像重读帛画改绘痕迹，汉代宇宙观再被看见。"]]}
+};
+function goStation(id){
+  if(id==="map"){if(window.exitToMap)exitToMap();return;}
+  if(window.enterStation)enterStation(id);
+}
+function chartDetail(title,desc,go,goLabel){
+  var box=$("chartDetail");
+  box.innerHTML="<b>"+title+"</b> · "+desc;
+  if(go){
+    var btn=document.createElement("button");btn.className="btn gold";
+    btn.textContent=goLabel||"去对应的游艺看看 →";
+    btn.addEventListener("click",function(){goStation(go);});
+    box.appendChild(document.createElement("br"));box.appendChild(btn);
+  }
+}
+function drawChart(key){
+  currentChart=key;
+  var box=$("chartBox"),c=CHARTS[key];
+  $("chartNote").textContent=c.note;
+  if(c.bars){
+    var max=Math.max.apply(null,c.bars.map(function(b){return b.val;}));
+    box.innerHTML="";
+    c.bars.forEach(function(b){
+      var row=document.createElement("button");row.className="barrow";
+      row.setAttribute("aria-label",b.label+" "+b.unit+"，点看故事");
+      row.innerHTML='<span class="blabel">'+b.label+'</span>'+
+        '<span class="btrack"><span class="bfill" data-w="'+(b.val/max*100)+'" style="background:'+b.color+'"></span></span>'+
+        '<span class="bval">'+b.unit+'</span>';
+      row.addEventListener("click",function(){
+        box.querySelectorAll(".barrow").forEach(function(x){x.classList.remove("sel");});
+        row.classList.add("sel");
+        chartDetail(b.label+" · "+b.unit,b.desc||c.note,b.go,b.goLabel);
+      });
+      box.appendChild(row);
+    });
+    requestAnimationFrame(function(){
+      box.querySelectorAll(".bfill").forEach(function(f){f.style.width=f.dataset.w+"%";});
+    });
+  }else if(c.tiles){
+    box.innerHTML='<div class="fabgrid"></div>';
+    var grid=box.querySelector(".fabgrid");
+    c.tiles.forEach(function(t){
+      var tile=document.createElement("button");tile.className="fab";
+      tile.style.background="linear-gradient(160deg,"+t[2]+",#241610)";
+      tile.innerHTML="<b>"+t[0]+"</b><span>"+t[1]+"</span>";
+      tile.addEventListener("click",function(){
+        grid.querySelectorAll(".fab").forEach(function(x){x.classList.remove("sel");});
+        tile.classList.add("sel");
+        var go=t[0]==="绣"?"cards":(t[0]==="纱"?"tryon":"paint");
+        var goLabel=t[0]==="绣"?"去纹样翻卡亭看三大刺绣 →":(t[0]==="纱"?"去试穿坊穿素纱 →":"去描红坊画这种面料的纹样 →");
+        chartDetail(t[0]+" · "+t[1],"八大类面料各有织法：纱最轻、锦最华、绣最工。200 余种纺织服饰，就是这八种手艺的排列组合。",go,goLabel);
+      });
+      grid.appendChild(tile);
+    });
+  }else{
+    box.innerHTML='<div class="timeline"></div>';
+    var tl=box.querySelector(".timeline");
+    c.events.forEach(function(e){
+      var ev=document.createElement("button");ev.className="tev";
+      ev.innerHTML='<span class="tyear">'+e[0]+'</span><p>'+e[1]+'</p>';
+      ev.addEventListener("click",function(){
+        tl.querySelectorAll(".tev").forEach(function(x){x.classList.remove("sel");});
+        ev.classList.add("sel");
+        chartDetail(e[0],e[1]+" 回到小地图，影壁上有对应的官方宣传片。","map","回小地图看影壁放映 →");
+      });
+      tl.appendChild(ev);
+    });
+  }
+}
+document.querySelectorAll("#chartPick .chip").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll("#chartPick .chip").forEach(function(x){x.setAttribute("aria-pressed","false");});
+    b.setAttribute("aria-pressed","true");drawChart(b.dataset.chart);
+  });
+});
+drawChart("layers");
+/* 数据馆 × 六印进度联动：点印章字进游艺，盖印后这里同步点亮 */
+(function buildDgProgress(){
+  var dots=$("dgDots");if(!dots||typeof STATIONS==="undefined")return;
+  STATIONS.forEach(function(st){
+    var b=document.createElement("button");b.className="dgdot";b.id="dgdot-"+st.id;
+    b.textContent=st.glyph;b.title=st.name;
+    b.setAttribute("aria-label","去"+st.name);
+    b.addEventListener("click",function(){goStation(st.id);});
+    dots.appendChild(b);
+  });
+  window.__dgRefresh=function(){
+    var n=0;
+    STATIONS.forEach(function(st){
+      var done=typeof stamps!=="undefined"&&stamps[st.id];
+      if(done)n++;
+      var d=$("dgdot-"+st.id);if(d)d.classList.toggle("done",!!done);
+    });
+    var next=STATIONS.filter(function(st){return !(typeof stamps!=="undefined"&&stamps[st.id]);})[0];
+    $("dgProgressText").innerHTML=n>=6
+      ?"<b>六印集齐 ✦</b> 数据馆与游艺全线贯通——轻的是纱，厚的是礼。点任意印章字可重逛。"
+      :"已集 <b>"+n+" / 6</b> 枚印 · 下一站建议 <b>"+(next?next.name:"")+"</b>。逛一处、盖一印，数据就多懂一层；点印章字直接进对应游艺。";
+  };
+  window.__dgRefresh();
+})();
+document.querySelectorAll(".banquetgrid article[data-go]").forEach(function(card){
+  function go(){goStation(card.dataset.go);}
+  card.addEventListener("click",go);
+  card.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});
+});
+/* ---- 湖南文旅示意地图 ---- */
+var PLACES=[
+ {id:"museum",name:"湖南博物院",tag:"核心展馆",x:430,y:150,c:"#c73e2c",
+  desc:"长沙马王堆汉墓陈列所在地：辛追夫人、素纱襌衣、T 形帛画三大镇馆之宝同馆展出，是这席家宴的「原址」。西望橘子洲约三公里。"},
+ {id:"mawangdui",name:"马王堆汉墓遗址",tag:"考古遗址",x:520,y:215,c:"#c9a45c",
+  desc:"1972—1974 年发掘的西汉长沙国丞相利苍家族墓葬，轪侯府故事的真实出处。墓坑与出土文物互为注脚。"},
+ {id:"juzizhou",name:"橘子洲",tag:"湘江地标",x:295,y:205,c:"#6f8f5a",
+  desc:"湘江江心洲，长沙城市名片。从博物院向西望去，与马王堆的汉代世界隔江相望，一古一今。"},
+ {id:"yuelu",name:"岳麓山",tag:"湖湘文脉",x:150,y:270,c:"#2e4a3a",
+  desc:"湘江西岸的文化名山，岳麓书院在此。汉代轪侯府的礼制，与后世湖湘的读书传统，在同一条江两岸对话。"},
+ {id:"xiangjiang",name:"湘江",tag:"文旅轴线",x:300,y:345,c:"#33526b",
+  desc:"串联岳麓山、橘子洲与河东老城的水轴。民俗文旅路线沿江展开：白天看展，傍晚江边看长沙夜色。"},
+ {id:"tongguan",name:"铜官窑",tag:"非遗窑火",x:470,y:70,c:"#b06a35",
+  desc:"长沙窑故地，唐代釉下彩的源头之一。与马王堆漆器、丝织并置，看湖湘手工艺的千年长卷。"}
+];
+(function buildTour(){
+  var svg=$("tourSvg");
+  function show(p){
+    $("tourCard").innerHTML='<span class="tag">'+p.tag+'</span><h3>'+p.name+'</h3><p>'+p.desc+'</p>';
+    if(p.id==="museum"||p.id==="mawangdui"){
+      var btn=document.createElement("button");btn.className="btn gold";btn.style.marginTop="11px";
+      btn.textContent=p.id==="museum"?"进试穿坊 · 二维穿上身 →":"去纹样翻卡亭看墓中纹样 →";
+      btn.addEventListener("click",function(){goStation(p.id==="museum"?"tryon":"cards");});
+      $("tourCard").appendChild(btn);
+    }
+    document.querySelectorAll("#tourBtns button").forEach(function(b){
+      b.setAttribute("aria-pressed",b.dataset.id===p.id?"true":"false");
+    });
+  }
+  PLACES.forEach(function(p){
+    var b=document.createElement("button");b.textContent=p.name;b.dataset.id=p.id;
+    b.setAttribute("aria-pressed",p.id==="museum"?"true":"false");
+    b.addEventListener("click",function(){show(p);});
+    $("tourBtns").appendChild(b);
+  });
+  svg.querySelectorAll(".tournode").forEach(function(n){
+    var p=PLACES.filter(function(x){return x.id===n.dataset.id;})[0];
+    if(!p)return;
+    n.addEventListener("click",function(){show(p);});
+    n.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(p);}});
+  });
+  show(PLACES[0]);
+})();
+/* ---- 四季衣历 ---- */
+var MONTHS=[
+ ["一月","冬","长寿绣丝绵袍","围炉守岁 · 长寿绣护体","#2e4f47"],["二月","冬春之交","曲裾素纱襌衣","立春迎新 · 交领束带","#3a5f52"],
+ ["三月","春","朱红菱纹罗袍","上巳踏青 · 朱红菱纹","#6f8f5a"],["四月","春","曲裾素纱襌衣","清明祭扫 · 素雅合礼","#7d9b5e"],
+ ["五月","春夏之交","印花敷彩黄纱袍","端午佩香 · 纹样新生","#a87b2f"],["六月","夏","素纱襌衣","夏至纳凉 · 薄如蝉翼","#c19a4b"],
+ ["七月","夏","直裾素纱","七夕乞巧 · 49 克传奇","#b06a35"],["八月","夏秋之交","印花敷彩黄纱袍","候鸟南归 · 藤蔓纹样","#a85a35"],
+ ["九月","秋","长寿绣丝绵袍","重阳登高 · 凤鸟卷草","#b06a35"],["十月","秋","朱红菱纹罗袍","秋收家宴 · 君幸食酒","#8c4a2a"],
+ ["十一月","秋冬之交","叠层衣衾","立冬添衣 · 层层有礼","#5c4a3a"],["十二月","冬","长寿绣丝绵袍","冬至团圆 · 20 层暖意","#24382e"]
+];
+(function buildCal(){
+  var grid=$("calGrid");
+  MONTHS.forEach(function(m,i){
+    var b=document.createElement("button");b.className="calmonth";
+    b.style.background="linear-gradient(160deg,"+m[4]+",#1a110a)";
+    b.setAttribute("aria-pressed",i===new Date().getMonth()?"true":"false");
+    b.innerHTML="<b>"+m[0]+"</b><span>"+m[1]+" · "+m[2]+"</span>";
+    b.addEventListener("click",function(){
+      grid.querySelectorAll(".calmonth").forEach(function(x){x.setAttribute("aria-pressed","false");});
+      b.setAttribute("aria-pressed","true");show(m,i);
+    });
+    grid.appendChild(b);
+  });
+  var MONTH_SEASON=["winter","winter","spring","spring","spring","summer","summer","summer","autumn","autumn","autumn","winter"];
+  function show(m,i){
+    $("calCard").innerHTML='<span class="tag">'+m[1]+'</span><h3>'+m[0]+' · '+m[2]+'</h3><p>'+m[3]+
+      '。衣历把节气、民俗与服饰编码在同一张卡上——去「四季穿搭轩」把这一身搭出来，适宜度 80 分盖印。</p>';
+    var btn=document.createElement("button");btn.className="btn gold";btn.style.marginTop="11px";
+    btn.textContent="去四季穿搭轩 · 搭"+m[0]+"这一身 →";
+    btn.addEventListener("click",function(){
+      goStation("seasons");
+      if(window.setSeason)setSeason(MONTH_SEASON[i==null?new Date().getMonth():i]);
+    });
+    $("calCard").appendChild(btn);
+  }
+  show(MONTHS[new Date().getMonth()],new Date().getMonth());
+})();
+/* ---- 自评 ---- */
+var EVALS=["数据准确","交互叙事","视觉编码","艺术 × 科技"];
+(function buildEval(){
+  var box=$("selfEval"),vals=[80,85,80,90];
+  EVALS.forEach(function(name,i){
+    var row=document.createElement("div");row.className="evalrow";
+    row.innerHTML="<span>"+name+'</span><input type="range" min="0" max="100" value="'+vals[i]+
+      '" aria-label="自评 '+name+'"><output>'+vals[i]+"</output>";
+    var input=row.querySelector("input"),out=row.querySelector("output");
+    input.addEventListener("input",function(){
+      vals[i]=+input.value;out.textContent=input.value;update();
+    });
+    box.appendChild(row);
+  });
+  function update(){
+    var avg=Math.round(vals.reduce(function(a,b){return a+b;},0)/vals.length);
+    $("selfScore").textContent=avg+" 分";
+    $("selfBar").style.width=avg+"%";
+  }
+  update();
+})();
+/* ---- 互评 / 点评（本页即时） ---- */
+var starVal=5;
+(function buildReviews(){
+  var row=$("starRow");
+  for(var i=1;i<=5;i++){
+    (function(n){
+      var b=document.createElement("button");
+      b.textContent="★";b.className=n<=starVal?"on":"";
+      b.setAttribute("aria-label",n+" 星");
+      b.addEventListener("click",function(){
+        starVal=n;
+        row.querySelectorAll("button").forEach(function(x,j){x.classList.toggle("on",j<n);});
+      });
+      row.appendChild(b);
+    })(i);
+  }
+  var list=$("reviewList");
+  function empty(){
+    if(!list.children.length)
+      list.innerHTML='<li class="empty">还没有点评——逛完家宴，写下第一句吧。</li>';
+  }
+  empty();
+  function add(name,text,stars){
+    var e=list.querySelector(".empty");if(e)e.remove();
+    var li=document.createElement("li");
+    var meta=document.createElement("div");meta.className="rmeta";
+    meta.textContent=(name||"匿名观众")+" · "+"★★★★★".slice(0,stars)+"☆☆☆☆☆".slice(0,5-stars);
+    var body=document.createElement("div");body.textContent=text;
+    li.appendChild(meta);li.appendChild(body);
+    list.insertBefore(li,list.firstChild);
+  }
+  $("reviewBtn").addEventListener("click",function(){
+    var text=$("reviewText").value.trim();
+    if(!text){$("reviewText").focus();return;}
+    add($("reviewName").value.trim(),text,starVal);
+    $("reviewText").value="";
+    gameToast("点评已发表 ✦ 谢谢你来赴这席家宴。");
+  });
+  document.querySelectorAll(".quickreview").forEach(function(b){
+    b.addEventListener("click",function(){$("reviewText").value=b.textContent;$("reviewText").focus();});
+  });
+})();
+/* ---- 文创衍生品：明信片生成下载 ---- */
+var postBtn=$("postcardBtn");
+if(postBtn)postBtn.addEventListener("click",function(){
+  var c=document.createElement("canvas");c.width=1000;c.height=640;
+  var ctx=c.getContext("2d");
+  ctx.fillStyle="#f3e7d3";ctx.fillRect(0,0,1000,640);
+  ctx.strokeStyle="#c73e2c";ctx.lineWidth=10;ctx.strokeRect(24,24,952,592);
+  ctx.strokeStyle="#c9a45c";ctx.lineWidth=3;ctx.strokeRect(44,44,912,552);
+  var img=new Image();
+  img.onload=function(){
+    ctx.drawImage(img,70,70,430,500);
+    ctx.fillStyle="#241610";ctx.textAlign="left";
+    ctx.font="900 64px 'Noto Serif SC',serif";
+    ctx.fillText("辛追夫人的家宴",545,190);
+    ctx.font="500 30px 'Noto Sans SC',sans-serif";ctx.fillStyle="#5a4630";
+    ctx.fillText("轻的是纱 · 厚的是礼",548,252);
+    ctx.font="400 26px 'Noto Sans SC',sans-serif";
+    ctx.fillText("素纱襌衣 49 克 · 衣衾 20 层",548,322);
+    ctx.fillText("湖南博物院 · 马王堆汉墓",548,368);
+    ctx.fillStyle="#c73e2c";ctx.fillRect(830,470,92,92);
+    ctx.fillStyle="#fff2e6";ctx.font="900 52px 'Noto Serif SC',serif";
+    ctx.textAlign="center";ctx.fillText("宴",876,535);
+    var a=document.createElement("a");
+    a.download="辛追夫人的家宴-明信片.png";
+    a.href=c.toDataURL("image/png");a.click();
+    gameToast("明信片已生成 ✦ 保存下来，寄给想一起逛博物院的人。");
+  };
+  img.src="assets/7ab33e935506.jpg";
+});
+})();
+</script>
+<script>
+"use strict";
+/* ================= 二维试穿看法：人物试穿 / 原衣平铺 ================= */
+function setTryView(flat){
+  $("lady2d").style.display=flat?"none":"";
+  $("viewFigure").setAttribute("aria-pressed",flat?"false":"true");
+  $("viewFlat").setAttribute("aria-pressed",flat?"true":"false");
+  $("tryModeBadge").textContent=flat?"馆藏原衣 · 平铺细看":"二维人物 · 馆藏原衣叠加";
+  $("tryHint").textContent=flat
+    ?"平铺细看：拖动衣物，双指缩放看纹样与形制"
+    :"选一件馆藏原衣，拖到二维人物身上对齐肩线";
+}
+$("viewFigure").addEventListener("click",function(){setTryView(false);});
+$("viewFlat").addEventListener("click",function(){setTryView(true);});
+
+/* 小游戏：对齐挑战 —— 把衣物图拖进随机虚线衣影 */
+var alignGame={on:false,tx:0,ty:0,ts:1,tries:0,best:0};
+function alignResetGarment(){
+  gState.x=0;gState.y=0;gState.scale=1;gState.rot=0;
+  garmentEl.style.top="47%";$("yRange").value=47;applyGarment();
+}
+function alignStart(){
+  alignGame.on=true;alignGame.tries++;
+  alignGame.tx=Math.round((Math.random()*2-1)*72);
+  alignGame.ty=Math.round((Math.random()*2-1)*58);
+  alignGame.ts=Math.round((0.82+Math.random()*0.42)*100)/100;
+  alignResetGarment();
+  var t=$("alignTarget");
+  t.style.transform="translate(calc(-50% + "+alignGame.tx+"px),calc(-50% + "+alignGame.ty+"px)) scale("+alignGame.ts+")";
+  t.classList.add("show");
+  $("alignGameBtn").textContent="就这里 · 评分";
+  $("alignGameBtn").setAttribute("aria-pressed","true");
+  $("alignNote").innerHTML="<b>对齐挑战第 "+alignGame.tries+" 次</b>：把衣物拖进金色虚线衣影里，大小也用双指/滑杆对上，再点「就这里 · 评分」。";
+  $("tryHint").textContent="对齐挑战：衣影就是目标位置，拖动衣物对上去";
+}
+function alignScore(){
+  var dist=Math.hypot(gState.x-alignGame.tx,gState.y-alignGame.ty);
+  var score=Math.max(0,Math.round(100-dist*0.55-Math.abs(gState.scale-alignGame.ts)*95-Math.abs(gState.rot)*0.6));
+  alignGame.best=Math.max(alignGame.best,score);
+  alignGame.on=false;
+  $("alignTarget").classList.remove("show");
+  $("alignGameBtn").textContent="再玩一次对齐挑战";
+  $("alignGameBtn").setAttribute("aria-pressed","false");
+  var verdict=score>=92?"严丝合缝，像量身定做 ✦":score>=85?"过关！肩线袖口都对上了":score>=65?"接近了，再挪一挪、调调大小":"衣影跑偏了，再试一次";
+  $("alignNote").innerHTML="<b>对齐挑战 "+score+" 分</b> · "+verdict+"（历史最佳 "+alignGame.best+" 分）。"+
+    (score>=85?"点「生成二维试穿图保存」留念。":"");
+  if(score>=85){
+    if(window.markDone)markDone("tryon");
+    var stage=$("tryStage");
+    for(var i=0;i<16;i++){
+      var sp=document.createElement("span");sp.className="spark";
+      sp.style.left=(38+Math.random()*24)+"%";sp.style.top=(30+Math.random()*30)+"%";
+      stage.appendChild(sp);
+      (function(el){el.animate([
+        {transform:"translate(0,0) scale(1)",opacity:1},
+        {transform:"translate("+((Math.random()*2-1)*130)+"px,"+((Math.random()*2-1)*130-40)+"px) scale(.2)",opacity:0}
+      ],{duration:850+Math.random()*450,easing:"cubic-bezier(.2,.7,.3,1)"}).onfinish=function(){el.remove();};})(sp);
+    }
+    if(window.gameToast)gameToast("<b>对齐挑战 "+score+" 分</b> ✦ 这件衣服穿对了");
+  }
+}
+$("alignGameBtn").addEventListener("click",function(){
+  if(alignGame.on)alignScore();else alignStart();
+});
+/* 小细节：双击复位 / 方向键微调 / 生成闪光 */
+garmentEl.addEventListener("dblclick",function(){
+  alignResetGarment();
+  $("tryHint").textContent="衣物已复位到中央";
+});
+document.addEventListener("keydown",function(e){
+  if(mode!=="tryon")return;
+  var tag=(e.target&&e.target.tagName)||"";
+  if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT")return;
+  var step=e.shiftKey?14:5,used=true;
+  if(e.key==="ArrowLeft")gState.x-=step;
+  else if(e.key==="ArrowRight")gState.x+=step;
+  else if(e.key==="ArrowUp")gState.y-=step;
+  else if(e.key==="ArrowDown")gState.y+=step;
+  else used=false;
+  if(used){e.preventDefault();applyGarment();}
+});
+$("shotBtn").addEventListener("click",function(){
+  var f=$("flash");f.classList.remove("go");void f.offsetWidth;f.classList.add("go");
+});
+/* ================= 剧情层：开场对白字幕 + 任务指引 ================= */
+(function(){
+  var stage=$("mapStage"),dlg=$("dialogue"),who=$("dlgWho"),txt=$("dlgText"),
+      title=$("titleCard");
+  var reduced=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var INTRO=[
+    {who:"旁白",narr:true,text:"西汉初期，长沙国。轪侯府今夜设家宴，衣橱里两百多件纺织服饰，件件都是礼制。"},
+    {who:"辛追夫人",text:"客人到了。衣橱里那件素纱襌衣只有四十九克，轻得能装进火柴盒。"},
+    {who:"旁白",narr:true,text:"试穿坊、描红坊、翻卡亭……六处游艺环绕庭院，点一座建筑便可进去逛。"},
+    {who:"辛追夫人",text:"去吧。逛遍庭院，集齐六枚印章，再回来与我入席。"}
+  ];
+  var lineIdx=-1,introOn=false,typeTimer=null,autoTimer=null,ambientTimer=null;
+  function typeLine(line){
+    who.textContent=line.who;
+    who.className="who"+(line.narr?" narr":"");
+    dlg.classList.remove("ambient");
+    dlg.querySelector(".drow").style.display="";
+    dlg.classList.add("show");
+    clearInterval(typeTimer);
+    if(reduced){txt.textContent=line.text;return;}
+    var i=0;txt.textContent="";
+    typeTimer=setInterval(function(){
+      i++;txt.textContent=line.text.slice(0,i);
+      if(i>=line.text.length)clearInterval(typeTimer);
+    },34);
+  }
+  function showAmbient(whoName,text,ms){
+    if(introOn)return;
+    who.textContent=whoName;who.className="who";
+    txt.textContent=text;
+    dlg.querySelector(".drow").style.display="none";
+    dlg.classList.add("show","ambient");
+    clearTimeout(ambientTimer);
+    ambientTimer=setTimeout(function(){dlg.classList.remove("show","ambient");},ms||4600);
+  }
+  function endIntro(){
+    introOn=false;lineIdx=-1;
+    clearTimeout(autoTimer);clearInterval(typeTimer);
+    stage.classList.remove("cine");
+    title.classList.remove("show");
+    dlg.classList.remove("show");
+  }
+  window.__skipStory=function(){if(introOn)endIntro();};
+  function nextLine(){
+    lineIdx++;
+    if(lineIdx>=INTRO.length){endIntro();return;}
+    typeLine(INTRO[lineIdx]);
+    if(lineIdx===0&&!reduced){
+      title.classList.add("show");
+      setTimeout(function(){title.classList.remove("show");},2600);
+    }
+    clearTimeout(autoTimer);
+    autoTimer=setTimeout(nextLine,reduced?3400:2300);
+  }
+  function playIntro(){
+    if($("mapView").style.display==="none")return;
+    endIntro();
+    introOn=true;lineIdx=-1;
+    stage.classList.add("cine");
+    nextLine();
+  }
+  $("dlgNext").addEventListener("click",function(e){e.stopPropagation();nextLine();});
+  $("dlgSkip").addEventListener("click",function(e){e.stopPropagation();endIntro();});
+  $("cineReplay").addEventListener("click",playIntro);
+  setTimeout(playIntro,650);
+
+  /* 环境对白：走近建筑 / 夫人 / 盖印时触发，不打断操作 */
+  var lastNear=null,lastNPC=false,lastStamps=0,npcLines=[
+    "衣纹里有云气，有凤鸟——汉代人把整个宇宙，都绣在了身上。",
+    "二十层衣衾，四季穿盖。贴身两件，包裹十八层，九道组带捆扎。",
+    "素纱透光约七成半。罩在华服之外，纹饰若隐若现，那是朦胧之美。"
+  ],npcIdx=0;
+  setInterval(function(){
+    if(introOn||$("mapView").style.display==="none")return;
+    var n=Object.keys(stamps).length;
+    if(n>lastStamps){
+      lastStamps=n;
+      showAmbient("旁白",n>=6?"六印集齐！夫人，客人把衣橱逛遍了——轻的是纱，厚的是礼。":
+        "盖上一枚印啦，已经 "+n+" / 6。夫人说，逛完回来入席。");
+      return;
+    }
+    if(nearStation&&nearStation!==lastNear){
+      lastNear=nearStation;
+      showAmbient("旁白",nearStation.arrive);
+    }else if(!nearStation)lastNear=null;
+    if(nearNPC&&!lastNPC){
+      showAmbient("辛追夫人",npcLines[npcIdx++%npcLines.length],5600);
+    }
+    lastNPC=!!nearNPC;
+  },500);
+
+  /* 任务指引（桌面右上；手机看左上目标条） */
+  setInterval(function(){
+    var el=$("questText");if(!el)return;
+    var left=STATIONS.filter(function(s){return !stamps[s.id];});
+    var n=Object.keys(stamps).length;
+    if(!left.length){
+      el.innerHTML="六印集齐 ✦ 回帛画亭与夫人道别";
+      return;
+    }
+    if(nearStation){
+      el.innerHTML="<span class='qarrow'>▸</span>按 <b>E</b> 进入「"+nearStation.name+"」· 印章 "+n+"/6";
+      return;
+    }
+    left.sort(function(a,b){
+      return Math.hypot(a.x-player.x,a.y-player.y)-Math.hypot(b.x-player.x,b.y-player.y);
+    });
+    var s=left[0],d=Math.round(Math.hypot(s.x-player.x,s.y-player.y)/10);
+    el.innerHTML="<span class='qarrow'>▸</span>前往「"+s.name+"」· "+
+      dirName(s.x-player.x,s.y-player.y)+"边约 "+d+" 步 · 印章 "+n+"/6";
+  },600);
+})();
+</script>
+<script>
+"use strict";
+/* ================= 古风背景音乐（网上现成录音，不自己生成） =================
+   古琴《流水》（天闻阁琴谱本，川派）· Charlie Huang 演奏
+   来源：Wikimedia Commons File:Liu_Shui.ogg，CC BY-SA 3.0
+   https://commons.wikimedia.org/wiki/File:Liu_Shui.ogg
+   原录音 8 分钟 7.6MB 且音量偏小，手机上点开要等很久还几乎听不见；
+   现截取 2 分钟、响度标准化后循环播放（assets/guqin-liushui-loop.mp3，1.4MB），
+   页面打开就预加载，点按钮立刻出声。 */
+(function(){
+  var btn=$("musicBtn"),audio=$("bgm");if(!btn||!audio)return;
+  var want=false,fadeTimer=null,vol=0,TARGET=0.85;
+  function label(t,pressed){btn.textContent=t;btn.setAttribute("aria-pressed",pressed?"true":"false");}
+  /* 用自己的变量记音量：iPhone 上 audio.volume 只读，
+     旧写法读它算淡入淡出会永远算不完，导致关不掉。 */
+  function fadeTo(target,done){
+    clearInterval(fadeTimer);
+    fadeTimer=setInterval(function(){
+      vol+=target>vol?0.09:-0.12;
+      if((target>=vol&&vol>=target-0.001)||(target<vol&&vol<=target+0.001)||
+         (target>0&&vol>=target)||(target===0&&vol<=0)){
+        vol=target;try{audio.volume=vol;}catch(e){}
+        clearInterval(fadeTimer);if(done)done();
+      }else{
+        vol=Math.max(0,Math.min(1,vol));
+        try{audio.volume=vol;}catch(e){}
+      }
+    },60);
+  }
+  audio.addEventListener("playing",function(){
+    if(want)label("🎵 古风音乐播放中 · 点我暂停",true);
+  });
+  audio.addEventListener("waiting",function(){
+    if(want)label("🎵 古风音乐加载中…",true);
+  });
+  audio.addEventListener("error",function(){
+    want=false;label("🎵 古风音乐没加载上 · 点我重试",false);
+  });
+  btn.addEventListener("click",function(){
+    if(!want){
+      want=true;
+      label("🎵 古风音乐加载中…",true);
+      vol=0;try{audio.volume=0;}catch(e){}
+      var pr=audio.play();
+      if(pr&&pr.then)pr.then(function(){
+        if(want){label("🎵 古风音乐播放中 · 点我暂停",true);fadeTo(TARGET);}
+      }).catch(function(){
+        want=false;audio.load();
+        label("🎵 古风音乐 · 点我播放",false);
+      });
+      else fadeTo(TARGET);
+    }else{
+      want=false;
+      label("🎵 古风音乐 · 点我播放",false);
+      fadeTo(0,function(){audio.pause();});
+      /* 兜底：淡出没走完也必须停 */
+      setTimeout(function(){if(!want)audio.pause();},700);
+    }
+  });
+})();
+</script>
+<script>
+"use strict";
+/* ================= 引导式纹样描红：选模板 -> 描线 -> 填色 -> 点缀 -> 盖印 ================= */
+(function(){
+var TEMPLATES=[
+ {id:"cloud",name:"云纹",meaning:"云气缭绕 · 吉祥升腾",color:"#a52a1c",fill:"#c9a45c",stamp:"cloud",detail:"<b>云气纹细节</b>：①先描上层云头——云头要卷成小螺旋，尾巴向右拖长；②再描下层云头和点缀圆点；③最后描底部山峰与水波纹。",
+  guide:'<g fill="none" stroke="#8c2b1d" stroke-width="4.5" stroke-dasharray="11 7" stroke-linecap="round"><path d="M52 128 C60 84 116 62 152 88 C186 64 238 78 248 112 C276 104 304 126 298 152 C292 178 258 186 240 168 C226 154 236 132 254 134 C268 136 270 152 258 158"/><path d="M248 168 C300 190 348 178 366 140 C352 196 300 222 244 206"/><path d="M66 150 C44 196 58 232 96 244 C70 252 44 236 40 208"/><path d="M96 300 C104 262 152 244 184 266 C214 246 260 258 268 288 C292 282 316 300 310 322 C304 344 276 350 260 336 C248 324 256 306 272 308 C284 310 286 324 276 329"/><path d="M268 336 C314 354 352 344 368 314 C356 362 312 384 262 370"/><path d="M36 452 L96 392 L138 430 L196 376 L252 428 L300 392 L364 452"/><path d="M36 472 q22-18 44 0 q22 18 44 0 q22-18 44 0 q22 18 44 0 q22-18 44 0 q22 18 44 0 q22-18 44 0"/></g><g fill="none" stroke="#a52a1c" stroke-width="2.2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".75"><path d="M84 118 C104 94 140 90 158 108"/><path d="M126 288 C144 268 176 266 192 282"/><circle cx="330" cy="96" r="7"/><circle cx="356" cy="128" r="5"/><circle cx="70" cy="330" r="6"/><circle cx="336" cy="250" r="6"/></g><circle cx="52" cy="128" r="13" fill="#8c2b1d" stroke="none"/><text x="52" y="133" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">1</text><circle cx="96" cy="300" r="13" fill="#8c2b1d" stroke="none"/><text x="96" y="305" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">2</text><circle cx="196" cy="376" r="13" fill="#8c2b1d" stroke="none"/><text x="196" y="381" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">3</text>'},
+ {id:"bird",name:"凤鸟纹",meaning:"凤鸟乘云 · 升仙之愿",color:"#7a3b1e",fill:"#c73e2c",stamp:"bird",detail:"<b>凤鸟纹细节</b>：①从头顶三根冠羽和尖喙开始，眼睛留一个小圆；②翅膀分三层羽毛，一层压一层；③尾羽拖两条长带，带上各留一个眼斑圆，最后补细腿和爪。",
+  guide:'<g fill="none" stroke="#8c2b1d" stroke-width="4.5" stroke-dasharray="11 7" stroke-linecap="round"><path d="M286 96 C272 66 246 48 218 50 M296 104 C290 72 270 50 244 42 M306 116 C308 86 296 60 274 44"/><circle cx="300" cy="128" r="26"/><path d="M322 118 L362 106 L330 136"/><path d="M282 148 C246 176 224 214 226 254 C228 300 258 332 300 338"/><path d="M318 150 C300 196 302 244 326 282"/><path d="M238 216 C196 176 140 162 92 182 C132 196 150 216 152 240 C118 232 88 242 66 266 C116 272 150 292 168 322 C196 286 224 252 238 216 Z"/><path d="M222 228 C188 204 148 196 116 206 M208 258 C176 240 140 238 112 250 M196 288 C170 274 142 274 122 284"/><path d="M252 330 C214 378 160 404 96 404 C150 430 222 424 268 384"/><path d="M276 342 C252 396 206 432 146 440 C202 458 266 438 300 390"/><circle cx="128" cy="406" r="13"/><circle cx="180" cy="438" r="11"/><path d="M286 338 L282 388 M282 388 l-16 14 M282 388 l2 18 M282 388 l18 12"/><path d="M312 332 L318 380 M318 380 l-14 14 M318 380 l4 17 M318 380 l18 10"/><path d="M44 472 q34-34 74-14 q34-26 68 0 q34 6 24 32 M232 472 q30-30 66-12 q30-22 60 0"/></g><g fill="none" stroke="#a52a1c" stroke-width="2.2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".75"><circle cx="306" cy="122" r="6"/><path d="M258 196 C244 230 246 268 264 298"/><circle cx="128" cy="406" r="5"/><circle cx="180" cy="438" r="4"/></g><circle cx="300" cy="128" r="13" fill="#8c2b1d" stroke="none"/><text x="300" y="133" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">1</text><circle cx="92" cy="182" r="13" fill="#8c2b1d" stroke="none"/><text x="92" y="187" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">2</text><circle cx="96" cy="404" r="13" fill="#8c2b1d" stroke="none"/><text x="96" y="409" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">3</text>'},
+ {id:"diamond",name:"菱纹",meaning:"菱格交织 · 秩序之美",color:"#2e4a3a",fill:"#c19a4b",stamp:"diamond",detail:"<b>菱纹细节</b>：先描双线外框，再一排排描大菱形、套小菱形，中心留圆点；横线把三排菱形串起来，就是汉锦的秩序感。",
+  guide:'<g fill="none" stroke="#2e4a3a" stroke-width="4.5" stroke-dasharray="11 7" stroke-linecap="round"><rect x="26" y="26" width="348" height="448" rx="10"/><rect x="42" y="42" width="316" height="416" rx="6"/><path d="M88 46 L140 110 L88 174 L36 110 Z"/><path d="M88 76 L116 110 L88 144 L60 110 Z"/><path d="M200 46 L252 110 L200 174 L148 110 Z"/><path d="M200 76 L228 110 L200 144 L172 110 Z"/><path d="M312 46 L364 110 L312 174 L260 110 Z"/><path d="M312 76 L340 110 L312 144 L284 110 Z"/><path d="M88 174 L140 238 L88 302 L36 238 Z"/><path d="M88 204 L116 238 L88 272 L60 238 Z"/><path d="M200 174 L252 238 L200 302 L148 238 Z"/><path d="M200 204 L228 238 L200 272 L172 238 Z"/><path d="M312 174 L364 238 L312 302 L260 238 Z"/><path d="M312 204 L340 238 L312 272 L284 238 Z"/><path d="M88 302 L140 366 L88 430 L36 366 Z"/><path d="M88 332 L116 366 L88 400 L60 366 Z"/><path d="M200 302 L252 366 L200 430 L148 366 Z"/><path d="M200 332 L228 366 L200 400 L172 366 Z"/><path d="M312 302 L364 366 L312 430 L260 366 Z"/><path d="M312 332 L340 366 L312 400 L284 366 Z"/><path d="M36 174 L364 174 M36 302 L364 302 M36 430 L364 430" stroke-width="2.6"/></g><g fill="none" stroke="#2e4a3a" stroke-width="2.2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".75"><circle cx="88" cy="110" r="8"/><circle cx="200" cy="110" r="8"/><circle cx="312" cy="110" r="8"/><circle cx="88" cy="238" r="8"/><circle cx="200" cy="238" r="8"/><circle cx="312" cy="238" r="8"/><circle cx="88" cy="366" r="8"/><circle cx="200" cy="366" r="8"/><circle cx="312" cy="366" r="8"/><circle cx="144" cy="174" r="5"/><circle cx="256" cy="174" r="5"/><circle cx="144" cy="302" r="5"/><circle cx="256" cy="302" r="5"/></g><circle cx="88" cy="110" r="13" fill="#8c2b1d" stroke="none"/><text x="88" y="115" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">1</text><circle cx="200" cy="238" r="13" fill="#8c2b1d" stroke="none"/><text x="200" y="243" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">2</text><circle cx="312" cy="366" r="13" fill="#8c2b1d" stroke="none"/><text x="312" y="371" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">3</text>'},
+ {id:"sun",name:"帛画日月",meaning:"日中有乌 · 月中有蟾",color:"#a52a1c",fill:"#e0a83c",stamp:"cloud",detail:"<b>帛画日月细节</b>：①太阳双圈加三角光芒，圈里是三足乌（尖喙、翅膀、尾羽）；②月亮是弯月，里面蹲着蟾蜍（两只凸眼睛、四条腿）；③最后补星星和云气。",
+  guide:'<g fill="none" stroke="#8c2b1d" stroke-width="4.5" stroke-dasharray="11 7" stroke-linecap="round"><circle cx="128" cy="150" r="66"/><circle cx="128" cy="150" r="52"/><path d="M128 52 l12 24 l-24 0 Z M52 84 l24 8 l-16 18 Z M204 84 l-24 8 l16 18 Z M44 160 l26-4 l-8 22 Z M212 160 l-26-4 l8 22 Z M70 226 l18-16 l8 22 Z M186 226 l-18-16 l-8 22 Z"/><path d="M92 176 C96 140 126 118 156 128 C142 146 140 164 148 182 C128 196 104 194 92 176 Z"/><circle cx="158" cy="124" r="13"/><path d="M169 118 L192 112 L172 130"/><path d="M104 168 C118 146 140 138 154 146 C140 162 120 172 104 168 Z"/><path d="M94 182 L66 206 M102 190 L80 218"/><path d="M122 194 l-4 16 M140 192 l2 16"/><path d="M322 78 C272 112 262 196 306 244 C262 238 228 196 228 150 C228 104 268 72 322 78 Z"/><path d="M306 104 C274 130 268 182 292 216"/><ellipse cx="282" cy="168" rx="26" ry="32"/><circle cx="268" cy="140" r="9"/><circle cx="296" cy="140" r="9"/><path d="M258 192 C240 200 232 216 236 230 M306 192 C322 202 328 216 324 230"/><path d="M264 214 l-10 20 M300 214 l10 20"/><path d="M70 316 l5 14 l14 5 l-14 5 l-5 14 l-5-14 l-14-5 l14-5 Z M330 316 l5 14 l14 5 l-14 5 l-5 14 l-5-14 l-14-5 l14-5 Z"/><path d="M48 430 q38-40 84-18 q38-30 76 0 q38 8 28 40 M216 448 q34-34 74-14 q34-24 66 0"/></g><g fill="none" stroke="#a52a1c" stroke-width="2.2" stroke-dasharray="3 6" stroke-linecap="round" opacity=".75"><circle cx="162" cy="120" r="4"/><circle cx="268" cy="138" r="3.5"/><circle cx="296" cy="138" r="3.5"/><circle cx="200" cy="300" r="6"/><circle cx="120" cy="372" r="5"/><circle cx="300" cy="386" r="5"/></g><circle cx="128" cy="84" r="13" fill="#8c2b1d" stroke="none"/><text x="128" y="89" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">1</text><circle cx="322" cy="78" r="13" fill="#8c2b1d" stroke="none"/><text x="322" y="83" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">2</text><circle cx="48" cy="430" r="13" fill="#8c2b1d" stroke="none"/><text x="48" y="435" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff2e6" stroke="none">3</text>'},
+ {id:"free",name:"自由创作",meaning:"不描模板，自己发挥",color:"#a52a1c",fill:"#c9a45c",stamp:"cloud",detail:"<b>自由创作</b>：没有模板，可以把云纹、凤鸟、菱纹混着画，或盖印章拼一幅自己的纹样。",guide:""}
+];
+var cur=TEMPLATES[0],step=0,strokes=0,stamps=0,colors={},done=false;
+var STEP_DEFS=[
+ {b:"① 描线",t:"沿虚线描出轮廓（至少落笔 3 次）"},
+ {b:"② 填色",t:"换一种颜色填满里面（再画 5 笔）"},
+ {b:"③ 点缀",t:"盖一个纹样印章点缀"},
+ {b:"④ 完成",t:"点「完成任务 · 盖印」"}
+];
+function hintText(){
+ if(done)return "任务完成，印章已盖下。可以保存作品，或换一个模板再描一幅。";
+ if(cur.id==="free")return "自由创作：随便画，画够 8 笔或盖个印章，就能完成盖印。";
+ if(step===0)return "第 1 步 · 描线：已为你选好朱红画笔，沿着虚线慢慢描，描到哪算哪，落笔 3 次进入下一步。";
+ if(step===1)return "第 2 步 · 填色：换上金色（已帮你选好），把轮廓里面涂满，再画 5 笔。";
+ if(step===2)return "第 3 步 · 点缀：已切换到"+(cur.stamp==="bird"?"凤鸟":cur.stamp==="diamond"?"菱纹":"云纹")+"印章，在空白处点一下盖章。";
+ return "第 4 步 · 完成：画得不错！点「完成任务 · 盖印」，再保存你的纹样。";
+}
+function renderGuide(){
+ document.querySelectorAll("#guideChips .chip").forEach(function(c){
+  c.setAttribute("aria-pressed",c.dataset.id===cur.id?"true":"false");
+ });
+ $("paintGuide").innerHTML=cur.guide
+  ?'<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet"><rect x="8" y="8" width="384" height="484" rx="16" fill="rgba(248,243,230,.62)"/>'+cur.guide+'</svg>' :"";
+ $("guideDetail").innerHTML=cur.detail||"";
+ $("guideSteps").innerHTML=STEP_DEFS.map(function(d,i){
+  var cls=done||i<step?"done":(i===step?"now":"");
+  return '<div class="gstep '+cls+'"><b>'+(done||i<step?"✓ ":"")+d.b+'</b>'+d.t+'</div>';
+ }).join("");
+ $("guideHint").textContent=hintText();
+ $("guideDoneBtn").disabled=!(step>=3&&!done);
+ $("guideDoneBtn").textContent=done?"已盖印 ✓":"完成任务 · 盖印";
+}
+function pickColor(hex){
+ document.querySelectorAll(".swatch").forEach(function(sw){
+  if(sw.getAttribute("aria-label")==="颜色 "+hex)sw.click();
+ });
+}
+function applyStepTool(){
+ if(cur.id==="free")return;
+ if(step===0){setTool("brush");pickColor(cur.color);}
+ else if(step===1){setTool("brush");pickColor(cur.fill);}
+ else if(step===2){setTool(cur.stamp);pickColor(cur.color);}
+}
+function resetTask(t){
+ cur=t;step=0;strokes=0;stamps=0;colors={};done=false;
+ applyStepTool();renderGuide();
+}
+TEMPLATES.forEach(function(t){
+ var b=document.createElement("button");b.className="chip";b.dataset.id=t.id;
+ b.textContent=t.name+" · "+t.meaning.split(" · ")[0];
+ b.setAttribute("aria-pressed",t.id===cur.id?"true":"false");
+ b.addEventListener("click",function(){resetTask(t);});
+ $("guideChips").appendChild(b);
+});
+window.__paintAction=function(tool,color){
+ if(done)return;
+ colors[color]=1;
+ if(tool==="cloud"||tool==="diamond"||tool==="bird")stamps++;else strokes++;
+ var before=step;
+ if(cur.id==="free"){
+  if(strokes>=8||stamps>=1)step=3;
+ }else{
+  if(step===0&&strokes>=3)step=1;
+  else if(step===1&&strokes>=8)step=2;
+  else if(step===2&&stamps>=1)step=3;
+ }
+ if(step!==before)applyStepTool();
+ renderGuide();
+};
+$("guideHintBtn").addEventListener("click",function(){
+ $("guideHint").textContent=hintText();
+ if(window.gameToast)gameToast("<b>"+cur.name+"</b> · "+cur.meaning+"。"+hintText());
+});
+$("guideDoneBtn").addEventListener("click",function(){
+ if(step<3||done)return;
+ done=true;
+ if(window.markDone)markDone("paint");
+ if(window.gameToast)gameToast("<b>描红完成</b> · 「"+cur.name+"」印章盖下啦，点「保存我的纹样」留作纪念。");
+ renderGuide();
+});
+resetTask(TEMPLATES[0]);
+})();
+</script>
+</body>
+</html>
