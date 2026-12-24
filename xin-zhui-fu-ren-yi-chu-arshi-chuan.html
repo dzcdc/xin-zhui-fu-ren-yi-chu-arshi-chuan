@@ -7,8 +7,24 @@
 <link rel="icon" href="data:,">
 <title>辛追夫人的家宴 · 衣橱开席</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preload" as="image" href="assets/img-0edda70017.jpg" fetchpriority="high">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>
+/* 字体不挡首屏：先用系统字体把页面打开，空闲时再换上思源字体。
+   字体站慢或连不上时，页面照样秒开、照样能玩。 */
+(function(){
+  function loadFont(){
+    var l=document.createElement("link");l.rel="stylesheet";
+    l.href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap";
+    document.head.appendChild(l);
+  }
+  function idle(){
+    if(window.requestIdleCallback)requestIdleCallback(loadFont,{timeout:1500});
+    else setTimeout(loadFont,300);
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",idle);
+  else idle();
+})();
+</script>
 <style>
 :root{--bg:#160f0c;--panel:#221611;--panel2:#2c1d15;--line:#4a3222;--ink:#f3e7d3;--dim:#c8ab84;--gold:#c9a45c;--red:#c73e2c;--red2:#e0573f;--radius:16px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -818,6 +834,13 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
 .gchip img{width:100%;height:62px;object-fit:cover;object-position:center 32%;border-radius:9px;background:#f8f3e6;display:block;pointer-events:none}
 .gchip[aria-pressed="true"]{background:linear-gradient(160deg,#dcbc7d,var(--gold));border-color:var(--gold);color:#241505;font-weight:800}
 #garmentImg.loading{opacity:.25}
+/* 懒加载图片：没轮到它之前不下载，到了跟前才加载，加载完淡入 */
+img[data-src]{background:linear-gradient(150deg,#3a281a,#241610)}
+img.lazyimg{opacity:0;transition:opacity .35s ease}
+img.lazyimg.loaded{opacity:1}
+.paintwrap img.base.lazyimg{opacity:.32}
+#garmentImg{min-height:220px}
+@media (prefers-reduced-motion:reduce){img.lazyimg{transition:none}}
 #seasonScene{display:flex;gap:13px;align-items:center;border:1px solid var(--gold);border-radius:16px;padding:12px 14px;margin-bottom:12px;background:linear-gradient(120deg,#3a2415,#241610)}
 #seasonScene .sschar{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-family:"Noto Serif SC",serif;font-size:30px;font-weight:900;color:#fff2e6;border:2px solid rgba(255,242,230,.65)}
 #seasonScene .ssocc{font-size:12.5px;color:var(--gold);font-weight:800;letter-spacing:.06em}
@@ -925,7 +948,7 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
   <div class="topbar">
     <div class="where"><b>湖南博物院</b> · 马王堆一号汉墓 · 西汉初期</div>
     <button class="chip" id="musicBtn" aria-pressed="false" style="margin-left:auto" title="Imperial China Cinematic · Silverman Sound · CC BY 4.0">♪ 点这里放音乐</button>
-    <audio id="bgm" src="assets/imperial-china-cinematic.mp3" loop preload="metadata" playsinline></audio>
+    <audio id="bgm" data-src="assets/imperial-china-cinematic.mp3" loop preload="none" playsinline></audio>
     <div class="collect"><span>入席印章</span><span class="dots" id="collectDots"></span><b id="collectText">0/6</b></div>
   </div>
   <div id="homeView">
@@ -1042,7 +1065,7 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
       <div id="flash" aria-hidden="true"></div>
       <div class="modebadge" id="tryModeBadge">馆藏原衣 · 平铺细看</div>
       <div class="garment" id="garment" aria-label="拖动衣服细看，双指缩放旋转">
-        <img id="garmentImg" src="assets/img-0edda70017.jpg" fetchpriority="high" decoding="async" alt="直裾素纱襌衣馆藏原衣图">
+        <img id="garmentImg" decoding="async" alt="直裾素纱襌衣馆藏原衣图">
         <div class="gtag" id="garmentTag">直裾素纱襌衣 · 49克</div>
       </div>
       <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
@@ -1134,7 +1157,7 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
       <div class="badgerow" id="paintTplBadges"></div>
     </div>
     <div class="paintwrap" id="paintWrap">
-      <img class="base" id="paintBase" loading="lazy" decoding="async" src="assets/img-0edda70017.jpg" alt="直裾素纱襌衣馆藏原衣图">
+      <img class="base" id="paintBase" decoding="async" data-src="assets/img-06818599c7.jpg" alt="直裾素纱襌衣馆藏原衣图">
       <canvas id="paintCanvas"></canvas>
       <div id="paintGuide" aria-hidden="true"></div>
       <div class="plabel" id="paintLabel">底图：直裾素纱襌衣 · 馆藏原衣图</div>
@@ -1190,7 +1213,7 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
       <h3>寓意竞猜 · 这纹样在说什么？</h3>
       <div class="playstats" id="cardQuizStats"></div>
       <div class="quizcard">
-        <img loading="lazy" decoding="async" id="cardQuizImg" src="assets/img-de588fab43.jpg" alt="纹样实物照片">
+        <img decoding="async" id="cardQuizImg" data-src="assets/img-4a8f2e80ba.jpg" alt="纹样实物照片">
         <div>
           <p id="cardQuizQ" style="font-weight:700;color:var(--ink)"></p>
           <div class="optgrid" id="cardQuizOpts" style="grid-template-columns:1fr"></div>
@@ -1215,7 +1238,7 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
     <p class="note" id="huntDiffNote" style="margin:0 2px 10px">悠闲难度：宝物发光、个头大，可以直接点它拾取。</p>
     <div class="questbar" id="huntQuest"><b>夫人委托</b>：点「开始寻宝」后，夫人会点名六件宝物的寻找顺序——按顺序找到有连击加分，限时模式每找到一件 <b>+8 秒</b>。</div>
     <div class="stage" id="huntStage">
-      <div class="pano show" id="huntPano"><img loading="lazy" decoding="async" id="panoImg" src="assets/img-3c69739d8f.jpg" alt=""></div>
+      <div class="pano show" id="huntPano"><img decoding="async" id="panoImg" data-src="assets/img-2104c82a41.jpg" alt=""></div>
       <div class="hud"><span id="huntCount">找到 0 / 6</span><span id="huntTimer">00:00</span></div>
       <div class="crosshair" id="crosshair"><div class="ringc"></div></div>
       <div id="hotspots"></div>
@@ -1384,10 +1407,11 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
       <button class="chip" id="storyVoiceOn" type="button" aria-pressed="false">听语音朗读<small style="display:block;font-weight:400">旁白、夫人、小蚕分角色有情感地读</small></button>
       <button class="chip" id="storyVoiceOff" type="button" aria-pressed="true">不读，只看字<small style="display:block;font-weight:400">安安静静自己看</small></button>
     </div>
-    <audio id="storyAudio" preload="none"></audio>
+    <audio id="storyAudio" preload="none" playsinline></audio>
+    <p class="note" id="storyVoiceStatus" role="status" aria-live="polite" style="margin:0 2px 10px"></p>
     <div class="storyacts" id="storyActs" role="group" aria-label="选择幕次"></div>
     <div class="storystage">
-      <img loading="lazy" decoding="async" id="storyImg" src="assets/img-de588fab43.jpg" alt="辛追夫人故事配图">
+      <img decoding="async" id="storyImg" data-src="assets/img-4a8f2e80ba.jpg" alt="辛追夫人故事配图">
       <div class="sact"><div class="no" id="storyActNo">第一幕</div><h3 id="storyActTitle"></h3></div>
       <div class="storydlg">
         <span class="who" id="storyWho">旁白</span>
@@ -1488,7 +1512,7 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
   <div class="dgpanel" id="dg-merch">
     <div class="merchgrid">
       <article class="merch">
-        <div class="mock mock-postcard"><img loading="lazy" decoding="async" src="assets/img-7ab33e9355.jpg" alt="T形帛画明信片示意"></div>
+        <div class="mock mock-postcard"><img decoding="async" data-src="assets/img-cda7f0cd1c.jpg" alt="T形帛画明信片示意"></div>
         <div class="info"><span class="concept">概念设计 · 可下载</span>
           <h3>《辛追夫人的家宴》明信片</h3>
           <p>T 形帛画为视觉主体，朱红印章收尾——把升仙图寄给朋友。</p>
@@ -1497,20 +1521,20 @@ body{background:radial-gradient(760px 420px at 12% -80px,rgba(199,62,44,.34),tra
       </article>
       <article class="merch">
         <div class="mock mock-stickers">
-          <img loading="lazy" decoding="async" src="assets/img-de588fab43.jpg" alt="信期绣贴纸示意"><img loading="lazy" decoding="async" src="assets/img-fbd4f2086e.jpg" alt="长寿绣贴纸示意"><img loading="lazy" decoding="async" src="assets/img-60d5766043.jpg" alt="乘云绣贴纸示意">
+          <img decoding="async" data-src="assets/img-4a8f2e80ba.jpg" alt="信期绣贴纸示意"><img decoding="async" data-src="assets/img-e43e5a001f.jpg" alt="长寿绣贴纸示意"><img decoding="async" data-src="assets/img-2fad53420b.jpg" alt="乘云绣贴纸示意">
         </div>
         <div class="info"><span class="concept">概念设计</span>
           <h3>三大刺绣贴纸包</h3>
           <p>信期守信、长寿吉祥、乘云升仙——圆形贴纸对应纹样翻卡亭的三张主卡。</p></div>
       </article>
       <article class="merch">
-        <div class="mock mock-tote"><div class="tote"><img src="assets/img-60d5766043.jpg" alt="乘云绣帆布包示意"></div></div>
+        <div class="mock mock-tote"><div class="tote"><img decoding="async" data-src="assets/img-2fad53420b.jpg" alt="乘云绣帆布包示意"></div></div>
         <div class="info"><span class="concept">概念设计</span>
           <h3>乘云绣帆布包</h3>
           <p>凤鸟乘云居中，米白底衬汉纹——把升仙的愿望背在肩上逛博物院。</p></div>
       </article>
       <article class="merch">
-        <div class="mock mock-scarf"><img loading="lazy" decoding="async" src="assets/img-9fcdbe2138.jpg" alt="长寿绣丝巾示意"></div>
+        <div class="mock mock-scarf"><img decoding="async" data-src="assets/img-f24017994e.jpg" alt="长寿绣丝巾示意"></div>
         <div class="info"><span class="concept">概念设计</span>
           <h3>长寿绣丝巾</h3>
           <p>凤鸟卷草满幅延展，朱红底色呼应漆器——素纱的轻，丝巾来续。</p></div>
@@ -1663,21 +1687,21 @@ function robeSVG(c,opts){
  return '<svg viewBox="0 0 400 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+(opts.label||"2D 广袖长裙插画")+'" style="width:100%;height:100%;display:block;opacity:'+(c.opacity==null?1:c.opacity)+'">'+defs(id,c)+hanger+inner+'</svg>';
 }
 var GARMENT2D=[
- {base:"#f3e7cf",base2:"#fff8e8",base3:"#e2d0ab",pattern:"assets/img-bd7d87f0d8.jpg",patOp:.42,trim:"#9c2d1c",sash:"#c9a45c",style:"zhiju"},
- {base:"#e8d8b8",base2:"#f7ecd4",base3:"#cdb287",pattern:"assets/img-57464e4bff.jpg",patOp:.45,trim:"#6d2015",sash:"#c9a45c",style:"quju"},
- {base:"#8c3a26",base2:"#b85a3a",base3:"#5c1f12",pattern:"assets/img-fbd4f2086e.jpg",patOp:.92,trim:"#5c1a10",sash:"#8c2b1d",style:"quju"},
- {base:"#6d2a1c",base2:"#93402a",base3:"#471708",pattern:"assets/img-60d5766043.jpg",patOp:.9,trim:"#c9a45c",sash:"#c9a45c",style:"quju",shawl:true},
- {base:"#a8743f",base2:"#c99a5e",base3:"#6d4520",pattern:"assets/img-9fcdbe2138.jpg",patOp:.72,trim:"#4d150c",sash:"#6d2015",style:"layers"}
+ {base:"#f3e7cf",base2:"#fff8e8",base3:"#e2d0ab",pattern:"assets/img-443b9a4aa9.jpg",patOp:.42,trim:"#9c2d1c",sash:"#c9a45c",style:"zhiju"},
+ {base:"#e8d8b8",base2:"#f7ecd4",base3:"#cdb287",pattern:"assets/img-618fb497d2.jpg",patOp:.45,trim:"#6d2015",sash:"#c9a45c",style:"quju"},
+ {base:"#8c3a26",base2:"#b85a3a",base3:"#5c1f12",pattern:"assets/img-e43e5a001f.jpg",patOp:.92,trim:"#5c1a10",sash:"#8c2b1d",style:"quju"},
+ {base:"#6d2a1c",base2:"#93402a",base3:"#471708",pattern:"assets/img-2fad53420b.jpg",patOp:.9,trim:"#c9a45c",sash:"#c9a45c",style:"quju",shawl:true},
+ {base:"#a8743f",base2:"#c99a5e",base3:"#6d4520",pattern:"assets/img-f24017994e.jpg",patOp:.72,trim:"#4d150c",sash:"#6d2015",style:"layers"}
 ];
 var OUTFIT2D={
  susha:GARMENT2D[0],juan:{base:"#e6d3ac",base2:"#f5e8ca",base3:"#c8ab78",trim:"#8c6a3a",sash:"#a87b2f",style:"zhiju"},
- mian:{base:"#c8a184",base2:"#e2c2a4",base3:"#9a7250",pattern:"assets/img-fbd4f2086e.jpg",patOp:.55,trim:"#6d2015",sash:"#8c2b1d",style:"quju"},
- quju:{base:"#d9b49a",base2:"#efcfb4",base3:"#b08364",pattern:"assets/img-de588fab43.jpg",patOp:.72,trim:"#6d2015",sash:"#c9a45c",style:"quju"},
- yinhua:{base:"#e8dcc2",base2:"#fff4dc",base3:"#c9b184",pattern:"assets/img-3c69739d8f.jpg",patOp:.78,trim:"#8c2b1d",sash:"#c9a45c",style:"quju"},
+ mian:{base:"#c8a184",base2:"#e2c2a4",base3:"#9a7250",pattern:"assets/img-e43e5a001f.jpg",patOp:.55,trim:"#6d2015",sash:"#8c2b1d",style:"quju"},
+ quju:{base:"#d9b49a",base2:"#efcfb4",base3:"#b08364",pattern:"assets/img-4a8f2e80ba.jpg",patOp:.72,trim:"#6d2015",sash:"#c9a45c",style:"quju"},
+ yinhua:{base:"#e8dcc2",base2:"#fff4dc",base3:"#c9b184",pattern:"assets/img-2104c82a41.jpg",patOp:.78,trim:"#8c2b1d",sash:"#c9a45c",style:"quju"},
  changshou:GARMENT2D[2],
- chengyun:{base:"#7a2e1e",base2:"#9c4630",base3:"#521a0e",pattern:"assets/img-60d5766043.jpg",patOp:.95,trim:"#c9a45c",sash:"#c9a45c",shawlOnly:true},
- sushaOuter:{base:"#f3e7cf",base2:"#fff8e8",base3:"#e2d0ab",pattern:"assets/img-bd7d87f0d8.jpg",patOp:.35,trim:"#9c2d1c",sash:"#c9a45c",style:"zhiju",opacity:.55},
- dapao:{base:"#9a7a58",base2:"#bfa07a",base3:"#6d4f30",pattern:"assets/img-9fcdbe2138.jpg",patOp:.7,trim:"#4d150c",sash:"#6d2015",style:"quju"}
+ chengyun:{base:"#7a2e1e",base2:"#9c4630",base3:"#521a0e",pattern:"assets/img-2fad53420b.jpg",patOp:.95,trim:"#c9a45c",sash:"#c9a45c",shawlOnly:true},
+ sushaOuter:{base:"#f3e7cf",base2:"#fff8e8",base3:"#e2d0ab",pattern:"assets/img-443b9a4aa9.jpg",patOp:.35,trim:"#9c2d1c",sash:"#c9a45c",style:"zhiju",opacity:.55},
+ dapao:{base:"#9a7a58",base2:"#bfa07a",base3:"#6d4f30",pattern:"assets/img-f24017994e.jpg",patOp:.7,trim:"#4d150c",sash:"#6d2015",style:"quju"}
 };
 window.Art2D={robeSVG:robeSVG,GARMENT2D:GARMENT2D,OUTFIT2D:OUTFIT2D};
 })();
@@ -1690,29 +1714,29 @@ var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
 
 /* ---------- data (from data.json, 湖南博物院马王堆) ---------- */
 var GARMENTS=[
- {id:"susha-zhi",details:[["领缘与交领","assets/img-94902ad60b.jpg"],["袖口绒圈锦缘","assets/img-66038f3b4a.jpg"],["下摆纱纹","assets/img-8dd98f2902.jpg"]],name:"直裾素纱襌衣",img:"assets/img-0edda70017.jpg",thumb:"assets/img-3f0f9c01ef.jpg",tag:"直裾素纱襌衣 · 49克 · 一级品6277",real:true,cap:"衣长128cm · 通袖190cm · 49克",
+ {id:"susha-zhi",details:[["领缘与交领","assets/img-734ce5b351.jpg"],["袖口绒圈锦缘","assets/img-4896e60f1d.jpg"],["下摆纱纹","assets/img-5dd50061e3.jpg"]],name:"直裾素纱襌衣",img:"assets/img-3f06f3a336.jpg",thumb:"assets/img-06818599c7.jpg",tag:"直裾素纱襌衣 · 49克 · 一级品6277",real:true,cap:"衣长128cm · 通袖190cm · 49克",
   note:"<span class='badge real'>馆藏原衣</span> 湖南博物院藏，文物号一级品6277：重 49 克，衣长 128 厘米、通袖 190 厘米、袖口宽 30 厘米、腰宽 49 厘米、下摆宽 50 厘米、领缘宽 5.5 厘米。图中为馆藏原衣本身，形制照原衣。"},
- {id:"susha-qu",details:[["领口与曲裾斜垂","assets/img-0f32139c48.jpg"],["曲裾绕身处","assets/img-6dea5573f2.jpg"],["下摆纱纹","assets/img-0669aefbe2.jpg"],["下摆特写","assets/img-31d956572d.jpg"]],name:"曲裾素纱襌衣",img:"assets/img-e9f10bf504.jpg",thumb:"assets/img-2ceb8fcaba.jpg",tag:"曲裾素纱襌衣 · 48克 · 一级品6276",real:true,cap:"衣长160cm · 通袖195cm · 48克",
+ {id:"susha-qu",details:[["领口与曲裾斜垂","assets/img-ae29008aef.jpg"],["曲裾绕身处","assets/img-90864a7b9f.jpg"],["下摆纱纹","assets/img-930c00783c.jpg"],["下摆特写","assets/img-b906643a75.jpg"]],name:"曲裾素纱襌衣",img:"assets/img-f7d07f20a8.jpg",thumb:"assets/img-b2e61ff095.jpg",tag:"曲裾素纱襌衣 · 48克 · 一级品6276",real:true,cap:"衣长160cm · 通袖195cm · 48克",
   note:"<span class='badge real'>馆藏原衣</span> 湖南博物院藏，文物号一级品6276：重 48 克，衣长 160 厘米、通袖 195 厘米、袖宽 27 厘米、腰宽 48 厘米、下摆宽 49 厘米、领缘宽 7 厘米。曲裾绕身下摆，斜垂绕身一周。"},
- {id:"zhuhong",details:[["朱红菱纹罗面","assets/img-229db9dc98.jpg"],["曲裾斜绕与素绢缘","assets/img-449071146d.jpg"],["袖端素绢","assets/img-4c9679c853.jpg"]],name:"朱红菱纹罗曲裾式丝绵袍",img:"assets/img-a6fbd32960.jpg",thumb:"assets/img-e0364b9124.jpg",tag:"朱红菱纹罗曲裾式丝绵袍 · 衣长140cm",real:true,cap:"衣长140cm · 通袖245cm",
+ {id:"zhuhong",details:[["朱红菱纹罗面","assets/img-897ed360bb.jpg"],["曲裾斜绕与素绢缘","assets/img-95e501abf0.jpg"],["袖端素绢","assets/img-a28beefbb0.jpg"]],name:"朱红菱纹罗曲裾式丝绵袍",img:"assets/img-cdaf269a91.jpg",thumb:"assets/img-ecb138d212.jpg",tag:"朱红菱纹罗曲裾式丝绵袍 · 衣长140cm",real:true,cap:"衣长140cm · 通袖245cm",
   note:"<span class='badge real'>馆藏原衣</span> 马王堆一号墓出土，现藏湖南博物院：衣长 140 厘米、两袖通长 245 厘米。朱红菱纹罗面、素绢缘边，曲裾斜绕——照馆藏原衣，不改色、不加纹。"},
- {id:"yinhua",details:[["印花敷彩纹样","assets/img-d955bd1a77.jpg"],["藤蔓纹与下摆","assets/img-1e9885c5a8.jpg"],["袖面纹样","assets/img-244be0f58d.jpg"]],name:"印花敷彩黄纱丝绵袍",img:"assets/img-83883a5aa1.jpg",thumb:"assets/img-592ddd69ea.jpg",tag:"印花敷彩黄纱丝绵袍 · 衣长132cm",real:true,cap:"衣长132cm · 通袖228cm · 编号6291",
+ {id:"yinhua",details:[["印花敷彩纹样","assets/img-514a0e1a4b.jpg"],["藤蔓纹与下摆","assets/img-050a411f7f.jpg"],["袖面纹样","assets/img-f585f02d21.jpg"]],name:"印花敷彩黄纱丝绵袍",img:"assets/img-d2288c0e27.jpg",thumb:"assets/img-5b0d6533d6.jpg",tag:"印花敷彩黄纱丝绵袍 · 衣长132cm",real:true,cap:"衣长132cm · 通袖228cm · 编号6291",
   note:"<span class='badge real'>馆藏原衣</span> 马王堆一号墓出土，现藏湖南博物院，文物编号 6291：衣长 132 厘米、两袖通长 228 厘米。直裾、有腰线，印花与彩绘结合的藤蔓纹样照原衣呈现。"},
- {id:"changshou",details:[["长寿绣纹样","assets/img-f19034aa27.jpg"],["折叠的袖与缘边","assets/img-0cebeff362.jpg"],["下摆与缘边","assets/img-421d898f85.jpg"]],name:"绛紫绢地「长寿绣」丝绵袍",img:"assets/img-48a8520b59.jpg",thumb:"assets/img-a4324bcaf4.jpg",tag:"绛紫绢地长寿绣丝绵袍 · 衣长130cm",real:true,cap:"衣长130cm · 通袖232cm",
+ {id:"changshou",details:[["长寿绣纹样","assets/img-6f415c6e7a.jpg"],["折叠的袖与缘边","assets/img-4c86021d5a.jpg"],["下摆与缘边","assets/img-e46d374535.jpg"]],name:"绛紫绢地「长寿绣」丝绵袍",img:"assets/img-c85ae9f50e.jpg",thumb:"assets/img-6fe7871827.jpg",tag:"绛紫绢地长寿绣丝绵袍 · 衣长130cm",real:true,cap:"衣长130cm · 通袖232cm",
   note:"<span class='badge real'>馆藏原衣</span> 1972 年马王堆一号墓出土，湖南博物院藏：衣长 130 厘米、通袖 232 厘米、袖口宽 24 厘米、腰宽 58 厘米、下摆宽 66 厘米。绛紫绢地绣长寿纹，展柜中长期陈列。"}
 ];
 var CARDS=[
- {id:"xinqi",name:"信期绣",img:"assets/img-de588fab43.jpg",motif:"纹样：燕 / 候鸟",meaning:"守信 · 归期",
+ {id:"xinqi",name:"信期绣",img:"assets/img-4a8f2e80ba.jpg",motif:"纹样：燕 / 候鸟",meaning:"守信 · 归期",
   desc:"候鸟按期而归，古人借它寄托守信与归期。马王堆三大刺绣之一，针法细密，鸟形灵动。"},
- {id:"changshou",name:"长寿绣",img:"assets/img-fbd4f2086e.jpg",motif:"纹样：凤鸟卷草",meaning:"长寿 · 吉祥",
+ {id:"changshou",name:"长寿绣",img:"assets/img-e43e5a001f.jpg",motif:"纹样：凤鸟卷草",meaning:"长寿 · 吉祥",
   desc:"凤鸟与卷草纹交缠生长，绣在丝绵袍上。辛追夫人衣物颜色数十种，以红、棕为主调。"},
- {id:"chengyun",name:"乘云绣",img:"assets/img-60d5766043.jpg",motif:"纹样：凤鸟乘云",meaning:"乘云 · 升仙",
+ {id:"chengyun",name:"乘云绣",img:"assets/img-2fad53420b.jpg",motif:"纹样：凤鸟乘云",meaning:"乘云 · 升仙",
   desc:"凤鸟乘着云气飞升，是汉代人对羽化升仙的想象，与 T 形帛画的主题遥相呼应。"},
- {id:"susha-zhi",name:"直裾素纱襌衣",img:"assets/img-3f0f9c01ef.jpg",motif:"49 克 · 透光 75%",meaning:"薄如蝉翼",
+ {id:"susha-zhi",name:"直裾素纱襌衣",img:"assets/img-06818599c7.jpg",motif:"49 克 · 透光 75%",meaning:"薄如蝉翼",
   desc:"每平方米纱仅 15.4 克。两千多年前的织造技术，至今仍让人惊叹——轻的是纱，厚的是礼。"},
- {id:"banner",name:"T 形帛画",img:"assets/img-7ab33e9355.jpg",motif:"覆盖棺椁 · 引魂升天",meaning:"天上 · 人间 · 地下",
+ {id:"banner",name:"T 形帛画",img:"assets/img-cda7f0cd1c.jpg",motif:"覆盖棺椁 · 引魂升天",meaning:"天上 · 人间 · 地下",
   desc:"帛画分天上、人间、地下三部分，辛追夫人位于人间层。它不是衣服，却是她衣橱的「封面」。"},
- {id:"embroidery",name:"刺绣纹样局部",img:"assets/img-3c69739d8f.jpg",motif:"绢面刺绣 · 针脚细密",meaning:"一针一线皆礼制",
+ {id:"embroidery",name:"刺绣纹样局部",img:"assets/img-2104c82a41.jpg",motif:"绢面刺绣 · 针脚细密",meaning:"一针一线皆礼制",
   desc:"放大看针脚：纹样先画稿再刺绣，色彩以红棕为主。200 多种纺织品，8 大类面料——绢、纱、罗、绮、锦、绣、绦、组。"}
 ];
 /* ---------- collection ---------- */
@@ -1733,12 +1757,17 @@ function switchMode(m){
   document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("active")});
   var el=$("panel-"+m); if(el)el.classList.add("active");
   if(m==="paint") initPaint();
+  /* 进哪处才加载哪处的图：试穿坊进门才拉当前这件衣服 */
+  if(m==="tryon"){tryonEntered=true;setGarment(gState.idx);if(window.__puzzleEnsure)window.__puzzleEnsure();}
+  if(window.__hydrateLazy)window.__hydrateLazy(el||document);
 }
 
 /* ---------- 试穿坊：馆藏原衣平铺细看 ---------- */
 var gState={x:0,y:0,scale:1,rot:0,op:1,idx:0,flip:1};
 var garmentEl=$("garment");
 function applyGarment(){
+  /* 一放大就优先拉高清原图，放大看仍是高清细节 */
+  if(tryonEntered&&gState.scale>1.15)ensureGarmentHD(GARMENTS[gState.idx]);
   garmentEl.style.transform="translate(-50%,-50%) translate("+gState.x+"px,"+gState.y+"px) scale("+(gState.scale*gState.flip)+","+gState.scale+") rotate("+gState.rot+"deg)";
   garmentEl.style.opacity=gState.op;
   $("scaleRange").value=Math.round(clamp(gState.scale*100,40,320));
@@ -1746,35 +1775,66 @@ function applyGarment(){
   $("rotRange").value=Math.round(clamp(gState.rot,-40,40));
   $("opRange").value=Math.round(gState.op*100);
 }
+/* 图片按需加载：首屏一张衣服图都不下载；进试穿坊先出轻图（900px），
+   高清原图（2000px）在后台低优先级跟上，放大时立刻优先拉高清。 */
+var __hdCache={},tryonEntered=false,garmentToken=0;
+function ensureGarmentHD(g){
+  if(!g||!tryonEntered)return;
+  var gi=$("garmentImg"),cached=__hdCache[g.img];
+  if(cached&&cached.complete&&cached.naturalWidth){
+    if(GARMENTS[gState.idx]===g&&gi.getAttribute("src")!==g.img)gi.src=g.img;
+    return;
+  }
+  if(cached)return; /* 正在加载中 */
+  var hd=new Image();hd.decoding="async";
+  try{hd.fetchPriority="low";}catch(e){}
+  __hdCache[g.img]=hd;
+  hd.onload=function(){
+    if(GARMENTS[gState.idx]===g&&mode==="tryon"&&gi.getAttribute("src")!==g.img)gi.src=g.img;
+  };
+  hd.onerror=function(){delete __hdCache[g.img];};
+  hd.src=g.img;
+}
 function setGarment(i){
   gState.idx=i;var g=GARMENTS[i];
   $("garmentTag").textContent=g.tag;$("garmentNote").innerHTML=g.note;
   document.querySelectorAll("#garmentChips .chip").forEach(function(c,j){c.setAttribute("aria-pressed",j===i?"true":"false")});
-  var gi=$("garmentImg");gi.alt=g.name+"馆藏原衣图";gi.classList.add("loading");
-  gi.onload=function(){gi.classList.remove("loading");};
-  gi.onerror=function(){if(!gi.dataset.retry){gi.dataset.retry="1";gi.src=g.img+"?retry=1";}else{gi.classList.remove("loading");$("garmentTag").textContent=g.tag+"（图加载慢，再点一次衣名）";}};
-  if(gi.getAttribute("src")!==g.img){
-    delete gi.dataset.retry;
-    var cached=__hdCache[g.img];
-    if(cached&&cached.complete&&cached.naturalWidth){gi.src=g.img;}
-    else if(g.thumb){gi.src=g.thumb;gi.classList.remove("loading");
-      var hd=new Image();hd.decoding="async";
-      hd.onload=function(){__hdCache[g.img]=hd;if(GARMENTS[gState.idx]===g)gi.src=g.img;};
-      hd.src=g.img;
-    }else gi.src=g.img;
-  }
-  if(gi.complete&&gi.naturalWidth)gi.classList.remove("loading");
+  var gi=$("garmentImg");gi.alt=g.name+"馆藏原衣图";
   renderDetails(g);
+  if(!tryonEntered)return; /* 还没进试穿坊：不下载任何衣服图，保首屏秒开 */
+  var token=++garmentToken,retries=0;
+  gi.classList.add("loading");
+  gi.onload=function(){
+    if(token!==garmentToken)return;
+    gi.classList.remove("loading");
+    if(gi.getAttribute("src")!==g.img){
+      /* 轻图先出，高清稍后在后台顶上，不抢当前操作 */
+      setTimeout(function(){if(token===garmentToken&&mode==="tryon")ensureGarmentHD(g);},450);
+    }
+  };
+  gi.onerror=function(){
+    if(token!==garmentToken)return;
+    retries++;
+    if(retries===1){gi.src=(g.thumb||g.img)+"?retry=1";}
+    else if(retries===2){gi.src=g.img+"?retry=1";}
+    else{gi.classList.remove("loading");$("garmentTag").textContent=g.tag+"（图加载慢，再点一次衣名重试）";}
+  };
+  var cached=__hdCache[g.img];
+  if(cached&&cached.complete&&cached.naturalWidth){gi.src=g.img;}
+  else if(gi.getAttribute("src")!==g.thumb){gi.src=g.thumb;}
+  else if(gi.complete&&gi.naturalWidth){gi.classList.remove("loading");ensureGarmentHD(g);}
 }
 function renderDetails(g){
   var strip=$("detailStrip");if(!strip)return;
   strip.innerHTML="";
   (g.details||[]).forEach(function(d){
     var b=document.createElement("button");b.type="button";b.className="detailtile";
-    b.innerHTML="<img loading='lazy' src='"+d[1]+"' alt='"+g.name+" · "+d[0]+"'><span>"+d[0]+"</span>";
+    b.innerHTML="<img decoding='async' data-src='"+d[1]+"' alt='"+g.name+" · "+d[0]+"'><span>"+d[0]+"</span>";
     b.addEventListener("click",function(){openDetail(d[1],g.name+" · "+d[0]);});
     strip.appendChild(b);
   });
+  /* 换衣后新生成的特写图立刻纳入懒加载，滚到跟前就出图 */
+  if(window.__hydrateLazy)window.__hydrateLazy(strip);
 }
 var dvScale=1,dvX=0,dvY=0;
 function dvApply(){
@@ -1782,9 +1842,13 @@ function dvApply(){
 }
 function openDetail(src,cap){
   var v=$("detailView"),img=$("detailImg");
+  /* 先出轻图（640px）立刻能看，高清（1100px）后台跟上，放大仍高清 */
+  var retries=0;
+  img.onerror=function(){retries++;if(retries===1)img.src=src+"?retry=1";};
   img.src=src;img.alt=cap;$("detailCap").textContent=cap;
   var hdSrc=src.replace("assets/detail-","assets/hd-detail-");
   if(hdSrc!==src){var hd=new Image();hd.decoding="async";
+    try{hd.fetchPriority="low";}catch(e){}
     hd.onload=function(){if(!v.hidden&&img.alt===cap)img.src=hdSrc;};
     hd.src=hdSrc;}
   dvScale=1;dvX=0;dvY=0;dvApply();
@@ -1824,25 +1888,10 @@ $("detailView").addEventListener("click",function(e){if(e.target===this)this.hid
     dvApply();
   },{passive:false});
 })();
-/* 预加载：先轻图后高清，空闲时逐张拉，不卡首屏；点哪件先出轻图、高清随后顶上 */
-var __hdCache={};
-(function(){
- var queue=[];
- GARMENTS.forEach(function(g){if(g.thumb)queue.push(g.thumb);});
- GARMENTS.forEach(function(g){queue.push(g.img);});
- function next(){
-  var src=queue.shift();if(!src)return;
-  var im=new Image();im.decoding="async";
-  im.onload=im.onerror=function(){__hdCache[src]=im;idle(next);};
-  im.src=src;
- }
- function idle(fn){if(window.requestIdleCallback)requestIdleCallback(fn,{timeout:1200});else setTimeout(fn,120);}
- if(document.readyState==="complete")idle(next);
- else window.addEventListener("load",function(){idle(next);});
-})();
+/* 不再一次性预加载全部衣服图：点哪件、进哪处，才加载哪件（见 setGarment）。 */
 GARMENTS.forEach(function(g,i){
   var b=document.createElement("button");b.className="chip gchip";
-  b.innerHTML="<img src='"+(g.thumb||g.img)+"' alt='' loading='lazy' decoding='async'><span>"+g.name+"</span>";
+  b.innerHTML="<img data-src='"+(g.thumb||g.img)+"' alt='' decoding='async'><span>"+g.name+"</span>";
   b.setAttribute("aria-pressed",i===0?"true":"false");
   b.addEventListener("click",function(){setGarment(i);var st=$("tryStage");if(st)st.scrollIntoView({behavior:"smooth",block:"center"});});
   $("garmentChips").appendChild(b);
@@ -1951,17 +2000,17 @@ $("shotBtn").addEventListener("click",function(){
 /* ---------- free painting ---------- */
 var paintInit=false,paintCtx=null,paintColor="#a52a1c",paintTool="brush",undoStack=[];
 var PAINT_BASES=[
- {name:"直裾素纱襌衣",img:"assets/img-0edda70017.jpg",label:"底图：直裾素纱襌衣 · 馆藏原衣图"},
- {name:"曲裾素纱襌衣",img:"assets/img-e9f10bf504.jpg",label:"底图：曲裾素纱襌衣 · 馆藏原衣图"},
- {name:"朱红菱纹罗袍",img:"assets/img-a6fbd32960.jpg",label:"底图：朱红菱纹罗曲裾式丝绵袍 · 馆藏原衣图"},
- {name:"印花敷彩黄纱袍",img:"assets/img-83883a5aa1.jpg",label:"底图：印花敷彩黄纱丝绵袍 · 馆藏原衣图"},
- {name:"长寿绣丝绵袍",img:"assets/img-48a8520b59.jpg",label:"底图：绛紫绢地长寿绣丝绵袍 · 馆藏原衣图"}
+ {name:"直裾素纱襌衣",img:"assets/img-06818599c7.jpg",label:"底图：直裾素纱襌衣 · 馆藏原衣图"},
+ {name:"曲裾素纱襌衣",img:"assets/img-b2e61ff095.jpg",label:"底图：曲裾素纱襌衣 · 馆藏原衣图"},
+ {name:"朱红菱纹罗袍",img:"assets/img-ecb138d212.jpg",label:"底图：朱红菱纹罗曲裾式丝绵袍 · 馆藏原衣图"},
+ {name:"印花敷彩黄纱袍",img:"assets/img-5b0d6533d6.jpg",label:"底图：印花敷彩黄纱丝绵袍 · 馆藏原衣图"},
+ {name:"长寿绣丝绵袍",img:"assets/img-6fe7871827.jpg",label:"底图：绛紫绢地长寿绣丝绵袍 · 馆藏原衣图"}
 ];
 PAINT_BASES.forEach(function(p,i){
   var b=document.createElement("button");b.className="chip";b.textContent=p.name;
   b.setAttribute("aria-pressed",i===0?"true":"false");
   b.addEventListener("click",function(){
-    $("paintBase").src=p.img;$("paintLabel").textContent=p.label;
+    var pb=$("paintBase");pb.removeAttribute("data-src");pb.src=p.img;$("paintLabel").textContent=p.label;
     document.querySelectorAll("#paintChips .chip").forEach(function(c,j){c.setAttribute("aria-pressed",j===i?"true":"false")});
   });
   $("paintChips").appendChild(b);
@@ -2098,7 +2147,7 @@ function initPaint(){
       $("paintShotImg").src=url;$("paintShotLink").href=url;
       $("paintShotBox").classList.add("show");if(window.markDone)markDone("paint");
     };
-    base.src=$("paintBase").src;
+    base.src=$("paintBase").getAttribute("src")||$("paintBase").dataset.src;
   });
 })();
 
@@ -2108,7 +2157,7 @@ CARDS.forEach(function(c){
   var b=document.createElement("button");b.className="flip";
   b.setAttribute("aria-label","翻开 "+c.name);b.setAttribute("aria-pressed","false");
   b.innerHTML="<span class='inner'>"+
-    "<span class='face front'><img src='"+c.img+"' alt='"+c.name+"实物照片'><span class='cap'><b>"+c.name+"</b><span>点一下翻开看纹样</span></span></span>"+
+    "<span class='face front'><img decoding='async' data-src='"+c.img+"' alt='"+c.name+"实物照片'><span class='cap'><b>"+c.name+"</b><span>点一下翻开看纹样</span></span></span>"+
     "<span class='face back'><h3>"+c.name+" <span class='badge real'>真文物</span></h3><span class='motif'>"+c.motif+"</span><p>"+c.desc+"</p><span class='meaning'>"+c.meaning+"</span></span>"+
     "</span>";
   b.addEventListener("click",function(){
@@ -2127,18 +2176,18 @@ $("flipProgress").textContent=" 已翻开 0 / 6。";
 /* ---------- 纹样寻宝 ---------- */
 var huntViewX=0,huntOn=false,huntFound=0,huntStart=0,huntTimerId=null,lockedSpot=null;
 var SPOTS=[
- {id:"susha-zhi",name:"直裾素纱襌衣",img:"assets/img-3f0f9c01ef.jpg",x:-58,y:38,fact:"49 克，薄如蝉翼"},
- {id:"xinqi",name:"信期绣",img:"assets/img-de588fab43.jpg",x:-34,y:62,fact:"候鸟纹，守信归期"},
- {id:"changshou",name:"长寿绣丝绵袍",img:"assets/img-a4324bcaf4.jpg",x:-12,y:34,fact:"凤鸟卷草，长寿吉祥"},
- {id:"chengyun",name:"乘云绣",img:"assets/img-60d5766043.jpg",x:14,y:60,fact:"凤鸟乘云，升仙之愿"},
- {id:"banner",name:"T 形帛画",img:"assets/img-7ab33e9355.jpg",x:38,y:36,fact:"天上人间地下三界"},
- {id:"embroidery",name:"刺绣局部",img:"assets/img-3c69739d8f.jpg",x:62,y:58,fact:"一针一线皆礼制"}
+ {id:"susha-zhi",name:"直裾素纱襌衣",img:"assets/img-06818599c7.jpg",x:-58,y:38,fact:"49 克，薄如蝉翼"},
+ {id:"xinqi",name:"信期绣",img:"assets/img-4a8f2e80ba.jpg",x:-34,y:62,fact:"候鸟纹，守信归期"},
+ {id:"changshou",name:"长寿绣丝绵袍",img:"assets/img-6fe7871827.jpg",x:-12,y:34,fact:"凤鸟卷草，长寿吉祥"},
+ {id:"chengyun",name:"乘云绣",img:"assets/img-2fad53420b.jpg",x:14,y:60,fact:"凤鸟乘云，升仙之愿"},
+ {id:"banner",name:"T 形帛画",img:"assets/img-cda7f0cd1c.jpg",x:38,y:36,fact:"天上人间地下三界"},
+ {id:"embroidery",name:"刺绣局部",img:"assets/img-2104c82a41.jpg",x:62,y:58,fact:"一针一线皆礼制"}
 ];
 var spotEls=[];
 SPOTS.forEach(function(s){
   var b=document.createElement("button");b.className="hotspot";b.style.display="none";
   b.setAttribute("aria-label","宝物 "+s.name);
-  b.innerHTML="<img src='"+s.img+"' alt=''>";
+  b.innerHTML="<img decoding='async' data-src='"+s.img+"' alt=''>";
   b.addEventListener("click",function(){ if(huntOn&&!s.got) pickSpot(s); });
   $("hotspots").appendChild(b);spotEls.push(b);
 });
@@ -2292,19 +2341,19 @@ var WORLD={w:1240,h:800};
 var NPC={x:625,y:365,name:"辛追夫人"};
 /* 视频触发点：借鉴博物馆影壁/导览屏逻辑——发光标记 + 走近触发 + 标注来源 */
 var VIDEOS=[
- {id:"silk",cover:"assets/img-7ab33e9355.jpg",place:"帛画影壁",x:765,y:448,bvid:"BV1ugCuBSEgW",
+ {id:"silk",cover:"assets/img-cda7f0cd1c.jpg",place:"帛画影壁",x:765,y:448,bvid:"BV1ugCuBSEgW",
   title:"《国宝时刻·T形帛画》",source:"来源：国家文物局 · 哔哩哔哩官方账号",
   link:"https://www.bilibili.com/video/BV1ugCuBSEgW/?spm_id_from=333.788.recommend_more_video.1",
   intro:"丝帛之上铺展天上、人间、地下三界，T 字形里藏着汉代人的宇宙观。这幅辛追夫人的「灵魂地图」为何有多处改绘痕迹？马王堆汉墓研究五十余年，又有哪些最新发现？"},
- {id:"gauze",cover:"assets/img-d6d72a045a.jpg",place:"素纱台",x:335,y:548,bvid:"BV1As411A7zZ",
+ {id:"gauze",cover:"assets/img-c3e3683e3c.jpg",place:"素纱台",x:335,y:548,bvid:"BV1As411A7zZ",
   title:"《如果国宝会说话》第二季 · 素纱单衣：云想衣裳",source:"来源：央视纪录 · 哔哩哔哩官方账号",
   link:"https://www.bilibili.com/video/BV1As411A7zZ/?spm_id_from=333.788.recommend_more_video.7",
   intro:"衣长 1.28 米、两袖通长 1.9 米，却只有 49 克。辛追夫人把它罩在华服之外，纹饰在薄纱下若隐若现——两千年前的中国人，已经在创造朦胧之美。"},
- {id:"life",cover:"assets/img-3c69739d8f.jpg",place:"生命艺术屏风",x:905,y:702,bvid:"BV17s421g7PB",
+ {id:"life",cover:"assets/img-2104c82a41.jpg",place:"生命艺术屏风",x:905,y:702,bvid:"BV17s421g7PB",
   title:"“生命艺术——马王堆汉代文化沉浸式数字大展”宣传片",source:"来源：湖南省博物馆 · 哔哩哔哩唯一官方账号",
   link:"https://www.bilibili.com/video/BV17s421g7PB/?spm_id_from=333.788.recommend_more_video.10",
   intro:"马王堆汉墓考古发掘五十周年之际，湖南博物院联合哈佛大学 CAMLab 推出沉浸式数字大展：超高清文物扫描与 LED 球幕，让 T 形帛画的升仙之旅在光影中重演。"},
- {id:"doc",cover:"assets/img-bd7d87f0d8.jpg",place:"竹简书房屏",x:345,y:142,bvid:"BV19KmtYbEhp",
+ {id:"doc",cover:"assets/img-443b9a4aa9.jpg",place:"竹简书房屏",x:345,y:142,bvid:"BV19KmtYbEhp",
   title:"纪录片《马王堆》第二集《利豨的书房》",source:"来源：湖南省博物馆 · 哔哩哔哩唯一官方账号（央视综合频道播出）",
   link:"https://www.bilibili.com/video/BV19KmtYbEhp",
   intro:"中央新闻纪录电影制片厂与湖南博物院联合摄制的三集纪录片，每集 50 分钟。这一集依托马王堆出土的帛书文物，展现汉初高度发达的科技与文化——竹简帛书里，藏着一个家族的书房。"}
@@ -2317,7 +2366,7 @@ function openVideoPanel(v){
   $("videoLink").href=v.link;
   /* 封面 + 直达链接：不嵌入第三方播放器，避免「已阻止此内容」 */
   $("videoFrame").innerHTML='<a class="videocoverlink" href="'+v.link+'" target="_blank" rel="noopener" aria-label="在哔哩哔哩观看'+v.title+'">'+
-    '<img src="'+v.cover+'" alt="'+v.title+'封面">'+
+    '<img decoding="async" src="'+v.cover+'" alt="'+v.title+'封面">'+
     '<span class="videocoverbtn">▶ 点开看官方视频'+
     '<small>'+v.source+' · 直达原站播放</small></span></a>';
   $("videoModal").classList.add("show");
@@ -3247,19 +3296,19 @@ var SEASONS={
 };
 var OUTFIT={
  inner:[
-  {id:"sushaZhi",name:"直裾素纱襌衣",desc:"交领右衽 · 绒圈锦缘边",warm:1,breath:5,img:"assets/img-3f0f9c01ef.jpg",op:.85},
-  {id:"sushaQu",name:"曲裾素纱襌衣",desc:"曲裾绕身 · 斜垂下摆",warm:1,breath:5,img:"assets/img-2ceb8fcaba.jpg",op:.85},
-  {id:"yinhuaIn",name:"印花敷彩黄纱丝绵袍",desc:"赭黄纱地 · 藤蔓纹",warm:4,breath:2,img:"assets/img-592ddd69ea.jpg",op:1}
+  {id:"sushaZhi",name:"直裾素纱襌衣",desc:"交领右衽 · 绒圈锦缘边",warm:1,breath:5,img:"assets/img-06818599c7.jpg",op:.85},
+  {id:"sushaQu",name:"曲裾素纱襌衣",desc:"曲裾绕身 · 斜垂下摆",warm:1,breath:5,img:"assets/img-b2e61ff095.jpg",op:.85},
+  {id:"yinhuaIn",name:"印花敷彩黄纱丝绵袍",desc:"赭黄纱地 · 藤蔓纹",warm:4,breath:2,img:"assets/img-5b0d6533d6.jpg",op:1}
  ],
  mid:[
-  {id:"yinhua",name:"印花敷彩黄纱丝绵袍",desc:"印花与彩绘 · 藤蔓纹",warm:3,breath:3,img:"assets/img-592ddd69ea.jpg",op:.97},
-  {id:"zhuhong",name:"朱红菱纹罗曲裾式丝绵袍",desc:"朱红菱纹 · 素绢缘边",warm:4,breath:2,img:"assets/img-e0364b9124.jpg",op:.99},
-  {id:"changshou",name:"绛紫绢地「长寿绣」丝绵袍",desc:"绛紫绢地 · 凤鸟卷草",warm:5,breath:1,img:"assets/img-a4324bcaf4.jpg",op:1}
+  {id:"yinhua",name:"印花敷彩黄纱丝绵袍",desc:"印花与彩绘 · 藤蔓纹",warm:3,breath:3,img:"assets/img-5b0d6533d6.jpg",op:.97},
+  {id:"zhuhong",name:"朱红菱纹罗曲裾式丝绵袍",desc:"朱红菱纹 · 素绢缘边",warm:4,breath:2,img:"assets/img-ecb138d212.jpg",op:.99},
+  {id:"changshou",name:"绛紫绢地「长寿绣」丝绵袍",desc:"绛紫绢地 · 凤鸟卷草",warm:5,breath:1,img:"assets/img-6fe7871827.jpg",op:1}
  ],
  outer:[
   {id:"none",name:"不加罩衣",desc:"就这一身出门",warm:0,breath:5,img:"",op:0},
-  {id:"sushaOuter",name:"直裾素纱襌衣（罩穿）",desc:"罩在外层 · 若隐若现",warm:1,breath:5,img:"assets/img-3f0f9c01ef.jpg",op:.55},
-  {id:"zhuhongOuter",name:"朱红菱纹罗曲裾式丝绵袍（外覆）",desc:"朱红菱纹 · 覆在最外",warm:5,breath:1,img:"assets/img-e0364b9124.jpg",op:1}
+  {id:"sushaOuter",name:"直裾素纱襌衣（罩穿）",desc:"罩在外层 · 若隐若现",warm:1,breath:5,img:"assets/img-06818599c7.jpg",op:.55},
+  {id:"zhuhongOuter",name:"朱红菱纹罗曲裾式丝绵袍（外覆）",desc:"朱红菱纹 · 覆在最外",warm:5,breath:1,img:"assets/img-ecb138d212.jpg",op:1}
  ]
 };
 var seasonKey="spring",outfitSel={inner:"sushaQu",mid:"zhuhong",outer:"none"},outfitTouched=false;
@@ -3276,7 +3325,7 @@ function optDots(n){var s="";for(var i=0;i<5;i++)s+=i<n?"●":"○";return s;}
   var box=$("slot"+slot.charAt(0).toUpperCase()+slot.slice(1));
   OUTFIT[slot].forEach(function(o){
     var b=document.createElement("button");b.className="opt";b.dataset.slot=slot;b.dataset.id=o.id;
-    b.innerHTML=(o.img?"<img src='"+o.img+"' alt='' loading='lazy'>":"<span class='othumb-none'>无</span>")+"<span><b>"+o.name+"</b>"+o.desc+"<span class='odots'>保暖 "+optDots(o.warm)+" · 透气 "+optDots(o.breath)+"</span></span>";
+    b.innerHTML=(o.img?"<img decoding='async' data-src='"+o.img+"' alt=''>":"<span class='othumb-none'>无</span>")+"<span><b>"+o.name+"</b>"+o.desc+"<span class='odots'>保暖 "+optDots(o.warm)+" · 透气 "+optDots(o.breath)+"</span></span>";
     b.setAttribute("aria-pressed",outfitSel[slot]===o.id?"true":"false");
     b.addEventListener("click",function(){outfitTouched=true;outfitSel[slot]=o.id;renderOutfit();});
     box.appendChild(b);
@@ -3352,7 +3401,7 @@ window.__renderSeason2D=function(){
   var inner=findOpt("inner",outfitSel.inner),mid=findOpt("mid",outfitSel.mid),outer=findOpt("outer",outfitSel.outer);
   function card(cls,lab,o){
     if(o.id==="none")return "<div class='ovcard ov-none "+cls+"'><span class='ovlab'>"+lab+"</span><div class='ovempty'>不加罩衣<br>就这一身出门</div><div class='ovname'>"+o.name+"</div></div>";
-    return "<div class='ovcard "+cls+"'><span class='ovlab'>"+lab+"</span><img src='"+o.img+"' alt='"+o.name+" · 馆藏原衣'><div class='ovname'>"+o.name+"</div></div>";
+    return "<div class='ovcard "+cls+"'><span class='ovlab'>"+lab+"</span><img decoding='async' data-src='"+o.img+"' alt='"+o.name+" · 馆藏原衣'><div class='ovname'>"+o.name+"</div></div>";
   }
   $("seasonFig").innerHTML="<div class='outfitviz'>"+card("ov-inner","① 贴身",inner)+card("ov-mid","② 袍服",mid)+card("ov-outer","③ 罩衣",outer)+"</div>";
 };
@@ -3782,7 +3831,7 @@ if(postBtn)postBtn.addEventListener("click",function(){
     a.href=c.toDataURL("image/png");a.click();
     gameToast("明信片已生成 ✦ 保存下来，寄给想一起逛博物院的人。");
   };
-  img.src="assets/img-7ab33e9355.jpg";
+  img.src="assets/img-cda7f0cd1c.jpg";
 });
 })();
 </script>
@@ -3985,8 +4034,8 @@ $("shotBtn").addEventListener("click",function(){
    「Imperial China Cinematic」· Silverman Sound，CC BY 4.0
    来源：https://www.silvermansound.com/royalty-free-chinese-music
    尺八、古筝、二胡加太鼓与弦乐，比独奏古琴更流行热闹；
-   压到 128kbps 循环播放（assets/imperial-china-cinematic.mp3，3.2MB），
-   页面打开就预加载，点按钮立刻出声。署名见「资料来源」。 */
+   压到 96kbps 循环播放（assets/imperial-china-cinematic.mp3，2.4MB），
+   不预加载、不挡首屏：点按钮才开始下载播放，失败自动重试。署名见「资料来源」。 */
 (function(){
   var btn=$("musicBtn"),audio=$("bgm");if(!btn||!audio)return;
   /* 音效引擎：手机必须在手指点下的那一刻创建/唤醒 AudioContext，否则不出声 */
@@ -4042,39 +4091,65 @@ $("shotBtn").addEventListener("click",function(){
       }
     },60);
   }
+  /* 点播才加载：打开页面时一个字节的音乐都不下载，不挡首屏。
+     失败/卡住自动重试（换带重试标记的地址绕开坏缓存），最多 3 次。 */
+  var bgmSrc=audio.getAttribute("data-src"),bgmTries=0,bgmWatch=null,bgmRetryTimer=null;
+  function bgmFail(){
+    clearTimeout(bgmWatch);
+    if(!want)return;
+    if(bgmTries<3){
+      label("♪ 音乐加载慢，正在重试…",true);
+      clearTimeout(bgmRetryTimer);
+      bgmRetryTimer=setTimeout(function(){if(want)startBgm(true);},900*bgmTries);
+    }else{
+      want=false;bgmTries=0;
+      label("♪ 音乐没加载上 · 点这里重试",false);
+    }
+  }
+  function startBgm(isRetry){
+    bgmTries++;
+    label(bgmTries>1?"♪ 音乐重试中…":"♪ 音乐加载中…",true);
+    /* 手机上直接给足音量再播：从 0 淡入在 iPhone 上 volume 只读，
+       听起来像没声音；先解除静音、音量拉满再 play() */
+    vol=TARGET;audio.muted=false;try{audio.volume=TARGET;}catch(e){}
+    if(isRetry||!audio.getAttribute("src")){
+      audio.src=bgmSrc+(bgmTries>1?"?retry="+(bgmTries-1):"");
+      audio.load();
+    }
+    clearTimeout(bgmWatch);
+    bgmWatch=setTimeout(function(){
+      /* 12 秒还没出声：当作卡住，自动重试，不让用户一直等 */
+      if(want&&audio.paused)bgmFail();
+    },12000);
+    var pr=audio.play();
+    if(pr&&pr.then)pr.then(function(){
+      clearTimeout(bgmWatch);bgmTries=0;
+      if(want)label("♪ 音乐播放中 · 点这里暂停",true);
+    }).catch(function(){
+      /* 被浏览器自动播放策略拦下时不算加载失败，等用户再点 */
+      clearTimeout(bgmWatch);
+      if(want){want=false;bgmTries=0;label("♪ 点这里放音乐",false);}
+    });
+  }
   audio.addEventListener("playing",function(){
+    clearTimeout(bgmWatch);bgmTries=0;
     if(want)label("♪ 音乐播放中 · 点这里暂停",true);
   });
   audio.addEventListener("waiting",function(){
     if(want)label("♪ 音乐加载中…",true);
   });
-  audio.addEventListener("error",function(){
-    want=false;label("♪ 音乐没加载上 · 点这里重试",false);
+  audio.addEventListener("error",function(){bgmFail();});
+  audio.addEventListener("stalled",function(){
+    if(want&&audio.paused)bgmFail();
   });
   btn.addEventListener("click",function(){
     if(!want){
-      want=true;
+      want=true;bgmTries=0;
       unlockAudio();
-      label("♪ 音乐加载中…",true);
-      /* 手机上直接给足音量再播：从 0 淡入在 iPhone 上 volume 只读，
-         听起来像没声音；先解除静音、音量拉满再 play()，点下立刻出声 */
-      vol=TARGET;audio.muted=false;try{audio.volume=TARGET;}catch(e){}
-      var pr=audio.play();
-      if(pr&&pr.then)pr.then(function(){
-        if(want)label("♪ 音乐播放中 · 点这里暂停",true);
-      }).catch(function(){
-        /* 被浏览器拦下时重新加载并在本次点击内再试一次 */
-        audio.load();
-        var pr2=audio.play();
-        if(pr2&&pr2.then)pr2.then(function(){
-          if(want)label("♪ 音乐播放中 · 点这里暂停",true);
-        }).catch(function(){
-          want=false;
-          label("♪ 点这里放音乐",false);
-        });
-      });
+      startBgm(false);
     }else{
-      want=false;
+      want=false;bgmTries=0;
+      clearTimeout(bgmWatch);clearTimeout(bgmRetryTimer);
       label("♪ 点这里放音乐",false);
       fadeTo(0,function(){audio.pause();});
       /* 兜底：淡出没走完也必须停 */
@@ -4449,7 +4524,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
    var b=document.createElement("button");b.className="memtile";
    b.setAttribute("aria-label","翻开一张纹样牌");
    b.innerHTML="<span class='backface'>纹<small>点我翻开</small></span>"+
-    "<img src='"+c.img+"' alt='"+c.name+"'><span class='tname'>"+c.name+"</span>";
+    "<img decoding='async' src='"+c.img+"' alt='"+c.name+"'><span class='tname'>"+c.name+"</span>";
    b.addEventListener("click",function(){
     if(memLock||b.classList.contains("open"))return;
     b.classList.add("open");memOpen.push({el:b,card:c});
@@ -4501,7 +4576,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
  }
  function askQuiz(){
   qAnswered=false;qCur=qOrder[qRound];
-  el("cardQuizImg").src=qCur.img;el("cardQuizImg").alt=qCur.name+"实物照片";
+  var qimg=el("cardQuizImg");qimg.removeAttribute("data-src");qimg.src=qCur.img;qimg.alt=qCur.name+"实物照片";
   el("cardQuizQ").textContent="「"+qCur.name+"」寄托的寓意是？";
   var opts=shuffle([qCur.meaning].concat(
    shuffle(CARDS.filter(function(c){return c!==qCur;})).slice(0,(diffOf('cards')==='easy'?1:diffOf('cards')==='hard'?3:2)).map(function(c){return c.meaning;})));
@@ -5039,7 +5114,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   GARMENTS.forEach(function(gr,i){
    var b=document.createElement("button");b.className="memtile open";
    b.style.minHeight="168px";
-   b.innerHTML="<img src='"+gr.img+"' alt='"+gr.name+"'><span class='tname'>"+gr.name+"</span>";
+   b.innerHTML="<img decoding='async' src='"+(gr.thumb||gr.img)+"' alt='"+gr.name+"'><span class='tname'>"+gr.name+"</span>";
    b.addEventListener("click",function(){onPick(i,gr);});
    g.appendChild(b);
   });
@@ -5210,10 +5285,10 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   {t:"梦里乘云，去天上看看",h:"汉代人对升仙的想象"}
  ];
  var MOTIFS=[
-  {name:"信期绣",sub:"候鸟 · 守信归期",img:"assets/img-de588fab43.jpg"},
-  {name:"长寿绣",sub:"凤鸟卷草 · 长寿吉祥",img:"assets/img-fbd4f2086e.jpg"},
-  {name:"乘云绣",sub:"凤鸟乘云 · 升仙",img:"assets/img-60d5766043.jpg"},
-  {name:"菱纹",sub:"朱红菱格 · 规整",img:"assets/img-229db9dc98.jpg"}
+  {name:"信期绣",sub:"候鸟 · 守信归期",img:"assets/img-4a8f2e80ba.jpg"},
+  {name:"长寿绣",sub:"凤鸟卷草 · 长寿吉祥",img:"assets/img-e43e5a001f.jpg"},
+  {name:"乘云绣",sub:"凤鸟乘云 · 升仙",img:"assets/img-2fad53420b.jpg"},
+  {name:"菱纹",sub:"朱红菱格 · 规整",img:"assets/img-897ed360bb.jpg"}
  ];
  var MOODS=[
   {name:"朱红",c:"#c73e2c"},{name:"青绿",c:"#2e8f7a"},{name:"绛紫",c:"#6d2a4a"},
@@ -5258,7 +5333,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   GARMENTS.forEach(function(gr,i){
    var b=document.createElement("button");b.type="button";b.className="picktile";
    b.setAttribute("aria-pressed","false");
-   b.innerHTML="<img src='"+gr.img+"' alt='"+gr.name+"'><span class='pname'>"+gr.name+
+   b.innerHTML="<img decoding='async' src='"+(gr.thumb||gr.img)+"' alt='"+gr.name+"'><span class='pname'>"+gr.name+
     (hard?"":"<small>"+gr.cap+"</small>")+"</span>";
    b.addEventListener("click",function(){
     sel.g=i;
@@ -5271,7 +5346,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   MOTIFS.forEach(function(mo,i){
    var b=document.createElement("button");b.type="button";b.className="picktile";
    b.setAttribute("aria-pressed","false");
-   b.innerHTML="<img src='"+mo.img+"' alt='"+mo.name+"'><span class='pname'>"+mo.name+
+   b.innerHTML="<img decoding='async' src='"+mo.img+"' alt='"+mo.name+"'><span class='pname'>"+mo.name+
     (hard?"":"<small>"+mo.sub+"</small>")+"</span>";
    b.addEventListener("click",function(){
     sel.m=i;
@@ -5310,7 +5385,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   var pct=syncScore(a,b);
   function card(sel,who){
    var gr=GARMENTS[sel.g],mo=MOTIFS[sel.m],md=MOODS[sel.c];
-   return "<div class='revealcard'><img src='"+gr.img+"' alt='"+gr.name+"'>"+
+   return "<div class='revealcard'><img decoding='async' src='"+(gr.thumb||gr.img)+"' alt='"+gr.name+"'>"+
     "<div class='rcbody'><div class='rcwho'>"+who+"</div>"+
     gr.name+"<br>"+mo.name+" · "+mo.sub+"<br>"+
     "<span style='display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:5px;background:"+md.c+";border:1.5px solid rgba(255,242,230,.7)'></span>"+md.name+
@@ -5613,7 +5688,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
 (function(){
  function el(id){return document.getElementById(id);}
  var ACTS=[
-  {no:"第一幕",title:"长沙国的轪侯府",img:"assets/img-de588fab43.jpg",alt:"信期绣纹样",
+  {no:"第一幕",title:"长沙国的轪侯府",img:"assets/img-4a8f2e80ba.jpg",alt:"信期绣纹样",
    play:{label:"去庭院逛逛轪侯府 →",go:"map"},
    fact:"<b>史实注</b>：辛追是西汉长沙国丞相、轪侯利苍的夫人，子利豨为第二代轪侯。马王堆一号墓即辛追墓，1972 年发掘，出土丝织衣物 200 余件。",
    lines:[
@@ -5624,7 +5699,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
     ["小蚕","那我把绣袍和素纱都捧来。夫人常说，轻的是纱，厚的是礼。"],
     ["辛追夫人","记住这句话。今晚这席宴，就从衣橱开席。"]
    ]},
-  {no:"第二幕",title:"衣橱与遣册",img:"assets/img-a4324bcaf4.jpg",alt:"绛紫绢地长寿绣丝绵袍",
+  {no:"第二幕",title:"衣橱与遣册",img:"assets/img-6fe7871827.jpg",alt:"绛紫绢地长寿绣丝绵袍",
    play:{label:"去叠层阁揭 20 层衣衾 →",go:"layers"},
    fact:"<b>史实注</b>：墓中出土遣册竹简，逐项记录随葬衣物食器。辛追身裹 20 层衣衾：贴身衣 2 件、包裹衣衾 18 层，9 道组带捆扎，外覆 2 件丝绵袍。",
    lines:[
@@ -5635,7 +5710,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
     ["辛追夫人","衣衾要裹二十层，四季都在里面。贴身的、包裹的、外覆的，一层不能乱。"],
     ["小蚕","夫人放心。两千年后若有人打开这份单子，一件都对得上。"]
    ]},
-  {no:"第三幕",title:"四十九克的素纱",img:"assets/img-3f0f9c01ef.jpg",alt:"直裾素纱襌衣馆藏原衣",
+  {no:"第三幕",title:"四十九克的素纱",img:"assets/img-06818599c7.jpg",alt:"直裾素纱襌衣馆藏原衣",
    play:{label:"去试穿坊细看素纱 →",go:"tryon"},
    fact:"<b>史实注</b>：直裾素纱襌衣重 49 克（文物号一级品 6277），曲裾素纱襌衣重 48 克（一级品 6276）。直裾款 1983 年曾被盗、当年追回；曲裾款长期库房保存，2024 年首次公开展陈。",
    lines:[
@@ -5646,7 +5721,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
     ["辛追夫人","织它的人，手艺是顶尖的。一根蚕丝，要纺得匀、织得密，还不能断。"],
     ["旁白","两千年后，这两件纱衣成了镇馆之宝。直裾款曾被盗又追回，曲裾款在库房里睡了半个世纪，才第一次见天日。"]
    ]},
-  {no:"第四幕",title:"家宴 · 君幸食",img:"assets/img-3c69739d8f.jpg",alt:"刺绣纹样局部",
+  {no:"第四幕",title:"家宴 · 君幸食",img:"assets/img-2104c82a41.jpg",alt:"刺绣纹样局部",
    play:{label:"去纹样翻卡亭看三大刺绣 →",go:"cards"},
    fact:"<b>史实注</b>：墓中漆器上书「君幸食」「君幸酒」，意为请君享用。遣册所记食物逾百种，辛追胃中存有甜瓜子；瑟、竽等乐器与歌舞俑随葬，家宴乐舞一应俱全。",
    lines:[
@@ -5657,7 +5732,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
     ["辛追夫人","汉代人把愿望都绣在身上：盼归人、盼长寿、盼升仙。吃穿之间，全是心愿。"],
     ["旁白","这一席宴，她要带到地下去。生后一如生前，是汉代人最郑重的安排。"]
    ]},
-  {no:"第五幕",title:"帛画升仙 · 两千年后",img:"assets/img-7ab33e9355.jpg",alt:"T 形帛画",
+  {no:"第五幕",title:"帛画升仙 · 两千年后",img:"assets/img-cda7f0cd1c.jpg",alt:"T 形帛画",
    play:{label:"去描红坊描云纹凤鸟 →",go:"paint"},
    fact:"<b>史实注</b>：T 形帛画覆盖棺椁，分天上、人间、地下三层，辛追拄杖立于人间层，引魂升天。1972—1974 年马王堆汉墓发掘，文物现藏湖南博物院；现代团队历时多年复原出 49.5 克素纱襌衣。",
    lines:[
@@ -5671,20 +5746,78 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
  ];
  var actIdx=0,lineIdx=0,auto=false,autoTimer=null,typeTimer=null;
  var voiceOn=false,voiceAudio=el("storyAudio");
+ var voiceToken=0,voiceTries=0,voiceWatch=null,nextVoice=null;
+ function voiceStatus(t){
+  var st=el("storyVoiceStatus");if(st)st.textContent=t||"";
+ }
  function duckBgm(on){
-  var bgm=el("bgm");if(!bgm)return;
-  bgm.volume=on?0.12:1;
+  var bgm=el("bgm");if(!bgm||bgm.paused)return;
+  try{bgm.volume=on?0.12:0.85;}catch(e){}
  }
  function stopVoice(){
+  voiceToken++;clearTimeout(voiceWatch);
   if(voiceAudio){voiceAudio.pause();}
-  duckBgm(false);
+  duckBgm(false);voiceStatus("");
  }
+ function voiceSrc(a,l){return "assets/story-a"+(a+1)+"l"+(l+1)+".mp3";}
  function speakLine(){
   if(!voiceOn||!voiceAudio)return;
-  voiceAudio.src="assets/story-a"+(actIdx+1)+"l"+(lineIdx+1)+".mp3";
+  var token=++voiceToken,a=actIdx,l=lineIdx;
+  voiceTries=0;
+  voiceStatus("朗读加载中…");
   duckBgm(true);
+  trySpeak(token,a,l);
+ }
+ function trySpeak(token,a,l){
+  if(token!==voiceToken||!voiceOn)return;
+  voiceTries++;
+  var src=voiceSrc(a,l)+(voiceTries>1?"?retry="+(voiceTries-1):"");
+  voiceAudio.src=src;
+  voiceAudio.load();
+  clearTimeout(voiceWatch);
+  voiceWatch=setTimeout(function(){
+    /* 10 秒还没出声：自动重试，不让用户一直等 */
+    if(token===voiceToken&&voiceOn&&voiceAudio.paused)voiceFail(token,a,l);
+  },10000);
   var pr=voiceAudio.play();
-  if(pr&&pr.catch)pr.catch(function(){duckBgm(false);});
+  if(pr&&pr.then)pr.then(function(){
+    if(token!==voiceToken)return;
+    clearTimeout(voiceWatch);
+    voiceStatus("正在朗读这一句 · 点「重听这一句」可再听");
+    prefetchNext(a,l);
+  }).catch(function(){
+    if(token!==voiceToken)return;
+    clearTimeout(voiceWatch);
+    /* 自动播放被拦（多半是自动演绎推进时）不算失败，提示点一下 */
+    voiceStatus("朗读被浏览器拦住了 · 点「重听这一句」即可出声");
+    duckBgm(false);
+  });
+ }
+ function voiceFail(token,a,l){
+  if(token!==voiceToken||!voiceOn)return;
+  clearTimeout(voiceWatch);
+  if(voiceTries<3){
+    voiceStatus("朗读加载慢，正在自动重试…");
+    setTimeout(function(){trySpeak(token,a,l);},800*voiceTries);
+  }else{
+    voiceStatus("这一句朗读没加载上 · 点「重听这一句」重试，或先看字");
+    duckBgm(false);
+    if(auto&&voiceOn){
+      clearTimeout(autoTimer);
+      autoTimer=setTimeout(function(){advance();},1600);
+    }
+  }
+ }
+ function prefetchNext(a,l){
+  /* 只预取下一句（约 60KB），不一次加载全部 30 句 */
+  var na=a,nl=l+1;
+  if(nl>=ACTS[a].lines.length){na=a+1;nl=0;}
+  if(na>=ACTS.length)return;
+  try{
+    nextVoice=new Audio();
+    nextVoice.preload="auto";
+    nextVoice.src=voiceSrc(na,nl);
+  }catch(e){}
  }
  function setVoice(on){
   voiceOn=on;
@@ -5732,7 +5865,12 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   var a=ACTS[i];
   actsBox.querySelectorAll(".chip").forEach(function(x,j){
    x.setAttribute("aria-pressed",j===i?"true":"false");});
-  el("storyImg").src=a.img;el("storyImg").alt=a.alt;
+  var simg=el("storyImg");simg.alt=a.alt;
+  if(el("panel-story").classList.contains("active")){
+   simg.removeAttribute("data-src");simg.src=a.img;
+  }else{
+   simg.removeAttribute("src");simg.setAttribute("data-src",a.img);
+  }
   el("storyActNo").textContent=a.no+" · 共五幕";
   el("storyActTitle").textContent=a.title;
   el("storyFact").innerHTML=a.fact;
@@ -5764,15 +5902,16 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
  });
  if(voiceAudio){
   voiceAudio.addEventListener("ended",function(){
-   duckBgm(false);
+   clearTimeout(voiceWatch);
+   duckBgm(false);voiceStatus("");
    if(auto&&voiceOn){
     clearTimeout(autoTimer);
     autoTimer=setTimeout(function(){advance();},700);
    }
   });
   voiceAudio.addEventListener("error",function(){
-   duckBgm(false);
-   if(auto&&voiceOn)showLine();
+   /* 只重试当前句，不再 showLine() 循环触发导致一直加载 */
+   if(voiceOn)voiceFail(voiceToken,actIdx,lineIdx);
   });
  }
  /* 离开故事页就停声 */
@@ -5940,7 +6079,7 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   if(!on||!garment)return;
   if(diffOf('tryon')!=="easy")hints++;
   var pv=el("puzzlePreview");
-  el("puzzlePreviewImg").src=garment.img;el("puzzlePreviewImg").decoding="async";
+  el("puzzlePreviewImg").src=garment.thumb||garment.img;el("puzzlePreviewImg").decoding="async";
   pv.classList.add("show");
   setTimeout(function(){pv.classList.remove("show");},1600);
   stats();
@@ -5953,8 +6092,11 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
  window.addEventListener("diffchange",function(e){
   if(e.detail&&e.detail.key==="tryon"&&on)start(true);
  });
- /* 进页面拼图就摆好：直接点两块就能玩，不用先找开始按钮 */
- start(true);
+ /* 进试穿坊才摆拼图：首屏不下载拼图底图；进门后直接点两块就能玩 */
+ var puzzleStarted=false;
+ window.__puzzleEnsure=function(){
+  if(puzzleStarted)return;puzzleStarted=true;start(true);
+ };
 })();
 </script>
 
@@ -6039,6 +6181,59 @@ if(typeof STATIONS!=="undefined")STATIONS.forEach(function(s){
   if(window.gameToast)gameToast("<b>入席凭证卡已生成</b> · 保存下来发给朋友，六印为证 ✦");
  });
  if(window.__finalePending){window.__finalePending=false;window.openFinale();}
+})();
+</script>
+<script>
+"use strict";
+/* ================= 图片懒加载：到了跟前才下载 =================
+   首屏不下载任何照片；进哪处游艺、滚到哪张图，才加载哪张。
+   失败自动重试一次；放大看的高清图由各处单独按需拉取。 */
+(function(){
+  var io=null;
+  function loadImg(img){
+    var src=img.getAttribute("data-src");
+    if(!src)return;
+    img.removeAttribute("data-src");
+    if(img.getAttribute("src"))return; /* 已被别处设了图，不覆盖 */
+    img.classList.add("lazyimg");
+    var retries=0;
+    img.addEventListener("load",function(){img.classList.add("loaded");});
+    img.addEventListener("error",function(){
+      retries++;
+      if(retries===1){setTimeout(function(){img.src=src+"?retry=1";},600);}
+      else{img.classList.add("loaded");}
+    });
+    img.src=src;
+    if(img.complete&&img.naturalWidth)img.classList.add("loaded");
+  }
+  function watch(img){
+    if(!img.getAttribute||!img.getAttribute("data-src"))return;
+    if(io)io.observe(img);else loadImg(img);
+  }
+  function scan(root){
+    if(!root||!root.querySelectorAll)return;
+    if(root.tagName==="IMG")watch(root);
+    root.querySelectorAll("img[data-src]").forEach(watch);
+  }
+  if("IntersectionObserver" in window){
+    io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){io.unobserve(en.target);loadImg(en.target);}
+      });
+    },{rootMargin:"320px 0px"});
+  }
+  window.__hydrateLazy=scan;
+  scan(document);
+  /* 后来动态生成的图（换衣细节图、四季卡等）也自动纳入懒加载 */
+  if("MutationObserver" in window){
+    new MutationObserver(function(muts){
+      muts.forEach(function(m){
+        m.addedNodes.forEach(function(n){
+          if(n.nodeType===1)scan(n);
+        });
+      });
+    }).observe(document.body,{childList:true,subtree:true});
+  }
 })();
 </script>
 </body>
